@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import { Header } from "@/components/header";
-import { Footer } from "@/components/footer";
-import { SiteNetwork } from "@/components/site-network";
-import { BUILT_TOOL_COUNT } from "@/config/built-tools";
 
+/**
+ * Root shell for the "/" landing only. All locale pages render through
+ * [locale]/layout.tsx (which owns its own <html lang>). Keep this file
+ * minimal — the landing is a noindex redirect entry, not a content page.
+ */
 export const metadata: Metadata = {
+<<<<<<< HEAD
   icons: {
     icon: "/favicon.png",
     shortcut: "/favicon.png",
@@ -64,6 +66,9 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
+=======
+  robots: { index: false, follow: true },
+>>>>>>> 9641cb4 (feat(i18n/brand/seo): next-intl [locale] migration (en/zh/ko, in progress — CI build may not pass yet, Pages keeps serving last good build); rebrand PDFBzy→Aixuno PDF sitewide; regenerate brand og-image; IndexNow auto-ping + site-group key)
 };
 
 export default function RootLayout({
@@ -72,14 +77,18 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="zh-CN">
+    <html lang="en">
       <head>
+<<<<<<< HEAD
         {/* 性能：提前建立 OCR 语言包 CDN 连接，缩短首屏第三方请求延迟 */}
         <link rel="dns-prefetch" href="https://tessdata.projectnaptha.com" />
         {/* 网站标识 JSON-LD */}
+=======
+        {/* AIXUNO 主题初始化：先于首帧执行，防深色闪白（视觉生效于 P4 token 迁移后） */}
+>>>>>>> 9641cb4 (feat(i18n/brand/seo): next-intl [locale] migration (en/zh/ko, in progress — CI build may not pass yet, Pages keeps serving last good build); rebrand PDFBzy→Aixuno PDF sitewide; regenerate brand og-image; IndexNow auto-ping + site-group key)
         <script
-          type="application/ld+json"
           dangerouslySetInnerHTML={{
+<<<<<<< HEAD
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "WebSite",
@@ -169,6 +178,13 @@ export default function RootLayout({
           <Footer />
         </div>
       </body>
+=======
+            __html: `(function(){try{var s=localStorage.getItem("aixuno-theme");if(s==="light"||s==="dark"){document.documentElement.setAttribute("data-theme",s)}}catch(e){}})();`,
+          }}
+        />
+      </head>
+      <body className="font-sans antialiased">{children}</body>
+>>>>>>> 9641cb4 (feat(i18n/brand/seo): next-intl [locale] migration (en/zh/ko, in progress — CI build may not pass yet, Pages keeps serving last good build); rebrand PDFBzy→Aixuno PDF sitewide; regenerate brand og-image; IndexNow auto-ping + site-group key)
     </html>
   );
 }

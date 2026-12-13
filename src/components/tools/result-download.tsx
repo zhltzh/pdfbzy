@@ -4,6 +4,7 @@ import { useState, useEffect, useCallback } from "react";
 import { Download, FileText, CheckCircle, RotateCcw, Package, UploadCloud } from "lucide-react";
 import { zipSync } from "fflate";
 import { formatFileSize, downloadFile, cn } from "@/lib/utils";
+import { useLocale } from "next-intl";
 
 interface ResultFile {
   name: string;
@@ -44,6 +45,26 @@ export function ResultDownload({
   const [downloaded, setDownloaded] = useState<Set<number>>(new Set());
   const [isBatchDownloading, setIsBatchDownloading] = useState(false);
   const [isDragOver, setIsDragOver] = useState(false);
+  const locale = useLocale();
+  const isZh = locale === "zh";
+  const L = {
+    done: isZh ? "处理完成！" : "All done!",
+    summary: (n: number, s: string) =>
+      isZh ? `共生成 ${n} 个文件，总计 ${s}` : `${n} file${n > 1 ? "s" : ""} generated, ${s} in total`,
+    zipping: isZh ? "打包中..." : "Zipping...",
+    downloadedAll: isZh ? "全部已下载" : "All downloaded",
+    downloadAll: (n: number) => (isZh ? `下载全部 (${n})` : `Download all (${n})`),
+    downloadOne: isZh ? "下载文件" : "Download file",
+    clear: isZh ? "清空全部" : "Clear all",
+    downloaded: isZh ? "已下载" : "Downloaded",
+    download: isZh ? "下载" : "Download",
+    busyHint: isZh ? "正在处理中，请稍候…" : "Processing, please wait…",
+    releaseToRun: isZh ? "松开即可开始处理新文件" : "Release to process the new files",
+    dropToRun: isZh ? "拖入新的文件，立即处理并追加到列表" : "Drop new files to process and append them",
+    dropToContinue: isZh ? "直接拖入新的文件，继续处理" : "Drop new files here to keep going",
+    backToUpload: isZh ? "也可以点击这里回到上传区" : "Click here to go back to the upload area",
+    restart: isZh ? "重新开始" : "Start over",
+  };
 
   // results 变化（重新处理/新一批文件）时重置下载状态，避免索引错位
   useEffect(() => {
@@ -60,7 +81,7 @@ export function ResultDownload({
       setDownloaded((prev) => new Set(prev).add(index));
     } catch (err) {
       console.error("Download failed:", err);
-      alert("下载失败，请重试。");
+      alert(isZh ? "下载失败，请重试。" : "Download failed, please retry.");
     }
   };
 
@@ -91,12 +112,12 @@ export function ResultDownload({
         }
         const zipped = zipSync(files);
         const zipBlob = new Blob([zipped], { type: "application/zip" });
-        const zipName = results[0].name.replace(/\.[^.]+$/, "") + "-打包.zip";
+        const zipName = results[0].name.replace(/\.[^.]+$/, "") + isZh ? "-打包.zip" : "-all.zip";
         downloadFile(zipBlob, zipName);
         setDownloaded(new Set(results.map((_, i) => i)));
       } catch (err) {
         console.error("Batch download failed:", err);
-        alert("打包下载失败，已改为逐个下载。");
+        alert(isZh ? "打包下载失败，已改为逐个下载。" : "Batch download failed, downloading files one by one.");
         // 降级方案：逐个下载
         for (let i = 0; i < results.length; i++) {
           downloadFile(results[i].blob, results[i].name);
@@ -163,7 +184,7 @@ export function ResultDownload({
             <CheckCircle className="h-6 w-6 text-green-600" />
           </div>
           <div>
-            <h3 className="text-lg font-semibold text-green-800">处理完成！</h3>
+            <h3 className="text-lg font-semibold text-green-800">{L.done}</h3>
             <p className="text-sm text-green-600">
               共生成 {results.length} 个文件，总计 {formatFileSize(totalSize)}
             </p>
@@ -183,22 +204,22 @@ export function ResultDownload({
             {isBatchDownloading ? (
               <>
                 <div className="h-4 w-4 animate-spin rounded-full border-2 border-white border-t-transparent" />
-                打包中...
+                {L.zipping}
               </>
             ) : allDownloaded ? (
               <>
                 <CheckCircle className="h-4 w-4" />
-                全部已下载
+                {L.downloadedAll}
               </>
             ) : results.length > 1 ? (
               <>
                 <Package className="h-4 w-4" />
-                下载全部 ({results.length})
+                {L.downloadAll(results.length)}
               </>
             ) : (
               <>
                 <Download className="h-4 w-4" />
-                下载文件
+                {L.downloadOne}
               </>
             )}
           </button>
@@ -206,7 +227,7 @@ export function ResultDownload({
             onClick={onReset}
             className="whitespace-nowrap text-xs font-medium text-gray-400 transition-colors hover:text-gray-600 hover:underline"
           >
-            清空全部
+            {L.clear}
           </button>
         </div>
       </div>
@@ -240,7 +261,7 @@ export function ResultDownload({
               )}
             >
               <Download className="h-4 w-4" />
-              {downloaded.has(index) ? "已下载" : "下载"}
+              {downloaded.has(index) ? L.downloaded : L.download}
             </button>
           </div>
         ))}
@@ -272,16 +293,16 @@ export function ResultDownload({
             <div className="text-left">
               <p className={cn("text-sm font-medium", busy ? "text-gray-400" : "text-gray-700")}>
                 {busy
-                  ? "正在处理中，请稍候…"
+                  ? L.busyHint
                   : isDragOver
-                  ? "松开即可开始处理新文件"
+                  ? L.releaseToRun
                   : onDropAndRun
-                  ? "拖入新的文件，立即处理并追加到列表"
-                  : "直接拖入新的文件，继续处理"}
+                  ? L.dropToRun
+                  : L.dropToContinue}
               </p>
               <p className="mt-0.5 text-xs text-gray-400">
                 {dropHint ? `${dropHint} · ` : ""}
-                也可以点击这里回到上传区 · 支持 {accept.split(",").map((a) => a.trim().replace(".", "").toUpperCase()).join("、")}
+                {L.backToUpload} · {accept.split(",").map((a) => a.trim().replace(".", "").toUpperCase()).join(isZh ? "、" : ", ")}
               </p>
             </div>
           </div>
@@ -291,7 +312,7 @@ export function ResultDownload({
           className="w-full inline-flex items-center justify-center gap-1.5 rounded-xl border px-6 py-3 text-sm font-medium text-gray-600 hover:bg-gray-50 hover:text-gray-900 transition-all active:scale-[0.98]"
         >
           <RotateCcw className="h-4 w-4" />
-          重新开始
+          {L.restart}
         </button>
       </div>
     </div>

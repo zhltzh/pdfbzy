@@ -61,14 +61,14 @@ async function gotoUploadRun(page, url, files, btnText, opts = {}) {
 async function testMerge(browser) {
   log("合并PDF /merge-pdf");
   const page = await newPage(browser);
-  await gotoUploadRun(page, `${BASE}/merge-pdf`, [FIX("test-multi.pdf"), FIX("test-multi.pdf")], "合并");
+  await gotoUploadRun(page, `${BASE}/zh/merge-pdf`, [FIX("test-multi.pdf"), FIX("test-multi.pdf")], "合并");
   await page.close();
 }
 
 async function testSplit(browser) {
   log("拆分PDF /split-pdf");
   const page = await newPage(browser);
-  await gotoUploadRun(page, `${BASE}/split-pdf`, FIX("test-multi.pdf"), "拆分");
+  await gotoUploadRun(page, `${BASE}/zh/split-pdf`, FIX("test-multi.pdf"), "拆分");
   // 应生成 3 个文件
   const count = await page.locator('button:has-text("下载"), button:has-text("已下载")').count();
   warn(`拆分结果文件数: ${count}`);
@@ -78,14 +78,14 @@ async function testSplit(browser) {
 async function testRotate(browser) {
   log("旋转PDF /rotate-pdf");
   const page = await newPage(browser);
-  await gotoUploadRun(page, `${BASE}/rotate-pdf`, FIX("test-multi.pdf"), "旋转");
+  await gotoUploadRun(page, `${BASE}/zh/rotate-pdf`, FIX("test-multi.pdf"), "旋转");
   await page.close();
 }
 
 async function testDeletePages(browser) {
   log("删除页面 /delete-pages");
   const page = await newPage(browser);
-  await page.goto(`${BASE}/delete-pages`, { waitUntil: "networkidle" });
+  await page.goto(`${BASE}/zh/delete-pages`, { waitUntil: "networkidle" });
   await upload(page, FIX("test-multi.pdf")); // 3 页
   // 等页码网格出现
   await page.waitForSelector('button:has-text("全选")');
@@ -99,7 +99,7 @@ async function testDeletePages(browser) {
 async function testExtractPages(browser) {
   log("提取页面 /extract-pages");
   const page = await newPage(browser);
-  await page.goto(`${BASE}/extract-pages`, { waitUntil: "networkidle" });
+  await page.goto(`${BASE}/zh/extract-pages`, { waitUntil: "networkidle" });
   await upload(page, FIX("test-multi.pdf"));
   await page.waitForSelector('button:has-text("全选")');
   await page.click('div.flex.flex-wrap button:text-is("1")');
@@ -122,7 +122,7 @@ async function testExtractPages(browser) {
 async function testPDFInfo(browser) {
   log("PDF信息 /pdf-info");
   const page = await newPage(browser);
-  await page.goto(`${BASE}/pdf-info`, { waitUntil: "networkidle" });
+  await page.goto(`${BASE}/zh/pdf-info`, { waitUntil: "networkidle" });
   await upload(page, FIX("test-multi.pdf"));
   // 读取信息
   await page.waitForSelector('text=页数', { timeout: 30000 });
@@ -134,7 +134,7 @@ async function testPDFInfo(browser) {
 async function testBlankPDF(browser) {
   log("创建空白PDF /create-blank-pdf");
   const page = await newPage(browser);
-  await page.goto(`${BASE}/create-blank-pdf`, { waitUntil: "networkidle" });
+  await page.goto(`${BASE}/zh/create-blank-pdf`, { waitUntil: "networkidle" });
   await page.click('button:has-text("创建")');
   await page.waitForSelector('text=处理完成', { timeout: 30000 });
   await page.close();
@@ -143,7 +143,7 @@ async function testBlankPDF(browser) {
 async function testReorder(browser) {
   log("重排页面 /reorder-pages");
   const page = await newPage(browser);
-  await page.goto(`${BASE}/reorder-pages`, { waitUntil: "networkidle" });
+  await page.goto(`${BASE}/zh/reorder-pages`, { waitUntil: "networkidle" });
   await upload(page, FIX("test-multi.pdf"));
   await page.waitForTimeout(1000);
   // 将第 1 页下移（改变顺序使按钮可用）
@@ -157,7 +157,7 @@ async function testReorder(browser) {
 async function testInsertPages(browser) {
   log("插入页面 /insert-pages");
   const page = await newPage(browser);
-  await page.goto(`${BASE}/insert-pages`, { waitUntil: "networkidle" });
+  await page.goto(`${BASE}/zh/insert-pages`, { waitUntil: "networkidle" });
   await upload(page, FIX("test-multi.pdf"));
   await page.waitForTimeout(800);
   try {
@@ -177,7 +177,7 @@ async function testInsertPages(browser) {
 async function testCropPDF(browser) {
   log("裁剪PDF /crop-pdf");
   const page = await newPage(browser);
-  await page.goto(`${BASE}/crop-pdf`, { waitUntil: "networkidle" });
+  await page.goto(`${BASE}/zh/crop-pdf`, { waitUntil: "networkidle" });
   await upload(page, FIX("test-multi.pdf"));
   await page.waitForTimeout(600);
   await page.click('button:has-text("裁剪 PDF")');
@@ -188,7 +188,7 @@ async function testCropPDF(browser) {
 async function testProtectPDF(browser) {
   log("加密PDF /protect-pdf");
   const page = await newPage(browser);
-  await page.goto(`${BASE}/protect-pdf`, { waitUntil: "networkidle" });
+  await page.goto(`${BASE}/zh/protect-pdf`, { waitUntil: "networkidle" });
   await upload(page, FIX("test-multi.pdf"));
   // 输入两次密码
   await page.waitForTimeout(600);
@@ -206,7 +206,7 @@ async function testProtectPDF(browser) {
 async function testUnlockPDF(browser) {
   log("解密PDF /unlock-pdf");
   const page = await newPage(browser);
-  await page.goto(`${BASE}/unlock-pdf`, { waitUntil: "networkidle" });
+  await page.goto(`${BASE}/zh/unlock-pdf`, { waitUntil: "networkidle" });
   // 用加密工具先做出来的文件不行，直接上传未加密文件测试"未加密"提示分支
   await upload(page, FIX("test-multi.pdf"));
   await page.waitForTimeout(800);
@@ -218,7 +218,7 @@ async function testUnlockPDF(browser) {
 async function testPDFToJPG(browser) {
   log("PDF转JPG /pdf-to-jpg");
   const page = await newPage(browser);
-  await gotoUploadRun(page, `${BASE}/pdf-to-jpg`, FIX("test-multi.pdf"), "转换为 JPG");
+  await gotoUploadRun(page, `${BASE}/zh/pdf-to-jpg`, FIX("test-multi.pdf"), "转换为 JPG");
   const count = await page.locator('button:has-text("下载"), button:has-text("已下载")').count();
   warn(`JPG 输出文件数: ${count}`);
   await page.close();
@@ -227,21 +227,21 @@ async function testPDFToJPG(browser) {
 async function testPDFToPNG(browser) {
   log("PDF转PNG /pdf-to-png");
   const page = await newPage(browser);
-  await gotoUploadRun(page, `${BASE}/pdf-to-png`, FIX("test-multi.pdf"), "转换为 PNG");
+  await gotoUploadRun(page, `${BASE}/zh/pdf-to-png`, FIX("test-multi.pdf"), "转换为 PNG");
   await page.close();
 }
 
 async function testPNGToPDF(browser) {
   log("PNG转PDF /png-to-pdf");
   const page = await newPage(browser);
-  await gotoUploadRun(page, `${BASE}/png-to-pdf`, [FIX("test-image.png"), FIX("test-image.png")], "转换为 PDF");
+  await gotoUploadRun(page, `${BASE}/zh/png-to-pdf`, [FIX("test-image.png"), FIX("test-image.png")], "转换为 PDF");
   await page.close();
 }
 
 async function testImageToPDF(browser) {
   log("图片转PDF /image-to-pdf");
   const page = await newPage(browser);
-  await gotoUploadRun(page, `${BASE}/image-to-pdf`, FIX("test-image.png"), "转换为 PDF");
+  await gotoUploadRun(page, `${BASE}/zh/image-to-pdf`, FIX("test-image.png"), "转换为 PDF");
   await page.close();
 }
 
@@ -249,14 +249,14 @@ async function testJPGToPDF(browser) {
   log("JPG转PDF /jpg-to-pdf");
   const page = await newPage(browser);
   // jpg-to-pdf 支持 png，用 png 测试
-  await gotoUploadRun(page, `${BASE}/jpg-to-pdf`, FIX("test-image.png"), "转换为 PDF");
+  await gotoUploadRun(page, `${BASE}/zh/jpg-to-pdf`, FIX("test-image.png"), "转换为 PDF");
   await page.close();
 }
 
 async function testSignPDF(browser) {
   log("签署PDF /sign-pdf");
   const page = await newPage(browser);
-  await page.goto(`${BASE}/sign-pdf`, { waitUntil: "networkidle" });
+  await page.goto(`${BASE}/zh/sign-pdf`, { waitUntil: "networkidle" });
   await upload(page, FIX("test-multi.pdf"));
   await page.click('button:has-text("读取文档页数")').catch(() => {});
   await page.waitForTimeout(800);

@@ -1,4 +1,5 @@
 import { AIXUNO_SITES, CURRENT_SITE, type AixunoSiteId } from "@/config/sites";
+import { useLocale } from "next-intl";
 
 /** 站点色块：静态类名，确保 Tailwind 能扫描到 */
 const TONE: Record<AixunoSiteId, string> = {
@@ -26,8 +27,12 @@ const MARK: Record<AixunoSiteId, string> = {
 };
 
 export function SiteNetwork() {
+  const locale = useLocale();
+  const label = (site: (typeof AIXUNO_SITES)[number]) =>
+    locale === "zh" ? site.label : locale === "ko" ? site.labelKo : site.labelEn;
+
   return (
-    <nav aria-label="Aixuno 产品线" className="border-b border-gray-200 bg-white">
+    <nav aria-label={locale === "zh" ? "Aixuno 产品线" : locale === "ko" ? "Aixuno 도구 모음" : "Aixuno products"} className="border-b border-gray-200 bg-white">
       <div className="mx-auto flex max-w-7xl items-center gap-1.5 overflow-x-auto px-4 py-2 sm:px-6 lg:px-8">
         <span className="mr-1 shrink-0 text-[11px] font-bold uppercase tracking-widest text-gray-400">
           Aixuno
@@ -41,7 +46,7 @@ export function SiteNetwork() {
               >
                 {MARK[site.id]}
               </span>
-              <span className="whitespace-nowrap text-xs font-semibold">{site.label}</span>
+              <span className="whitespace-nowrap text-xs font-semibold">{label(site)}</span>
             </>
           );
           return isCurrent ? (

@@ -145,7 +145,7 @@ export const toolContent: Record<string, ToolContent> = {
       { q: "文件大小计算准确吗？", a: "显示的是文件实际字节大小，单位自动换算（B/KB/MB/GB），精确到小数点后 1 位。" },
       { q: "支持批量查看吗？", a: "当前版本单文件处理。批量需求可逐个上传，或使用命令行工具。" },
     ],
-    relatedTools: ["pdf-to-word", "compress-pdf", "split-pdf", "extract-pages"],
+    relatedTools: ["compress-pdf", "split-pdf", "extract-pages"],
     schema: {
       estimatedTime: "1-3 秒",
       difficulty: "简单",

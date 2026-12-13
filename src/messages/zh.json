@@ -1,0 +1,19 @@
+{
+  "Meta": {
+    "title": "Aixuno PDF - 免费在线 PDF 工具 | 合并、拆分、转换、编辑、签名",
+    "description": "25+ 种免费在线 PDF 工具，合并、拆分、压缩、转换、编辑、签名，无需注册，浏览器本地处理，保护你的文档隐私。",
+    "keywords": "PDF工具, 在线PDF, 免费PDF, PDF编辑, PDF转换, 合并PDF, 拆分PDF, 压缩PDF, PDF签名"
+  },
+  "Header": {
+    "tools": "所有工具",
+    "guides": "PDF 教程"
+  },
+  "Footer": {
+    "tagline": "免费在线 PDF 工具，全部在浏览器本地完成。",
+    "privacy": "隐私政策",
+    "terms": "服务条款",
+    "about": "关于我们",
+    "contact": "联系我们",
+    "copyright": "© {year} Aixuno PDF · Aixuno 旗下站点"
+  }
+}

@@ -1,0 +1,60 @@
+/** crop-pdf 双语配方 */
+const L = `  const locale = useLocale();
+  const isZh = locale === "zh";
+  const L = {
+    presetStandard: isZh ? "标准边距" : "Standard margins",
+    presetStandardDesc: isZh ? "四周均匀裁剪 2cm 边距" : "Trim 2cm evenly on all sides",
+    presetCustom: isZh ? "自定义边距" : "Custom margins",
+    presetCustomDesc: isZh ? "四边独立设置裁剪量（毫米）" : "Set each side independently (mm)",
+    readFail: isZh ? "无法读取 PDF 文件，请确认文件格式是否正确。" : "Could not read the PDF. Please check the file format.",
+    noFile: isZh ? "请先选择一个 PDF 文件。" : "Select a PDF file first.",
+    invalidPdf: (n: string) => (isZh ? \`"\${n}" 不是有效的 PDF 文件。\` : \`"\${n}" is not a valid PDF file.\`),
+    cropping: isZh ? "正在裁剪..." : "Cropping…",
+    emptyOut: isZh ? "处理后的文件为空，请重试。" : "The output file is empty. Please retry.",
+    outName: (base: string) => (isZh ? \`\${base}-已裁剪.pdf\` : \`\${base}-cropped.pdf\`),
+    fallback: isZh ? "裁剪失败，请确保文件是有效的 PDF 格式。" : "Crop failed. Make sure the file is a valid PDF.",
+    cropMode: isZh ? "裁剪模式" : "Crop mode",
+    margins: isZh ? "裁剪边距（毫米）" : "Margins (mm)",
+    mTop: isZh ? "上边距" : "Top",
+    mBottom: isZh ? "下边距" : "Bottom",
+    mLeft: isZh ? "左边距" : "Left",
+    mRight: isZh ? "右边距" : "Right",
+    warnAll: (n: number) => (isZh ? \`将应用于全部 \${n} 页。裁剪值过大可能裁掉页面内容，请谨慎设置。\` : \`Applied to all \${n} pages. Large values may cut into content — set with care.\`),
+    warnGeneric: isZh ? "裁剪值过大可能裁掉页面内容，请谨慎设置。" : "Large values may cut into content — set with care.",
+    effMargins: (t: any, b: any, l: any, r: any) => (isZh ? \`上 \${t}mm · 下 \${b}mm · 左 \${l}mm · 右 \${r}mm\` : \`top \${t}mm · bottom \${b}mm · left \${l}mm · right \${r}mm\`),
+    processing: isZh ? "处理中..." : "Processing…",
+    cropBtn: isZh ? "裁剪 PDF" : "Crop PDF",
+  };
+`;
+
+module.exports = {
+  anchor: `  const [files, setFiles] = useState<File[]>([]);`,
+  L,
+  importLine: {
+    find: `import { getToolBySlug } from "@/config/tools";`,
+    add: `\nimport { useLocale } from "next-intl";`,
+  },
+  replaces: [
+    ['name: "标准边距",', 'name: L.presetStandard,'],
+    ['desc: "四周均匀裁剪 2cm 边距",', 'desc: L.presetStandardDesc,'],
+    ['name: "自定义边距",', 'name: L.presetCustom,'],
+    ['desc: "四边独立设置裁剪量（毫米）",', 'desc: L.presetCustomDesc,'],
+    ['setError("无法读取 PDF 文件，请确认文件格式是否正确。");', `setError(L.readFail);`],
+    ['setError("请先选择一个 PDF 文件。");', `setError(L.noFile);`],
+    ['throw new Error(`"${file.name}" 不是有效的 PDF 文件。`);', `throw new Error(L.invalidPdf(file.name));`],
+    ['setProgress("正在裁剪...");', `setProgress(L.cropping);`],
+    ['throw new Error("处理后的文件为空，请重试。");', `throw new Error(L.emptyOut);`],
+    ['name: `${baseName}-已裁剪.pdf`,', 'name: L.outName(baseName),'],
+    ['friendlyError(err, "裁剪失败，请确保文件是有效的 PDF 格式。")', 'friendlyError(err, L.fallback)'],
+    ['裁剪模式', '{L.cropMode}'],
+    ['裁剪边距（毫米）', '{L.margins}'],
+    ['{ key: "top", label: "上边距" }', '{ key: "top", label: L.mTop }'],
+    ['{ key: "bottom", label: "下边距" }', '{ key: "bottom", label: L.mBottom }'],
+    ['{ key: "left", label: "左边距" }', '{ key: "left", label: L.mLeft }'],
+    ['{ key: "right", label: "右边距" }', '{ key: "right", label: L.mRight }'],
+    ['`将应用于全部 ${totalPages} 页。裁剪值过大可能裁掉页面内容，请谨慎设置。`', 'L.warnAll(totalPages)'],
+    ['"裁剪值过大可能裁掉页面内容，请谨慎设置。"}', 'L.warnGeneric}'],
+    ['{progress || "处理中..."}', '{progress || L.processing}'],
+    ['>裁剪 PDF</button>', '>{L.cropBtn}</button>'],
+  ],
+};

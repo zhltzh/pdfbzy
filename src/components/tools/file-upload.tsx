@@ -10,6 +10,7 @@ import {
   FileWarning,
 } from "lucide-react";
 import { cn, formatFileSize } from "@/lib/utils";
+import { useLocale } from "next-intl";
 
 type FileValidationError = {
   type: "type" | "size" | "count" | "empty";
@@ -47,6 +48,41 @@ export function FileUpload({
   const [isDragOver, setIsDragOver] = useState(false);
   const [error, setError] = useState<FileValidationError | null>(null);
   const inputRef = useRef<HTMLInputElement>(null);
+  const locale = useLocale();
+  const isZh = locale === "zh";
+  const L = {
+    errNone: isZh ? "没有选择任何文件" : "No file selected.",
+    errType: (n: string, d: string) =>
+      isZh
+        ? `"${n}" 不是支持的格式。请上传 ${d} 格式的文件。`
+        : `"${n}" is not a supported format. Please upload ${d} files.`,
+    errSize: (n: string, mb: number, cur: string) =>
+      isZh
+        ? `"${n}" 超过 ${mb}MB 大小限制（当前 ${cur}）`
+        : `"${n}" exceeds the ${mb}MB limit (currently ${cur}).`,
+    errEmpty: (n: string) =>
+      isZh ? `"${n}" 是空文件，请检查后重试。` : `"${n}" is empty. Please check the file and retry.`,
+    errCount: (max: number, have: number, add: number) =>
+      isZh
+        ? `最多只能上传 ${max} 个文件（已选 ${have} 个，新增 ${add} 个）`
+        : `You can upload up to ${max} files (${have} selected, ${add} more).`,
+    errTitleType: isZh ? "文件格式错误" : "Unsupported format",
+    errTitleSize: isZh ? "文件太大" : "File too large",
+    errTitleCount: isZh ? "文件数量超限" : "Too many files",
+    errTitleGeneric: isZh ? "文件错误" : "File error",
+    picked: (n: number) => (isZh ? `已选择 ${n} 个文件` : `${n} file${n > 1 ? "s" : ""} selected`),
+    clickAdd: isZh ? "点击继续添加，或拖入更多文件" : "Click to add more, or drop files here",
+    clickReplace: isZh ? "点击更换文件" : "Click to replace the file",
+    addMore: isZh ? "继续添加" : "Add more",
+    replace: isZh ? "更换" : "Replace",
+    clickOrDrop: isZh ? "点击选择文件" : "Click to choose files",
+    orDrop: isZh ? " 或拖拽文件到此处" : " or drag and drop them here",
+    supports: (d: string) => (isZh ? `支持 ${d} 格式` : `Accepts ${d}`),
+    maxPer: (mb: number) => (isZh ? `，单文件最大 ${mb}MB` : `, up to ${mb}MB per file`),
+    maxFiles: (n: number) => (isZh ? `最多 ${n} 个文件` : `Up to ${n} files`),
+    clearAll: isZh ? "清除全部" : "Clear all",
+    remove: isZh ? "移除此文件" : "Remove this file",
+  };
 
   const acceptDescriptionText =
     acceptDescription ||
@@ -57,7 +93,7 @@ export function FileUpload({
   const validateFiles = useCallback(
     (fileList: File[]): FileValidationError | null => {
       if (fileList.length === 0) {
-        return { type: "empty", message: "没有选择任何文件" };
+        return { type: "empty", message: L.errNone };
       }
 
       const acceptedExts = accept
@@ -71,7 +107,7 @@ export function FileUpload({
         if (!acceptedExts.includes(ext)) {
           return {
             type: "type",
-            message: `"${file.name}" 不是支持的格式。请上传 ${acceptDescriptionText} 格式的文件。`,
+            message: L.errType(file.name, acceptDescriptionText),
           };
         }
 
@@ -79,7 +115,7 @@ export function FileUpload({
         if (file.size > maxSizeMB * 1024 * 1024) {
           return {
             type: "size",
-            message: `"${file.name}" 超过 ${maxSizeMB}MB 大小限制（当前 ${formatFileSize(file.size)}）`,
+            message: L.errSize(file.name, maxSizeMB, formatFileSize(file.size)),
           };
         }
 
@@ -87,7 +123,7 @@ export function FileUpload({
         if (file.size === 0) {
           return {
             type: "empty",
-            message: `"${file.name}" 是空文件，请检查后重试。`,
+            message: L.errEmpty(file.name),
           };
         }
 
@@ -104,13 +140,13 @@ export function FileUpload({
       if (files.length + fileList.length > maxFiles && maxFiles !== 1) {
         return {
           type: "count",
-          message: `最多只能上传 ${maxFiles} 个文件（已选 ${files.length} 个，新增 ${fileList.length} 个）`,
+          message: L.errCount(maxFiles, files.length, fileList.length),
         };
       }
 
       return null;
     },
-    [accept, acceptDescriptionText, maxFiles, maxSizeMB, files.length, validate]
+    [accept, acceptDescriptionText, maxFiles, maxSizeMB, files.length, validate, L]
   );
 
   const handleFiles = useCallback(
@@ -173,12 +209,12 @@ export function FileUpload({
           <div className="flex-1">
             <p className="text-sm font-medium text-red-800">
               {error.type === "type"
-                ? "文件格式错误"
+                ? L.errTitleType
                 : error.type === "size"
-                ? "文件太大"
+                ? L.errTitleSize
                 : error.type === "count"
-                ? "文件数量超限"
-                : "文件错误"}
+                ? L.errTitleCount
+                : L.errTitleGeneric}
             </p>
             <p className="mt-0.5 text-sm text-red-600">{error.message}</p>
           </div>
@@ -224,15 +260,15 @@ export function FileUpload({
             </div>
             <div className="min-w-0 flex-1">
               <p className="truncate text-sm font-medium text-gray-800">
-                {files.length === 1 ? files[0].name : `已选择 ${files.length} 个文件`}
+                {files.length === 1 ? files[0].name : L.picked(files.length)}
               </p>
               <p className="mt-0.5 text-xs text-gray-500">
                 {files.length === 1 && `共 ${formatFileSize(files[0].size)} · `}
-                {multiple ? "点击继续添加，或拖入更多文件" : "点击更换文件"}
+                {multiple ? L.clickAdd : L.clickReplace}
               </p>
             </div>
             <span className="flex-shrink-0 rounded-lg bg-white/80 px-2.5 py-1.5 text-xs font-medium text-green-700 border border-green-200">
-              {multiple ? "继续添加" : "更换"}
+              {multiple ? L.addMore : L.replace}
             </span>
           </div>
         ) : (
@@ -253,16 +289,16 @@ export function FileUpload({
               />
             </div>
             <p className="text-base font-medium text-gray-700">
-              <span className="text-primary">点击选择文件</span>
-              {" 或拖拽文件到此处"}
+              <span className="text-primary">{L.clickOrDrop}</span>
+              {L.orDrop}
             </p>
             <p className="mt-1.5 text-sm text-gray-400">
-              支持 {acceptDescriptionText} 格式
-              {maxSizeMB < 100 && `，单文件最大 ${maxSizeMB}MB`}
+              {L.supports(acceptDescriptionText)}
+              {maxSizeMB < 100 && L.maxPer(maxSizeMB)}
             </p>
             {multiple && (
               <p className="mt-0.5 text-xs text-gray-300">
-                最多 {maxFiles} 个文件
+                {L.maxFiles(maxFiles)}
               </p>
             )}
           </div>
@@ -276,14 +312,14 @@ export function FileUpload({
             <div className="flex items-center gap-2">
               <CheckCircle2 className="h-4 w-4 text-green-500" />
               <span className="text-sm font-medium text-gray-700">
-                已选择 {files.length} 个文件
+                {L.picked(files.length)}
               </span>
             </div>
             <button
               onClick={onClear}
               className="text-xs text-gray-400 hover:text-red-500 transition-colors px-2 py-1 rounded hover:bg-red-50"
             >
-              清除全部
+              {L.clearAll}
             </button>
           </div>
           <div className="divide-y max-h-60 overflow-y-auto">
@@ -307,7 +343,7 @@ export function FileUpload({
                     onRemoveFile(index);
                   }}
                   className="flex h-7 w-7 items-center justify-center rounded-full text-gray-300 hover:bg-red-50 hover:text-red-500 transition-all opacity-0 group-hover:opacity-100"
-                  title="移除此文件"
+                  title={L.remove}
                 >
                   <X className="h-4 w-4" />
                 </button>

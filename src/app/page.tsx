@@ -1,4 +1,6 @@
+import type { Metadata } from "next";
 import Link from "next/link";
+<<<<<<< HEAD
 import {
   ArrowRight,
   FileText,
@@ -23,11 +25,20 @@ import {
 import { availableTools, categories, type ToolDefinition } from "@/config/tools";
 import { BUILT_TOOL_SLUGS, BUILT_TOOL_COUNT } from "@/config/built-tools";
 import { Reveal } from "@/components/reveal";
+=======
+>>>>>>> 9641cb4 (feat(i18n/brand/seo): next-intl [locale] migration (en/zh/ko, in progress — CI build may not pass yet, Pages keeps serving last good build); rebrand PDFBzy→Aixuno PDF sitewide; regenerate brand og-image; IndexNow auto-ping + site-group key)
 
-const builtTools = availableTools.filter((t) =>
-  BUILT_TOOL_SLUGS.includes(t.slug as (typeof BUILT_TOOL_SLUGS)[number])
-);
+export const metadata: Metadata = {
+  title: "Aixuno PDF - Free Online PDF Tools",
+  description:
+    "25+ free online PDF tools that run entirely in your browser. Merge, split, compress, convert, sign — nothing is uploaded.",
+  robots: { index: false, follow: true },
+  alternates: {
+    canonical: "/en/",
+  },
+};
 
+<<<<<<< HEAD
 function ToolCard({ tool }: { tool: ToolDefinition }) {
   return (
     <Link
@@ -64,43 +75,20 @@ const scenes: [LucideIcon, string, string][] = [
   [PenLine, "签字与盖章", "电子签名直接签署，加水印注明用途，正式文件快速出件。"],
   [FileArchive, "发送前瘦身", "压缩 PDF 到邮箱限额内，附件再也不会发送失败。"],
   [FileKey2, "敏感文件加密", "合同、证件加密加密码，重要文档本地处理不外泄。"],
+=======
+const QUICK_TOOLS = [
+  { href: "/en/merge-pdf", name: "Merge PDF", desc: "Combine multiple PDFs into one" },
+  { href: "/en/split-pdf", name: "Split PDF", desc: "Extract page ranges into new files" },
+  { href: "/en/compress-pdf", name: "Compress PDF", desc: "Shrink file size up to 85%" },
+  { href: "/en/sign-pdf", name: "Sign PDF", desc: "Place your signature anywhere" },
+  { href: "/zh/merge-pdf", name: "合并 PDF", desc: "多个 PDF 合并为一个文件" },
+  { href: "/zh/compress-pdf", name: "压缩 PDF", desc: "最高可减小 85% 体积" },
+>>>>>>> 9641cb4 (feat(i18n/brand/seo): next-intl [locale] migration (en/zh/ko, in progress — CI build may not pass yet, Pages keeps serving last good build); rebrand PDFBzy→Aixuno PDF sitewide; regenerate brand og-image; IndexNow auto-ping + site-group key)
 ];
 
-const features = [
-  {
-    icon: FileText,
-    title: "完全免费",
-    desc: "所有工具永久免费使用，无水印、无次数限制、无需付费。",
-  },
-  {
-    icon: Shield,
-    title: "隐私安全",
-    desc: "文件在浏览器本地处理，不会上传到任何服务器，保护你的文档安全。",
-  },
-  {
-    icon: Zap,
-    title: "快速高效",
-    desc: "无需下载安装，无需注册账号，打开浏览器即可使用。",
-  },
-  {
-    icon: Globe,
-    title: "全平台支持",
-    desc: "Windows、Mac、Linux、手机、平板，有浏览器就能用。",
-  },
-  {
-    icon: Star,
-    title: "高质量输出",
-    desc: "采用专业 PDF 引擎处理，确保输出质量和排版准确。",
-  },
-  {
-    icon: Sparkles,
-    title: "持续更新",
-    desc: "持续增加新工具和新功能，满足你的各种 PDF 处理需求。",
-  },
-];
-
-export default function Home() {
+export default function RootLanding() {
   return (
+<<<<<<< HEAD
     <div>
       {/* ===== HERO ===== 深色渐变 + 徽章 + 合并演示卡 */}
       <section className="relative overflow-hidden bg-[#070b16]">
@@ -498,9 +486,15 @@ export default function Home() {
       </section>
 
       {/* FAQPage JSON-LD（GEO 结构化数据） */}
+=======
+    <div className="flex min-h-screen flex-col bg-white">
+      <noscript>
+        <meta httpEquiv="refresh" content="0;url=/en/" />
+      </noscript>
+>>>>>>> 9641cb4 (feat(i18n/brand/seo): next-intl [locale] migration (en/zh/ko, in progress — CI build may not pass yet, Pages keeps serving last good build); rebrand PDFBzy→Aixuno PDF sitewide; regenerate brand og-image; IndexNow auto-ping + site-group key)
       <script
-        type="application/ld+json"
         dangerouslySetInnerHTML={{
+<<<<<<< HEAD
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
@@ -583,8 +577,44 @@ export default function Home() {
               浏览所有工具
             </Link>
           </div>
+=======
+          __html: `(function(){try{var l=(navigator.language||"").toLowerCase();location.replace(l.indexOf("zh")===0?"/zh/":"/en/")}catch(e){location.replace("/en/")}})();`,
+        }}
+      />
+      <main className="mx-auto flex w-full max-w-2xl flex-1 flex-col items-center justify-center px-4 py-16 text-center">
+        <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-blue-600 text-2xl font-bold text-white">
+          P
         </div>
-      </section>
+        <h1 className="mt-4 text-2xl font-bold text-gray-900">Aixuno PDF</h1>
+        <p className="mt-2 text-sm text-gray-500">
+          Free online PDF tools — everything runs in your browser. / 免费在线 PDF 工具
+        </p>
+        <div className="mt-6 grid w-full grid-cols-1 gap-3 sm:grid-cols-2">
+          <Link
+            href="/en/"
+            className="rounded-xl bg-blue-600 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-blue-500"
+          >
+            English →
+          </Link>
+          <Link
+            href="/zh/"
+            className="rounded-xl border border-gray-200 px-6 py-3 text-sm font-semibold text-gray-700 transition-colors hover:border-gray-300"
+          >
+            中文 →
+          </Link>
+>>>>>>> 9641cb4 (feat(i18n/brand/seo): next-intl [locale] migration (en/zh/ko, in progress — CI build may not pass yet, Pages keeps serving last good build); rebrand PDFBzy→Aixuno PDF sitewide; regenerate brand og-image; IndexNow auto-ping + site-group key)
+        </div>
+        <ul className="mt-8 grid w-full grid-cols-2 gap-2 text-left text-xs text-gray-500 sm:grid-cols-3">
+          {QUICK_TOOLS.map((t) => (
+            <li key={t.href}>
+              <Link href={t.href} className="block rounded-lg border border-gray-100 px-3 py-2 transition-colors hover:border-blue-200 hover:text-blue-600">
+                <strong className="block font-semibold">{t.name}</strong>
+                <span className="mt-0.5 block">{t.desc}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </main>
     </div>
   );
 }

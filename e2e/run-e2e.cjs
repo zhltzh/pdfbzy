@@ -39,10 +39,13 @@ function killProcessTree(pid) {
 }
 
 async function main() {
-  console.log(`\n🚀 启动生产服务器 (port ${PORT})...`);
+  console.log(`\n🚀 启动静态产物服务器 (port ${PORT})...`);
+  // output: "export" 项目不能用 `next start`；改用 npx serve 托管 out/。
   const server = spawn(
-    process.execPath,
-    [path.join(__dirname, "..", "node_modules", "next", "dist", "bin", "next"), "start", "-p", String(PORT)],
+    process.platform === "win32" ? "cmd" : "npx",
+    process.platform === "win32"
+      ? ["/c", "npx", "-y", "serve", "out", "-l", String(PORT), "--no-clipboard"]
+      : ["-y", "serve", "out", "-l", String(PORT), "--no-clipboard"],
     { stdio: ["ignore", "pipe", "pipe"], cwd: path.join(__dirname, "..") }
   );
   server.stdout.on("data", (d) => process.stdout.write(d));

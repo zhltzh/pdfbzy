@@ -1,0 +1,19 @@
+{
+  "Meta": {
+    "title": "Aixuno PDF - Free Online PDF Tools | Merge, Split, Convert, Sign",
+    "description": "25+ free online PDF tools that run entirely in your browser: merge, split, compress, convert, edit and sign PDFs. No sign-up, no upload — your files never leave your device.",
+    "keywords": "PDF tools, free PDF, merge PDF, split PDF, compress PDF, PDF converter, sign PDF, OCR PDF"
+  },
+  "Header": {
+    "tools": "All Tools",
+    "guides": "Guides"
+  },
+  "Footer": {
+    "tagline": "Free online PDF tools — everything runs in your browser.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "about": "About",
+    "contact": "Contact",
+    "copyright": "© {year} Aixuno PDF · Part of the Aixuno network"
+  }
+}

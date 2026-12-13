@@ -1,9 +1,11 @@
-import Link from "next/link";
+import { useLocale } from "next-intl";
 import { FileText } from "lucide-react";
-import { categories, availableTools, getToolBySlug } from "@/config/tools";
+import { categories, availableTools } from "@/config/tools";
 import { BUILT_TOOL_SLUGS } from "@/config/built-tools";
 import { ShareLinks } from "@/components/share-links";
 import { AIXUNO_SITES, CURRENT_SITE } from "@/config/sites";
+import { categoryText, toolText } from "@/lib/i18n-tool";
+import { Link } from "@/i18n/navigation";
 
 const CURRENT_SITE_ID = CURRENT_SITE;
 
@@ -13,6 +15,11 @@ const builtTools = availableTools.filter((t) =>
 );
 
 export function Footer() {
+  const locale = useLocale();
+  const isZh = locale === "zh";
+  const siteLabel = (site: (typeof AIXUNO_SITES)[number]) =>
+    locale === "zh" ? site.label : locale === "ko" ? site.labelKo : site.labelEn;
+
   return (
     <footer className="border-t bg-gray-50">
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
@@ -28,8 +35,11 @@ export function Footer() {
               </span>
             </Link>
             <p className="mt-3 text-sm text-gray-500">
-              免费在线 PDF 工具平台。
-              合并、拆分、转换、编辑、签名 PDF，全部免费，无需注册。
+              {isZh
+                ? "免费在线 PDF 工具平台。合并、拆分、转换、编辑、签名 PDF，全部免费，无需注册。"
+                : locale === "ko"
+                  ? "무료 온라인 PDF 도구 플랫폼. PDF 병합, 분할, 변환, 편집, 서명까지 모두 무료, 가입 불필요."
+                  : "Free online PDF tools. Merge, split, convert, edit and sign PDFs — always free, no sign-up."}
             </p>
           </div>
 
@@ -41,16 +51,16 @@ export function Footer() {
             return (
               <div key={cat.id}>
                 <h3 className="text-sm font-semibold text-gray-900">
-                  {cat.name}
+                  {categoryText(cat, locale).name}
                 </h3>
                 <ul className="mt-3 space-y-2">
                   {catTools.map((tool) => (
                     <li key={tool.id}>
                       <Link
-                        href={`/${tool.slug}`}
+                        href={`/${tool.slug}` as never}
                         className="text-sm text-gray-500 hover:text-primary transition-colors"
                       >
-                        {tool.name}
+                        {toolText(tool, locale).name}
                       </Link>
                     </li>
                   ))}
@@ -63,13 +73,13 @@ export function Footer() {
         {/* 站群导航 */}
         <div className="mt-8 border-t pt-6">
           <div className="text-xs font-semibold uppercase tracking-widest text-gray-400">
-            Aixuno 工具生态
+            {isZh ? "Aixuno 工具生态" : locale === "ko" ? "Aixuno 도구 생태계" : "Aixuno Tools"}
           </div>
-          <nav aria-label="Aixuno 站群" className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+          <nav aria-label={isZh ? "Aixuno 站群" : locale === "ko" ? "Aixuno 사이트 모음" : "Aixuno network"} className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm">
             {AIXUNO_SITES.map((site) =>
               site.id === CURRENT_SITE_ID ? (
                 <span key={site.id} aria-current="page" className="font-semibold text-gray-900">
-                  {site.label}
+                  {siteLabel(site)}
                 </span>
               ) : (
                 <a
@@ -77,7 +87,7 @@ export function Footer() {
                   href={site.href}
                   className="text-gray-500 transition-colors hover:text-primary"
                 >
-                  {site.label}
+                  {siteLabel(site)}
                 </a>
               )
             )}
@@ -89,19 +99,19 @@ export function Footer() {
           <div className="flex flex-col items-center justify-between gap-4 sm:flex-row">
             <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm">
               <Link href="/about" className="text-gray-500 hover:text-primary transition-colors">
-                关于我们
+                {isZh ? "关于我们" : locale === "ko" ? "소개" : "About"}
               </Link>
               <Link href="/privacy" className="text-gray-500 hover:text-primary transition-colors">
-                隐私政策
+                {isZh ? "隐私政策" : locale === "ko" ? "개인정보처리방침" : "Privacy Policy"}
               </Link>
               <Link href="/terms" className="text-gray-500 hover:text-primary transition-colors">
-                使用条款
+                {isZh ? "使用条款" : locale === "ko" ? "서비스 이용약관" : "Terms of Service"}
               </Link>
               <Link href="/contact" className="text-gray-500 hover:text-primary transition-colors">
-                联系我们
+                {isZh ? "联系我们" : locale === "ko" ? "문의하기" : "Contact"}
               </Link>
-              <Link href="/guides/" className="text-gray-500 hover:text-primary transition-colors">
-                PDF 教程
+              <Link href="/guides" className="text-gray-500 hover:text-primary transition-colors">
+                {isZh ? "PDF 教程" : locale === "ko" ? "PDF 가이드" : "PDF Guides"}
               </Link>
             </div>
             <p className="text-center text-sm text-gray-400">

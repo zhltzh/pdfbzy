@@ -1,0 +1,75 @@
+/** page-number 双语配方 */
+const L = `  const locale = useLocale();
+  const isZh = locale === "zh";
+  const L = {
+    posBottomCenter: isZh ? "底部居中" : "Bottom center",
+    posBottomRight: isZh ? "底部靠右" : "Bottom right",
+    posBottomLeft: isZh ? "底部靠左" : "Bottom left",
+    posTopCenter: isZh ? "顶部居中" : "Top center",
+    posTopRight: isZh ? "顶部靠右" : "Top right",
+    posTopLeft: isZh ? "顶部靠左" : "Top left",
+    fmtNumber: isZh ? "纯数字（1、2、3）" : "Plain numbers (1, 2, 3)",
+    fmtPageX: isZh ? "第 X 页" : "Page X",
+    fmtPageXOfY: isZh ? "第 X 页 / 共 Y 页" : "Page X of Y",
+    noFile: isZh ? "请先上传需要添加页码的 PDF 文件。" : "Upload the PDFs that need page numbers first.",
+    numbering: isZh ? "正在为每一页添加页码..." : "Adding page numbers…",
+    numberingFile: (n: string) => (isZh ? \`正在为 \${n} 添加页码...\` : \`Numbering \${n}…\`),
+    pageN: (cur: number, total: number) => (isZh ? \`第 \${cur}/\${total} 页...\` : \`page \${cur}/\${total}…\`),
+    emptyOut: isZh ? "生成的文件为空" : "Output is empty",
+    allFailed: isZh ? "所有文件都处理失败。" : "All files failed.",
+    someFailed: (n: number, names: string) =>
+      isZh ? \`\${n} 个文件处理失败：\${names}。其余已成功。\` : \`\${n} file\${n > 1 ? "s" : ""} failed: \${names}. The rest succeeded.\`,
+    join: isZh ? "、" : ", ",
+    cancelled: isZh ? "取消" : "cancel",
+    fallback: isZh ? "处理失败，请检查 PDF 文件是否有效。" : "Processing failed. Please check that the PDFs are valid.",
+    tipTitle: isZh ? "💡 使用提示" : "💡 Tips",
+    tipBody: isZh
+      ? "自动为每一页添加页码。支持页眉页脚六种位置、三种页码格式，可自定义起始页码和字号。"
+      : "Adds page numbers automatically: six positions, three formats, custom start number and font size.",
+    posLabel: isZh ? "页码位置" : "Position",
+    fmtLabel: isZh ? "页码格式" : "Format",
+    startLabel: isZh ? "起始页码" : "Start numbering at",
+    fontSize: (n: number) => (isZh ? \`字号：\${n}px\` : \`Font size: \${n}px\`),
+    processing: isZh ? "处理中..." : "Processing…",
+    addBtn: isZh ? "添加页码" : "Add page numbers",
+    cancel: isZh ? "取消处理" : "Cancel",
+    dropHint: isZh ? "沿用当前页码设置" : "Same numbering settings",
+  };
+`;
+
+module.exports = {
+  anchor: `  const [files, setFiles] = useState<File[]>([]);`,
+  L,
+  importLine: {
+    find: `import { getToolBySlug } from "@/config/tools";`,
+    add: `\nimport { useLocale } from "next-intl";`,
+  },
+  replaces: [
+    ['{ id: "bottom-center", label: "底部居中" }', '{ id: "bottom-center", label: L.posBottomCenter }'],
+    ['{ id: "bottom-right", label: "底部靠右" }', '{ id: "bottom-right", label: L.posBottomRight }'],
+    ['{ id: "bottom-left", label: "底部靠左" }', '{ id: "bottom-left", label: L.posBottomLeft }'],
+    ['{ id: "top-center", label: "顶部居中" }', '{ id: "top-center", label: L.posTopCenter }'],
+    ['{ id: "top-right", label: "顶部靠右" }', '{ id: "top-right", label: L.posTopRight }'],
+    ['{ id: "top-left", label: "顶部靠左" }', '{ id: "top-left", label: L.posTopLeft }'],
+    ['{ id: "number", label: "纯数字（1、2、3）" }', '{ id: "number", label: L.fmtNumber }'],
+    ['{ id: "page-x", label: "第 X 页" }', '{ id: "page-x", label: L.fmtPageX }'],
+    ['{ id: "page-x-of-y", label: "第 X 页 / 共 Y 页" }', '{ id: "page-x-of-y", label: L.fmtPageXOfY }'],
+    ['setError("请先上传需要添加页码的 PDF 文件。");', `setError(L.noFile);`],
+    ['setProgress("正在为每一页添加页码...");', `setProgress(L.numbering);`],
+    ['setProgress(`${prefix}正在为 ${file.name} 添加页码...`);', 'setProgress(`${prefix}${L.numberingFile(file.name)}`);'],
+    ['setProgress(`${prefix}第 ${cur}/${total} 页...`);', 'setProgress(`${prefix}${L.pageN(cur, total)}`);'],
+    ['throw new Error("生成的文件为空")', `throw new Error(L.emptyOut)`],
+    ['throw new Error("所有文件都处理失败。");', `throw new Error(L.allFailed);`],
+    ['`${failed.length} 个文件处理失败：${failed.join("、")}。其余已成功。`', 'L.someFailed(failed.length, failed.join(L.join))'],
+    ['friendlyError(err, "处理失败，请检查 PDF 文件是否有效。")', 'friendlyError(err, L.fallback)'],
+    ['<p className="font-medium">💡 使用提示</p>', '<p className="font-medium">{L.tipTitle}</p>'],
+    ['页码位置', '{L.posLabel}'],
+    ['页码格式', '{L.fmtLabel}'],
+    ['起始页码', '{L.startLabel}'],
+    ['字号：{fontSize}px', '{L.fontSize(fontSize)}'],
+    ['{progress || "处理中..."}', '{progress || L.processing}'],
+    ['"添加页码"', 'L.addBtn'],
+    ['取消处理', '{L.cancel}'],
+    ['dropHint="沿用当前页码设置"', 'dropHint={L.dropHint}'],
+  ],
+};

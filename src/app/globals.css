@@ -1,3 +1,8 @@
+/* AIXUNO shared design tokens (light/dark). Site components still use
+   hardcoded Tailwind colors; they migrate to these tokens in phase P4.
+   Dark-mode companion (aixuno-ui-auto-dark.css) is NOT imported yet. */
+@import "../styles/aixuno-ui.css";
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;

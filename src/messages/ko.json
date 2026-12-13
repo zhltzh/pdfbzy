@@ -1,0 +1,19 @@
+{
+  "Meta": {
+    "title": "Aixuno PDF - 무료 온라인 PDF 도구 | 병합, 분할, 변환, 편집, 서명",
+    "description": "25가지가 넘는 무료 온라인 PDF 도구. 병합, 분할, 압축, 변환, 편집, 서명까지 가입 없이 브라우저에서 로컬로 처리해 문서 프라이버시를 지킵니다.",
+    "keywords": "PDF 도구, 온라인 PDF, 무료 PDF, PDF 편집, PDF 변환, PDF 병합, PDF 분할, PDF 압축, PDF 서명"
+  },
+  "Header": {
+    "tools": "모든 도구",
+    "guides": "PDF 가이드"
+  },
+  "Footer": {
+    "tagline": "무료 온라인 PDF 도구, 모두 브라우저에서 로컬로 완료됩니다.",
+    "privacy": "개인정보처리방침",
+    "terms": "서비스 이용약관",
+    "about": "소개",
+    "contact": "문의하기",
+    "copyright": "© {year} Aixuno PDF · Aixuno 계열 사이트"
+  }
+}
