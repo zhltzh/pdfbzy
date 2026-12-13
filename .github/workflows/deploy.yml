@@ -72,15 +72,8 @@ jobs:
             JSON=$(printf '%s\n' "${URLS}" | jq -R . | jq -sc .)
             curl -s -X POST "https://api.indexnow.org/IndexNow" \
               -H "Content-Type: application/json; charset=utf-8" \
-<<<<<<< HEAD
-              -d "{\"host\":\"pdf.aixuno.com\",\"key\":\"d46cae43b08bae37858a766e2fb321bf\",\"urlList\":${JSON}}" || true
-          else
-            echo "sitemap empty, ping homepage only"
-            curl -s "https://api.indexnow.org/indexnow?url=https://pdf.aixuno.com/&key=d46cae43b08bae37858a766e2fb321bf" || true
-=======
               -d "{\"host\":\"pdf.aixuno.com\",\"key\":\"3b1cead5e362008c647f35b212814f68\",\"urlList\":${JSON}}" || true
           else
             echo "sitemap empty, ping homepage only"
             curl -s "https://api.indexnow.org/indexnow?url=https://pdf.aixuno.com/&key=3b1cead5e362008c647f35b212814f68" || true
->>>>>>> 9641cb4 (feat(i18n/brand/seo): next-intl [locale] migration (en/zh/ko, in progress — CI build may not pass yet, Pages keeps serving last good build); rebrand PDFBzy→Aixuno PDF sitewide; regenerate brand og-image; IndexNow auto-ping + site-group key)
           fi
