@@ -37,15 +37,10 @@ export function getToolMetadata(slug: string, locale: string): Metadata {
       },
     },
     openGraph: {
-<<<<<<< HEAD
-      title: `${tool.name} - 免费在线工具 | Aixuno PDF`,
-      description: desc,
-      url: `https://pdf.aixuno.com/${slug}`,
-=======
+
       title: ogTitle,
       description: desc,
       url: canonical,
->>>>>>> 9641cb4 (feat(i18n/brand/seo): next-intl [locale] migration (en/zh/ko, in progress — CI build may not pass yet, Pages keeps serving last good build); rebrand PDFBzy→Aixuno PDF sitewide; regenerate brand og-image; IndexNow auto-ping + site-group key)
       siteName: "Aixuno PDF",
       type: "website",
       locale: isZh ? "zh_CN" : isKo ? "ko_KR" : "en_US",
@@ -54,23 +49,17 @@ export function getToolMetadata(slug: string, locale: string): Metadata {
           url: "/og-image.png",
           width: 1200,
           height: 630,
-<<<<<<< HEAD
-          alt: `Aixuno PDF ${tool.name} - 免费在线 PDF 工具`,
-=======
+
           alt: isZh
             ? `Aixuno PDF ${copy.name} - 免费在线 PDF 工具`
             : `Aixuno PDF ${copy.name} - Free Online PDF Tool`,
->>>>>>> 9641cb4 (feat(i18n/brand/seo): next-intl [locale] migration (en/zh/ko, in progress — CI build may not pass yet, Pages keeps serving last good build); rebrand PDFBzy→Aixuno PDF sitewide; regenerate brand og-image; IndexNow auto-ping + site-group key)
         },
       ],
     },
     twitter: {
       card: "summary_large_image",
-<<<<<<< HEAD
-      title: `${tool.name} - 免费在线工具 | Aixuno PDF`,
-=======
+
       title: ogTitle,
->>>>>>> 9641cb4 (feat(i18n/brand/seo): next-intl [locale] migration (en/zh/ko, in progress — CI build may not pass yet, Pages keeps serving last good build); rebrand PDFBzy→Aixuno PDF sitewide; regenerate brand og-image; IndexNow auto-ping + site-group key)
       description: desc,
       images: ["/og-image.png"],
     },

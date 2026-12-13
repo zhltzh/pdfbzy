@@ -141,13 +141,9 @@ export function ToolLayout({
               __html: JSON.stringify({
                 "@context": "https://schema.org",
                 "@type": "SoftwareApplication",
-<<<<<<< HEAD
-                name: `Aixuno PDF ${tool.name} 在线工具`,
-                url: `https://pdf.aixuno.com/${tool.slug}`,
-=======
+
                 name: locale === "zh" ? `Aixuno PDF ${copy.name} 在线工具` : `Aixuno PDF ${copy.name}`,
                 url: `https://pdf.aixuno.com${localePrefix}/${tool.slug}`,
->>>>>>> 9641cb4 (feat(i18n/brand/seo): next-intl [locale] migration (en/zh/ko, in progress — CI build may not pass yet, Pages keeps serving last good build); rebrand PDFBzy→Aixuno PDF sitewide; regenerate brand og-image; IndexNow auto-ping + site-group key)
                 applicationCategory: "UtilitiesApplication",
                 operatingSystem: "Any",
                 offers: { "@type": "Offer", price: "0", priceCurrency: isZh ? "CNY" : "USD" },
