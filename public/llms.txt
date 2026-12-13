@@ -54,3 +54,16 @@
 - https://image.aixuno.com — image editing and conversion
 - https://compress.aixuno.com — file compressor
 - https://bg.aixuno.com — background removal
+
+## Aixuno tool family
+
+- Markdown conversion: https://aixuno.com/
+- Image batch processing: https://image.aixuno.com/
+- File compression: https://compress.aixuno.com/
+- PDF tools: https://pdf.aixuno.com/
+- AI background removal: https://bg.aixuno.com/
+- Document scanner: https://scan.aixuno.com/
+- ID photo maker: https://idphoto.aixuno.com/
+- Old photo restoration: https://restore.aixuno.com/
+- Video watermark removal: https://watermark.aixuno.com/
+- Dev utilities: https://devtools.aixuno.com/
