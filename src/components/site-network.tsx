@@ -12,6 +12,7 @@ const TONE: Record<AixunoSiteId, string> = {
   idphoto: "from-pink-400 to-rose-600",
   restore: "from-indigo-500 to-indigo-700",
   watermark: "from-cyan-500 to-blue-600",
+  devtools: "from-teal-500 to-teal-700",
 };
 
 const MARK: Record<AixunoSiteId, string> = {
@@ -24,6 +25,7 @@ const MARK: Record<AixunoSiteId, string> = {
   idphoto: "ID",
   restore: "FIX",
   watermark: "WM",
+  devtools: "DT",
 };
 
 export function SiteNetwork() {
