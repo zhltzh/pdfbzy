@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 const title = "使用条款";
 const description =
-  "PDFBzy 使用条款：免费在线 PDF 工具服务的使用规则、免责声明与用户责任说明。";
+  "Aixuno PDF 使用条款：免费在线 PDF 工具服务的使用规则、免责声明与用户责任说明。";
 const canonical = "https://pdf.aixuno.com/terms/";
 
 export const metadata: Metadata = {
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     title,
     description,
     url: canonical,
-    siteName: "PDFBzy",
+    siteName: "Aixuno PDF",
     type: "website",
     locale: "zh_CN",
     images: [{ url: "/og-image.png", width: 1200, height: 630 }],
@@ -35,14 +35,14 @@ export default function TermsPage() {
         <section>
           <h2 className="text-xl font-semibold text-gray-900">1. 服务说明</h2>
           <p className="mt-2">
-            PDFBzy 提供免费的在线 PDF 处理工具，所有工具在用户浏览器本地运行。
+            Aixuno PDF 提供免费的在线 PDF 处理工具，所有工具在用户浏览器本地运行。
             我们尽力保证服务的可用性和正确性，但不保证绝对无差错。
           </p>
         </section>
         <section>
           <h2 className="text-xl font-semibold text-gray-900">2. 服务免费原则</h2>
           <p className="mt-2">
-            PDFBzy 的核心工具保持永久免费。我们保留未来推出增值服务的权利，但任何付费功能都会明确标注。
+            Aixuno PDF 的核心工具保持永久免费。我们保留未来推出增值服务的权利，但任何付费功能都会明确标注。
           </p>
         </section>
         <section>
@@ -55,14 +55,14 @@ export default function TermsPage() {
         <section>
           <h2 className="text-xl font-semibold text-gray-900">4. 免责声明</h2>
           <p className="mt-2">
-            由于文件处理在本地区完成，PDFBzy 不存储任何用户文件，也不对因文件处理结果（包括但不限于处理错误、
+            由于文件处理在本地区完成，Aixuno PDF 不存储任何用户文件，也不对因文件处理结果（包括但不限于处理错误、
             数据损坏）产生的损失承担责任。重要文件请务必保留原件并自行验证处理结果。
           </p>
         </section>
         <section>
           <h2 className="text-xl font-semibold text-gray-900">5. 知识产权</h2>
           <p className="mt-2">
-            本网站的设计、代码、文案等知识产权归 PDFBzy 所有，未经许可不得复制或用于商业用途。
+            本网站的设计、代码、文案等知识产权归 Aixuno PDF 所有，未经许可不得复制或用于商业用途。
           </p>
         </section>
         <section>

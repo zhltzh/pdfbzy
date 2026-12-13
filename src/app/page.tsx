@@ -134,7 +134,7 @@ export default function Home() {
             </h1>
 
             <p className="mx-auto mt-5 max-w-xl text-base text-blue-100/85 sm:text-lg lg:mx-0">
-              PDFBzy 提供 {BUILT_TOOL_COUNT}+ 种免费在线 PDF 工具。
+              Aixuno PDF 提供 {BUILT_TOOL_COUNT}+ 种免费在线 PDF 工具。
               合并、拆分、转换、编辑、签名……全部在浏览器本地完成，不上传服务器。
             </p>
 
@@ -275,7 +275,7 @@ export default function Home() {
           <figure className="overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm">
             <img
               src="/tools-overview.webp"
-              alt="PDFBzy 工具总览界面：合并、拆分、压缩、转换、编辑等 PDF 工具按用途分组排列"
+              alt="Aixuno PDF 工具总览界面：合并、拆分、压缩、转换、编辑等 PDF 工具按用途分组排列"
               width="2560"
               height="4134"
               loading="lazy"
@@ -329,7 +329,7 @@ export default function Home() {
           <div className="text-center mb-14">
             <span className="text-xs font-extrabold uppercase tracking-[0.14em] text-primary">使用场景</span>
             <h2 className="mt-2 text-3xl font-bold text-gray-900 sm:text-4xl">
-              什么时候需要 PDFBzy？
+              什么时候需要 Aixuno PDF？
             </h2>
           </div>
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -355,7 +355,7 @@ export default function Home() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-14">
             <h2 className="text-3xl font-bold text-gray-900 sm:text-4xl">
-              为什么选择 PDFBzy？
+              为什么选择 Aixuno PDF？
             </h2>
           </div>
           <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
@@ -397,7 +397,7 @@ export default function Home() {
                 <thead>
                   <tr className="bg-gray-50">
                     <th className="px-4 py-3.5 text-left font-semibold text-gray-900">能力</th>
-                    <th className="bg-gradient-to-r from-blue-500 to-rose-500 px-4 py-3.5 text-center font-bold text-white">PDFBzy</th>
+                    <th className="bg-gradient-to-r from-blue-500 to-rose-500 px-4 py-3.5 text-center font-bold text-white">Aixuno PDF</th>
                     <th className="px-4 py-3.5 text-center font-semibold text-gray-600">云端 PDF 网站</th>
                     <th className="px-4 py-3.5 text-center font-semibold text-gray-600">桌面软件</th>
                   </tr>
@@ -448,33 +448,33 @@ export default function Home() {
               常见问题
             </h2>
             <p className="mt-4 text-lg text-gray-500">
-              关于 PDFBzy，你可能想知道这些
+              关于 Aixuno PDF，你可能想知道这些
             </p>
           </div>
           <div className="space-y-4">
             {[
               {
-                q: "PDFBzy 是免费的吗？",
-                a: "是的，PDFBzy 的所有工具都永久免费使用，无水印、无次数限制、无需付费订阅。我们希望通过免费的工具帮助用户轻松处理 PDF 文件。",
+                q: "Aixuno PDF 是免费的吗？",
+                a: "是的，Aixuno PDF 的所有工具都永久免费使用，无水印、无次数限制、无需付费订阅。我们希望通过免费的工具帮助用户轻松处理 PDF 文件。",
               },
               {
                 q: "我的文件会上传到服务器吗？",
-                a: "不会。PDFBzy 的所有工具都在浏览器本地处理文件，你的 PDF 和图片数据不会上传到任何服务器，从源头保障文档隐私安全，即使离线断开网络，已上传的文件也能被完整处理。",
+                a: "不会。Aixuno PDF 的所有工具都在浏览器本地处理文件，你的 PDF 和图片数据不会上传到任何服务器，从源头保障文档隐私安全，即使离线断开网络，已上传的文件也能被完整处理。",
               },
               {
                 q: "需要注册账号才能使用吗？",
-                a: "不需要。PDFBzy 无需注册、无需登录，打开浏览器即可使用所有工具，即用即走，不留下任何个人信息。",
+                a: "不需要。Aixuno PDF 无需注册、无需登录，打开浏览器即可使用所有工具，即用即走，不留下任何个人信息。",
               },
               {
-                q: "PDFBzy 支持哪些设备？",
-                a: "PDFBzy 基于 Web 技术构建，支持 Windows、macOS、Linux、Android、iOS 等所有主流平台，只要有浏览器就能使用，包括 Chrome、Edge、Safari、Firefox 等。",
+                q: "Aixuno PDF 支持哪些设备？",
+                a: "Aixuno PDF 基于 Web 技术构建，支持 Windows、macOS、Linux、Android、iOS 等所有主流平台，只要有浏览器就能使用，包括 Chrome、Edge、Safari、Firefox 等。",
               },
               {
                 q: "可以处理多大的 PDF 文件？",
                 a: "单个文件最大支持 50MB。绝大多数日常文档都在此范围内。对于超大文件，建议先拆分或压缩后再处理。",
               },
               {
-                q: "PDFBzy 支持哪些 PDF 操作？",
+                q: "Aixuno PDF 支持哪些 PDF 操作？",
                 a: `目前提供 ${BUILT_TOOL_COUNT}+ 种工具，覆盖合并、拆分、旋转、删除、提取、裁剪、重排、插入、加密解密、签名、图片转换等常用功能，并且持续新增中。`,
               },
             ].map((item) => (
@@ -507,10 +507,10 @@ export default function Home() {
             mainEntity: [
               {
                 "@type": "Question",
-                name: "PDFBzy 是免费的吗？",
+                name: "Aixuno PDF 是免费的吗？",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "是的，PDFBzy 的所有工具都永久免费使用，无水印、无次数限制、无需付费订阅。",
+                  text: "是的，Aixuno PDF 的所有工具都永久免费使用，无水印、无次数限制、无需付费订阅。",
                 },
               },
               {
@@ -518,7 +518,7 @@ export default function Home() {
                 name: "我的文件会上传到服务器吗？",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "不会。PDFBzy 的所有工具都在浏览器本地处理文件，PDF 和图片数据不会上传到任何服务器，保障文档隐私安全。",
+                  text: "不会。Aixuno PDF 的所有工具都在浏览器本地处理文件，PDF 和图片数据不会上传到任何服务器，保障文档隐私安全。",
                 },
               },
               {
@@ -526,15 +526,15 @@ export default function Home() {
                 name: "需要注册账号才能使用吗？",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "不需要。PDFBzy 无需注册、无需登录，打开浏览器即可使用所有工具，即用即走。",
+                  text: "不需要。Aixuno PDF 无需注册、无需登录，打开浏览器即可使用所有工具，即用即走。",
                 },
               },
               {
                 "@type": "Question",
-                name: "PDFBzy 支持哪些设备？",
+                name: "Aixuno PDF 支持哪些设备？",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "PDFBzy 基于 Web 技术构建，支持 Windows、macOS、Linux、Android、iOS 等所有主流平台，有浏览器就能使用。",
+                  text: "Aixuno PDF 基于 Web 技术构建，支持 Windows、macOS、Linux、Android、iOS 等所有主流平台，有浏览器就能使用。",
                 },
               },
               {
@@ -547,7 +547,7 @@ export default function Home() {
               },
               {
                 "@type": "Question",
-                name: "PDFBzy 支持哪些 PDF 操作？",
+                name: "Aixuno PDF 支持哪些 PDF 操作？",
                 acceptedAnswer: {
                   "@type": "Answer",
                   text: `目前提供 ${BUILT_TOOL_COUNT}+ 种工具，覆盖合并、拆分、旋转、编辑、加密、签名、转换等常用功能，并持续新增。`,
@@ -563,7 +563,7 @@ export default function Home() {
         <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#0c1330] via-[#131b3f] to-[#2b1030] px-6 py-16 text-center shadow-2xl sm:py-20">
           <div className="pointer-events-none absolute -top-24 left-1/2 h-56 w-[36rem] -translate-x-1/2 rounded-full bg-blue-400/25 blur-3xl" />
           <h2 className="relative text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
-            开始免费使用 PDFBzy
+            开始免费使用 Aixuno PDF
           </h2>
           <p className="relative mx-auto mt-3 max-w-xl text-sm text-slate-300 sm:text-base">
             无需注册，无需下载，打开浏览器即可处理你的 PDF 文件。

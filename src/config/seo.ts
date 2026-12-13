@@ -19,10 +19,10 @@ export function getToolMetadata(slug: string): Metadata {
       canonical: `https://pdf.aixuno.com/${slug}`,
     },
     openGraph: {
-      title: `${tool.name} - 免费在线工具 | PDFBzy`,
+      title: `${tool.name} - 免费在线工具 | Aixuno PDF`,
       description: desc,
       url: `https://pdf.aixuno.com/${slug}`,
-      siteName: "PDFBzy",
+      siteName: "Aixuno PDF",
       type: "website",
       locale: "zh_CN",
       images: [
@@ -30,13 +30,13 @@ export function getToolMetadata(slug: string): Metadata {
           url: "/og-image.png",
           width: 1200,
           height: 630,
-          alt: `PDFBzy ${tool.name} - 免费在线 PDF 工具`,
+          alt: `Aixuno PDF ${tool.name} - 免费在线 PDF 工具`,
         },
       ],
     },
     twitter: {
       card: "summary_large_image",
-      title: `${tool.name} - 免费在线工具 | PDFBzy`,
+      title: `${tool.name} - 免费在线工具 | Aixuno PDF`,
       description: desc,
       images: ["/og-image.png"],
     },

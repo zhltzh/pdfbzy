@@ -3,7 +3,7 @@ import Link from "next/link";
 import { FileQuestion } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: { absolute: "页面未找到 - PDFBzy" },
+  title: { absolute: "页面未找到 - Aixuno PDF" },
   robots: { index: false, follow: true },
 };
 

@@ -150,10 +150,10 @@ export function getGuideMetadata(slug: string): Metadata {
       canonical: url,
     },
     openGraph: {
-      title: `${guide.title} - PDFBzy`,
+      title: `${guide.title} - Aixuno PDF`,
       description: guide.description,
       url,
-      siteName: "PDFBzy",
+      siteName: "Aixuno PDF",
       type: "article",
       locale: "zh_CN",
       images: [
@@ -167,7 +167,7 @@ export function getGuideMetadata(slug: string): Metadata {
     },
     twitter: {
       card: "summary_large_image",
-      title: `${guide.title} - PDFBzy`,
+      title: `${guide.title} - Aixuno PDF`,
       description: guide.description,
       images: ["/og-image.png"],
     },

@@ -102,7 +102,7 @@ export function GuideArticle({ guide, faq, children }: GuideArticleProps) {
             {guide.title}
           </h1>
           <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-gray-400">
-            <span>PDFBzy 教程</span>
+            <span>Aixuno PDF 教程</span>
             <time dateTime={guide.dateModified}>
               更新于 {guide.dateModified}
             </time>
@@ -209,12 +209,12 @@ export function GuideArticle({ guide, faq, children }: GuideArticleProps) {
               inLanguage: "zh-CN",
               author: {
                 "@type": "Organization",
-                name: "PDFBzy",
+                name: "Aixuno PDF",
                 url: "https://pdf.aixuno.com/",
               },
               publisher: {
                 "@type": "Organization",
-                name: "PDFBzy",
+                name: "Aixuno PDF",
                 logo: {
                   "@type": "ImageObject",
                   url: "https://pdf.aixuno.com/favicon.png",

@@ -10,21 +10,21 @@ export const metadata: Metadata = {
     absolute: "PDF 使用教程 - 免费在线 PDF 工具",
   },
   description:
-    "PDFBzy 出品的 PDF 使用教程：压缩到 1MB、提取页面、扫描件转文字、加水印、合并、加页码、转 JPG、删除密码，每篇都给出可直接照做的步骤和对应免费工具。",
+    "Aixuno PDF 出品的 PDF 使用教程：压缩到 1MB、提取页面、扫描件转文字、加水印、合并、加页码、转 JPG、删除密码，每篇都给出可直接照做的步骤和对应免费工具。",
   alternates: { canonical: url },
   openGraph: {
-    title: "PDF 使用教程 - 免费在线 PDF 工具 | PDFBzy",
+    title: "PDF 使用教程 - 免费在线 PDF 工具 | Aixuno PDF",
     description:
       "8 篇 PDF 实操教程，覆盖压缩、拆分提取、OCR、水印、合并、页码、转图片、解密，全部附免费在线工具。",
     url,
-    siteName: "PDFBzy",
+    siteName: "Aixuno PDF",
     type: "website",
     locale: "zh_CN",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "PDF 使用教程" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "PDF 使用教程 - 免费在线 PDF 工具 | PDFBzy",
+    title: "PDF 使用教程 - 免费在线 PDF 工具 | Aixuno PDF",
     description: "8 篇 PDF 实操教程，每篇都附可直接使用的免费在线工具。",
     images: ["/og-image.png"],
   },
@@ -116,12 +116,12 @@ export default function GuidesPage() {
               "@type": "CollectionPage",
               name: "PDF 使用教程",
               description:
-                "PDFBzy 出品的 PDF 实操教程，覆盖压缩、提取、OCR、水印、合并、页码、转图片与解密。",
+                "Aixuno PDF 出品的 PDF 实操教程，覆盖压缩、提取、OCR、水印、合并、页码、转图片与解密。",
               url,
               inLanguage: "zh-CN",
               isPartOf: {
                 "@type": "WebSite",
-                name: "PDFBzy",
+                name: "Aixuno PDF",
                 url: "https://pdf.aixuno.com/",
               },
               hasPart: GUIDES.map((guide) => ({

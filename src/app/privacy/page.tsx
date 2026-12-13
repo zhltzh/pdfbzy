@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 const title = "隐私政策";
 const description =
-  "PDFBzy 隐私政策：所有 PDF 处理在浏览器本地完成，文件不上传服务器，我们不会收集、存储或分享你的文档数据。";
+  "Aixuno PDF 隐私政策：所有 PDF 处理在浏览器本地完成，文件不上传服务器，我们不会收集、存储或分享你的文档数据。";
 const canonical = "https://pdf.aixuno.com/privacy/";
 
 export const metadata: Metadata = {
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     title,
     description,
     url: canonical,
-    siteName: "PDFBzy",
+    siteName: "Aixuno PDF",
     type: "website",
     locale: "zh_CN",
     images: [{ url: "/og-image.png", width: 1200, height: 630 }],
@@ -35,7 +35,7 @@ export default function PrivacyPage() {
         <section>
           <h2 className="text-xl font-semibold text-gray-900">1. 我们收集什么</h2>
           <p className="mt-2">
-            PDFBzy 的核心原则是<strong>本地处理</strong>。我们的 PDF 工具全部在您的浏览器中运行，
+            Aixuno PDF 的核心原则是<strong>本地处理</strong>。我们的 PDF 工具全部在您的浏览器中运行，
             您的文件和文档内容<strong>永远不会上传到我们的服务器</strong>，因此我们不会收集您的文档数据。
           </p>
           <p className="mt-2">
@@ -46,7 +46,7 @@ export default function PrivacyPage() {
         <section>
           <h2 className="text-xl font-semibold text-gray-900">2. 文件数据如何处理</h2>
           <p className="mt-2">
-            您在 PDFBzy 上传的文件仅在你的浏览器内存中处理。关闭或刷新页面后，
+            您在 Aixuno PDF 上传的文件仅在你的浏览器内存中处理。关闭或刷新页面后，
             文件数据立即销毁，不留存、不复制、不备份。
           </p>
         </section>

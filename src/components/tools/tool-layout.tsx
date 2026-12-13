@@ -126,7 +126,7 @@ export function ToolLayout({
               __html: JSON.stringify({
                 "@context": "https://schema.org",
                 "@type": "SoftwareApplication",
-                name: `PDFBzy ${tool.name} 在线工具`,
+                name: `Aixuno PDF ${tool.name} 在线工具`,
                 url: `https://pdf.aixuno.com/${tool.slug}`,
                 applicationCategory: "UtilitiesApplication",
                 operatingSystem: "Any",

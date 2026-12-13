@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 const title = "联系我们";
 const description =
-  "联系 PDFBzy 团队：如有建议、问题反馈或合作意向，欢迎随时联系我们。";
+  "联系 Aixuno PDF 团队：如有建议、问题反馈或合作意向，欢迎随时联系我们。";
 const canonical = "https://pdf.aixuno.com/contact/";
 
 export const metadata: Metadata = {
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     title,
     description,
     url: canonical,
-    siteName: "PDFBzy",
+    siteName: "Aixuno PDF",
     type: "website",
     locale: "zh_CN",
     images: [{ url: "/og-image.png", width: 1200, height: 630 }],
@@ -62,7 +62,7 @@ export default function ContactPage() {
         <h2 className="text-lg font-semibold text-blue-900">隐私保障</h2>
         <p className="mt-2 text-sm text-blue-700">
           请注意：请勿在邮件中发送包含敏感信息的 PDF 文件。
-          使用 PDFBzy 工具时，文件仅在你的浏览器本地处理，我们会始终保护你的隐私。
+          使用 Aixuno PDF 工具时，文件仅在你的浏览器本地处理，我们会始终保护你的隐私。
         </p>
       </div>
     </div>

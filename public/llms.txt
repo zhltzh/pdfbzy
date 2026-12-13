@@ -6,7 +6,7 @@
 
 ## Site
 
-- Name: Aixuno PDF
+- Name: Aixuno PDF (formerly PDFBzy)
 - Homepage: https://pdf.aixuno.com/
 - Purpose: edit and convert PDF files without uploading them
 - All tools: https://pdf.aixuno.com/tools

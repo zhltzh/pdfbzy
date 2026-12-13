@@ -105,7 +105,7 @@ export function Footer() {
               </Link>
             </div>
             <p className="text-center text-sm text-gray-400">
-              &copy; {new Date().getFullYear()} PDFBzy. All rights reserved.
+              &copy; {new Date().getFullYear()} Aixuno PDF. All rights reserved.
             </p>
           </div>
         </div>

@@ -48,7 +48,7 @@ export function ShareLinks() {
 
   useEffect(() => {
     setUrl(`${window.location.origin}${window.location.pathname}`);
-    setTitle(document.title.replace(/\s*[|｜-]\s*(PDFBzy|Aixuno)\s*$/, "").trim());
+    setTitle(document.title.replace(/\s*[|｜-]\s*(Aixuno PDF|Aixuno)\s*$/, "").trim());
   }, []);
 
   const handleCopy = async () => {

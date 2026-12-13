@@ -12,29 +12,29 @@ export const metadata: Metadata = {
     apple: "/favicon.png",
   },
   title: {
-    default: `PDFBzy - 免费在线 PDF 工具 | ${BUILT_TOOL_COUNT}+ 种合并、拆分、转换、编辑 PDF 工具`,
-    template: "%s - 免费在线 PDF 工具 | PDFBzy",
+    default: `Aixuno PDF - 免费在线 PDF 工具 | ${BUILT_TOOL_COUNT}+ 种合并、拆分、转换、编辑 PDF 工具`,
+    template: "%s - 免费在线 PDF 工具 | Aixuno PDF",
   },
   description:
-    `PDFBzy 提供 ${BUILT_TOOL_COUNT}+ 种免费在线 PDF 工具，包括合并、拆分、压缩、转换、编辑、签名等功能。无需注册、无需上传服务器、浏览器本地处理，保护你的文档隐私。`,
+    `Aixuno PDF 提供 ${BUILT_TOOL_COUNT}+ 种免费在线 PDF 工具，包括合并、拆分、压缩、转换、编辑、签名等功能。无需注册、无需上传服务器、浏览器本地处理，保护你的文档隐私。`,
   keywords: [
     "PDF工具", "在线PDF", "免费PDF", "PDF编辑", "PDF转换",
     "合并PDF", "拆分PDF", "压缩PDF", "PDF转Word", "图片转PDF",
     "PDF签名", "PDF解密", "PDF合并", "PDF拆分",
   ],
-  authors: [{ name: "PDFBzy" }],
-  creator: "PDFBzy",
-  publisher: "PDFBzy",
+  authors: [{ name: "Aixuno PDF" }],
+  creator: "Aixuno PDF",
+  publisher: "Aixuno PDF",
   metadataBase: new URL("https://pdf.aixuno.com"),
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "PDFBzy - 免费在线 PDF 工具",
+    title: "Aixuno PDF - 免费在线 PDF 工具",
     description:
       `${BUILT_TOOL_COUNT}+ 种免费在线 PDF 工具，合并、拆分、转换、编辑、签名，无需注册，浏览器本地处理，保护隐私。`,
     url: "https://pdf.aixuno.com",
-    siteName: "PDFBzy",
+    siteName: "Aixuno PDF",
     type: "website",
     locale: "zh_CN",
     images: [
@@ -42,13 +42,13 @@ export const metadata: Metadata = {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "PDFBzy - 免费在线 PDF 工具",
+        alt: "Aixuno PDF - 免费在线 PDF 工具",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "PDFBzy - 免费在线 PDF 工具",
+    title: "Aixuno PDF - 免费在线 PDF 工具",
     description:
       `${BUILT_TOOL_COUNT}+ 种免费在线 PDF 工具，合并、拆分、转换、编辑、签名，无需注册。`,
     images: ["/og-image.png"],
@@ -85,7 +85,7 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "WebSite",
-              name: "PDFBzy",
+              name: "Aixuno PDF",
               url: "https://pdf.aixuno.com",
               description: "免费在线 PDF 工具平台",
               potentialAction: {
@@ -118,7 +118,7 @@ export default function RootLayout({
               sameAs: ["https://github.com/zhltzh/pdfbzy"],
               subOrganization: {
                 "@type": "Organization",
-                name: "PDFBzy",
+                name: "Aixuno PDF",
                 url: "https://pdf.aixuno.com/",
               },
             }),
@@ -131,7 +131,7 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "SoftwareApplication",
-              name: "PDFBzy",
+              name: "Aixuno PDF",
               operatingSystem: "All",
               applicationCategory: "UtilitiesApplication",
               offers: {

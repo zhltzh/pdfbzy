@@ -537,9 +537,9 @@ export const tools: ToolDefinition[] = [
     slug: "tools",
     name: "所有工具",
     shortName: "全部",
-    description: "查看 PDFBzy 所有 PDF 在线工具",
+    description: "查看 Aixuno PDF 所有 PDF 在线工具",
     metaDescription:
-      "PDFBzy 提供全套免费 PDF 在线工具，包括合并、拆分、压缩、转换、编辑、签名等功能。全部免费使用。",
+      "Aixuno PDF 提供全套免费 PDF 在线工具，包括合并、拆分、压缩、转换、编辑、签名等功能。全部免费使用。",
     icon: PanelRight,
     category: "other",
     color: "from-slate-500 to-slate-600",

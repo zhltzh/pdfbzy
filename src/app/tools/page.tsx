@@ -13,13 +13,13 @@ export const metadata: Metadata = {
     absolute: `所有 PDF 在线工具 - ${BUILT_TOOL_COUNT}+ 种免费 PDF 处理工具`,
   },
   description:
-    `PDFBzy 提供 ${BUILT_TOOL_COUNT}+ 种免费在线 PDF 工具，包括合并、拆分、压缩、转换、编辑、签名等功能。全部免费使用，无需注册，浏览器本地处理。`,
+    `Aixuno PDF 提供 ${BUILT_TOOL_COUNT}+ 种免费在线 PDF 工具，包括合并、拆分、压缩、转换、编辑、签名等功能。全部免费使用，无需注册，浏览器本地处理。`,
   alternates: { canonical: "https://pdf.aixuno.com/tools" },
   openGraph: {
-    title: "所有 PDF 在线工具 - PDFBzy",
+    title: "所有 PDF 在线工具 - Aixuno PDF",
     description: `${BUILT_TOOL_COUNT}+ 种免费在线 PDF 工具，全部在浏览器本地处理，保护隐私。`,
     url: "https://pdf.aixuno.com/tools",
-    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "PDFBzy 所有 PDF 在线工具" }],
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Aixuno PDF 所有 PDF 在线工具" }],
   },
 };
 
