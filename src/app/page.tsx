@@ -3,7 +3,7 @@ import Link from "next/link";
 
 
 export const metadata: Metadata = {
-  title: "Aixuno PDF - Free Online PDF Tools",
+  title: "Free Online PDF Tools — Merge, Split, Convert & Sign | Aixuno PDF",
   description:
     "25+ free online PDF tools that run entirely in your browser. Merge, split, compress, convert, sign — nothing is uploaded.",
   robots: { index: false, follow: true },
