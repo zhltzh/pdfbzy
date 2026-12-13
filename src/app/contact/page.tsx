@@ -27,7 +27,7 @@ export const metadata: Metadata = {
 };
 
 export default function ContactPage() {
-  const mailto = "mailto:support@pdfbzy.com";
+  const mailto = "mailto:hello@aixuno.com";
   return (
     <div className="mx-auto max-w-3xl px-4 py-16 sm:px-6 lg:px-8">
       <h1 className="text-3xl font-bold text-gray-900">联系我们</h1>
@@ -41,7 +41,7 @@ export default function ContactPage() {
             href={mailto}
             className="mt-2 inline-block text-blue-600 hover:underline"
           >
-            support@pdfbzy.com
+            hello@aixuno.com
           </a>
           <p className="mt-1 text-sm text-gray-400">用于一般咨询与反馈</p>
         </div>

@@ -1,4 +1,4 @@
-# PDFBzy — complete content reference
+# Aixuno PDF — complete content reference
 
 > Free online PDF tools that run entirely in the browser.
 > Full text of every public page on https://pdf.aixuno.com, generated for language models.
@@ -7,45 +7,45 @@
 
 ## Contents
 
-- [PDFBzy - 免费在线 PDF 工具 | 22+ 种合并、拆分、转换、编辑 PDF 工具](https://pdf.aixuno.com/)
-- [关于我们 - 免费在线 PDF 工具 | PDFBzy](https://pdf.aixuno.com/about/)
-- [压缩 PDF - 免费在线 PDF 工具 | PDFBzy](https://pdf.aixuno.com/compress-pdf/)
-- [联系我们 - 免费在线 PDF 工具 | PDFBzy](https://pdf.aixuno.com/contact/)
-- [创建空白 PDF - 免费在线 PDF 工具 | PDFBzy](https://pdf.aixuno.com/create-blank-pdf/)
-- [裁剪 PDF - 免费在线 PDF 工具 | PDFBzy](https://pdf.aixuno.com/crop-pdf/)
-- [删除 PDF 页面 - 免费在线 PDF 工具 | PDFBzy](https://pdf.aixuno.com/delete-pages/)
-- [提取 PDF 页面 - 免费在线 PDF 工具 | PDFBzy](https://pdf.aixuno.com/extract-pages/)
-- [图片转 PDF - 免费在线 PDF 工具 | PDFBzy](https://pdf.aixuno.com/image-to-pdf/)
-- [插入 PDF 页面 - 免费在线 PDF 工具 | PDFBzy](https://pdf.aixuno.com/insert-pages/)
-- [JPG 转 PDF - 免费在线 PDF 工具 | PDFBzy](https://pdf.aixuno.com/jpg-to-pdf/)
-- [合并 PDF - 免费在线 PDF 工具 | PDFBzy](https://pdf.aixuno.com/merge-pdf/)
-- [OCR 文字识别 - 免费在线 PDF 工具 | PDFBzy](https://pdf.aixuno.com/ocr-text/)
-- [添加页码 - 免费在线 PDF 工具 | PDFBzy](https://pdf.aixuno.com/page-number/)
-- [PDF 文档信息 - 免费在线 PDF 工具 | PDFBzy](https://pdf.aixuno.com/pdf-info/)
-- [PDF 转 JPG - 免费在线 PDF 工具 | PDFBzy](https://pdf.aixuno.com/pdf-to-jpg/)
-- [PDF 转 PNG - 免费在线 PDF 工具 | PDFBzy](https://pdf.aixuno.com/pdf-to-png/)
-- [PNG 转 PDF - 免费在线 PDF 工具 | PDFBzy](https://pdf.aixuno.com/png-to-pdf/)
-- [隐私政策 - 免费在线 PDF 工具 | PDFBzy](https://pdf.aixuno.com/privacy/)
-- [加密 PDF - 免费在线 PDF 工具 | PDFBzy](https://pdf.aixuno.com/protect-pdf/)
-- [重排 PDF 页面 - 免费在线 PDF 工具 | PDFBzy](https://pdf.aixuno.com/reorder-pages/)
-- [旋转 PDF - 免费在线 PDF 工具 | PDFBzy](https://pdf.aixuno.com/rotate-pdf/)
-- [签署 PDF - 免费在线 PDF 工具 | PDFBzy](https://pdf.aixuno.com/sign-pdf/)
-- [拆分 PDF - 免费在线 PDF 工具 | PDFBzy](https://pdf.aixuno.com/split-pdf/)
-- [使用条款 - 免费在线 PDF 工具 | PDFBzy](https://pdf.aixuno.com/terms/)
+- [Aixuno PDF - 免费在线 PDF 工具 | 22+ 种合并、拆分、转换、编辑 PDF 工具](https://pdf.aixuno.com/)
+- [关于我们 - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/about/)
+- [压缩 PDF - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/compress-pdf/)
+- [联系我们 - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/contact/)
+- [创建空白 PDF - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/create-blank-pdf/)
+- [裁剪 PDF - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/crop-pdf/)
+- [删除 PDF 页面 - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/delete-pages/)
+- [提取 PDF 页面 - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/extract-pages/)
+- [图片转 PDF - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/image-to-pdf/)
+- [插入 PDF 页面 - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/insert-pages/)
+- [JPG 转 PDF - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/jpg-to-pdf/)
+- [合并 PDF - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/merge-pdf/)
+- [OCR 文字识别 - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/ocr-text/)
+- [添加页码 - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/page-number/)
+- [PDF 文档信息 - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/pdf-info/)
+- [PDF 转 JPG - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/pdf-to-jpg/)
+- [PDF 转 PNG - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/pdf-to-png/)
+- [PNG 转 PDF - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/png-to-pdf/)
+- [隐私政策 - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/privacy/)
+- [加密 PDF - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/protect-pdf/)
+- [重排 PDF 页面 - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/reorder-pages/)
+- [旋转 PDF - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/rotate-pdf/)
+- [签署 PDF - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/sign-pdf/)
+- [拆分 PDF - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/split-pdf/)
+- [使用条款 - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/terms/)
 - [所有 PDF 在线工具 - 22+ 种免费 PDF 处理工具](https://pdf.aixuno.com/tools/)
-- [解密 PDF - 免费在线 PDF 工具 | PDFBzy](https://pdf.aixuno.com/unlock-pdf/)
-- [添加水印 - 免费在线 PDF 工具 | PDFBzy](https://pdf.aixuno.com/watermark-pdf/)
+- [解密 PDF - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/unlock-pdf/)
+- [添加水印 - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/watermark-pdf/)
 
 ---
 
-## PDFBzy - 免费在线 PDF 工具 | 22+ 种合并、拆分、转换、编辑 PDF 工具
+## Aixuno PDF - 免费在线 PDF 工具 | 22+ 种合并、拆分、转换、编辑 PDF 工具
 
 URL: https://pdf.aixuno.com/
-Summary: PDFBzy 提供 22+ 种免费在线 PDF 工具，包括合并、拆分、压缩、转换、编辑、签名等功能。无需注册、无需上传服务器、浏览器本地处理，保护你的文档隐私。
+Summary: Aixuno PDF 提供 22+ 种免费在线 PDF 工具，包括合并、拆分、压缩、转换、编辑、签名等功能。无需注册、无需上传服务器、浏览器本地处理，保护你的文档隐私。
 
 完全免费 · 无需注册 · 即用即走
  PDF 处理， 就这么简单 
- PDFBzy 提供免费在线 PDF 工具。 合并、拆分、转换、编辑、签名……全部在浏览器本地完成，不上传服务器。
+ Aixuno PDF 提供免费在线 PDF 工具。 合并、拆分、转换、编辑、签名……全部在浏览器本地完成，不上传服务器。
 
  所有 PDF 工具，一应俱全
  从编辑、转换到安全保护，满足你所有的 PDF 处理需求
@@ -157,7 +157,7 @@ Summary: PDFBzy 提供 22+ 种免费在线 PDF 工具，包括合并、拆分、
  下载结果
  处理完成后直接下载
 
- 为什么选择 PDFBzy？
+ 为什么选择 Aixuno PDF？
 
  
  完全免费
@@ -200,42 +200,42 @@ Summary: PDFBzy 提供 22+ 种免费在线 PDF 工具，包括合并、拆分、
  无需注册
 
  常见问题
- 关于 PDFBzy，你可能想知道这些
+ 关于 Aixuno PDF，你可能想知道这些
 
- PDFBzy 是免费的吗？ 
- 是的，PDFBzy 的所有工具都永久免费使用，无水印、无次数限制、无需付费订阅。我们希望通过免费的工具帮助用户轻松处理 PDF 文件。
+ Aixuno PDF 是免费的吗？ 
+ 是的，Aixuno PDF 的所有工具都永久免费使用，无水印、无次数限制、无需付费订阅。我们希望通过免费的工具帮助用户轻松处理 PDF 文件。
 
  我的文件会上传到服务器吗？ 
- 不会。PDFBzy 的所有工具都在浏览器本地处理文件，你的 PDF 和图片数据不会上传到任何服务器，从源头保障文档隐私安全，即使离线断开网络，已上传的文件也能被完整处理。
+ 不会。Aixuno PDF 的所有工具都在浏览器本地处理文件，你的 PDF 和图片数据不会上传到任何服务器，从源头保障文档隐私安全，即使离线断开网络，已上传的文件也能被完整处理。
 
  需要注册账号才能使用吗？ 
- 不需要。PDFBzy 无需注册、无需登录，打开浏览器即可使用所有工具，即用即走，不留下任何个人信息。
+ 不需要。Aixuno PDF 无需注册、无需登录，打开浏览器即可使用所有工具，即用即走，不留下任何个人信息。
 
- PDFBzy 支持哪些设备？ 
- PDFBzy 基于 Web 技术构建，支持 Windows、macOS、Linux、Android、iOS 等所有主流平台，只要有浏览器就能使用，包括 Chrome、Edge、Safari、Firefox 等。
+ Aixuno PDF 支持哪些设备？ 
+ Aixuno PDF 基于 Web 技术构建，支持 Windows、macOS、Linux、Android、iOS 等所有主流平台，只要有浏览器就能使用，包括 Chrome、Edge、Safari、Firefox 等。
 
  可以处理多大的 PDF 文件？ 
  单个文件最大支持 50MB。绝大多数日常文档都在此范围内。对于超大文件，建议先拆分或压缩后再处理。
 
- PDFBzy 支持哪些 PDF 操作？ 
+ Aixuno PDF 支持哪些 PDF 操作？ 
  目前提供 22+ 种工具，覆盖合并、拆分、旋转、删除、提取、裁剪、重排、插入、加密解密、签名、图片转换等常用功能，并且持续新增中。
 
  
  
 
- 开始免费使用 PDFBzy
+ 开始免费使用 Aixuno PDF
  无需注册，无需下载，打开浏览器即可处理你的 PDF 文件。
  立即开始 浏览所有工具
 
 ---
 
-## 关于我们 - 免费在线 PDF 工具 | PDFBzy
+## 关于我们 - 免费在线 PDF 工具 | Aixuno PDF
 
 URL: https://pdf.aixuno.com/about/
-Summary: PDFBzy 是一个免费在线 PDF 工具平台，提供合并、拆分、转换、编辑、签名等 22+ 种 PDF 处理工具。所有工具在浏览器本地运行，无需注册，保护用户隐私。
+Summary: Aixuno PDF 是一个免费在线 PDF 工具平台，提供合并、拆分、转换、编辑、签名等 22+ 种 PDF 处理工具。所有工具在浏览器本地运行，无需注册，保护用户隐私。
 
-关于 PDFBzy
- PDFBzy 是一个专注于 PDF 处理的在线工具平台。我们的使命是让 PDF 处理变得简单、免费、安全，让每个人都能在浏览器中轻松完成各种 PDF 操作，无需安装任何软件。
+关于 Aixuno PDF
+ Aixuno PDF 是一个专注于 PDF 处理的在线工具平台。我们的使命是让 PDF 处理变得简单、免费、安全，让每个人都能在浏览器中轻松完成各种 PDF 操作，无需安装任何软件。
  我们的理念
  完全免费 ：所有工具永久免费使用，无水印、无次数限制。
  隐私优先 ：所有处理在浏览器本地完成，文件绝不离开你的设备。
@@ -243,13 +243,13 @@ Summary: PDFBzy 是一个免费在线 PDF 工具平台，提供合并、拆分�
  持续更新 ：不断新增工具，满足用户多样化的 PDF 处理需求。
 
  技术架构
- PDFBzy 使用先进的浏览器端 PDF 引擎（pdf-lib、PDF.js、Ghostscript WASM、Tesseract OCR）， 在客户端本地完成全部处理逻辑，包括合并拆分、压缩、转换、加密解密、文字识别等。 这意味着你的文档隐私得到最大程度保护，同时处理速度快、无需等待上传下载。
+ Aixuno PDF 使用先进的浏览器端 PDF 引擎（pdf-lib、PDF.js、Ghostscript WASM、Tesseract OCR）， 在客户端本地完成全部处理逻辑，包括合并拆分、压缩、转换、加密解密、文字识别等。 这意味着你的文档隐私得到最大程度保护，同时处理速度快、无需等待上传下载。
  联系我们
  如有任何问题、建议或合作意向，欢迎通过 联系我们页面 与我们取得联系。
 
 ---
 
-## 压缩 PDF - 免费在线 PDF 工具 | PDFBzy
+## 压缩 PDF - 免费在线 PDF 工具 | Aixuno PDF
 
 URL: https://pdf.aixuno.com/compress-pdf/
 Summary: 在线免费压缩 PDF 文件大小。基于 Ghostscript 专业引擎，多档压缩强度可选，浏览器本地处理文件不上传。
@@ -268,7 +268,7 @@ Summary: 在线免费压缩 PDF 文件大小。基于 Ghostscript 专业引擎�
  支持 PDF 格式
 
  关于 压缩 PDF
- PDFBzy 的「压缩 PDF」工具能大幅减小 PDF 文件体积，让文档更便于存储、传输和邮件发送。本工具基于 Ghostscript 专业压缩引擎（WebAssembly 编译），会在保留可读质量的前提下，对文档中的图片重新采样、对字体进行子集化、对数据流重新编码，压缩效果远超普通纯 JS 方案。
+ Aixuno PDF 的「压缩 PDF」工具能大幅减小 PDF 文件体积，让文档更便于存储、传输和邮件发送。本工具基于 Ghostscript 专业压缩引擎（WebAssembly 编译），会在保留可读质量的前提下，对文档中的图片重新采样、对字体进行子集化、对数据流重新编码，压缩效果远超普通纯 JS 方案。
  
  提供四档压缩强度：最大压缩（适合网页/邮件，可减少 70-85%）、推荐压缩（适合平板/手机阅读，约减少 45-55%）、打印质量（约减少 25-35%）、印刷品质（约减少 10-20%）。你可以根据使用场景灵活选择。
  
@@ -310,10 +310,10 @@ Summary: 在线免费压缩 PDF 文件大小。基于 Ghostscript 专业引擎�
 
 ---
 
-## 联系我们 - 免费在线 PDF 工具 | PDFBzy
+## 联系我们 - 免费在线 PDF 工具 | Aixuno PDF
 
 URL: https://pdf.aixuno.com/contact/
-Summary: 联系 PDFBzy 团队：如有建议、问题反馈或合作意向，欢迎随时联系我们。
+Summary: 联系 Aixuno PDF 团队：如有建议、问题反馈或合作意向，欢迎随时联系我们。
 
 联系我们
  有任何问题、功能建议或合作意向？欢迎点击下方邮件地址给我们写信。
@@ -325,11 +325,11 @@ Summary: 联系 PDFBzy 团队：如有建议、问题反馈或合作意向，欢
  提交功能建议 
 
  隐私保障
- 请注意：请勿在邮件中发送包含敏感信息的 PDF 文件。 使用 PDFBzy 工具时，文件仅在你的浏览器本地处理，我们会始终保护你的隐私。
+ 请注意：请勿在邮件中发送包含敏感信息的 PDF 文件。 使用 Aixuno PDF 工具时，文件仅在你的浏览器本地处理，我们会始终保护你的隐私。
 
 ---
 
-## 创建空白 PDF - 免费在线 PDF 工具 | PDFBzy
+## 创建空白 PDF - 免费在线 PDF 工具 | Aixuno PDF
 
 URL: https://pdf.aixuno.com/create-blank-pdf/
 Summary: 在线免费创建空白 PDF 文件。自定义页数、纸张尺寸（A4/Letter/A3 等）、方向，快速生成空白文档。
@@ -366,7 +366,7 @@ Summary: 在线免费创建空白 PDF 文件。自定义页数、纸张尺寸（
  创建空白 PDF 
 
  关于 创建空白 PDF
- PDFBzy 的「新建空白 PDF」工具让你无需任何软件即可创建标准的空白 PDF 文档。支持自定义页数（1-100 页）、多种标准纸张尺寸（A4、A3、A5、Letter、Legal 等）、页面方向（纵向/横向），生成的 PDF 完全符合标准，可直接用于打印、填表、作为模板基础。
+ Aixuno PDF 的「新建空白 PDF」工具让你无需任何软件即可创建标准的空白 PDF 文档。支持自定义页数（1-100 页）、多种标准纸张尺寸（A4、A3、A5、Letter、Legal 等）、页面方向（纵向/横向），生成的 PDF 完全符合标准，可直接用于打印、填表、作为模板基础。
 
 本工具在浏览器本地使用 pdf-lib 生成 PDF 结构，无需上传服务器，瞬间完成。生成的空白页无任何水印、页眉页脚，纯净标准。
 
@@ -406,7 +406,7 @@ Summary: 在线免费创建空白 PDF 文件。自定义页数、纸张尺寸（
 
 ---
 
-## 裁剪 PDF - 免费在线 PDF 工具 | PDFBzy
+## 裁剪 PDF - 免费在线 PDF 工具 | Aixuno PDF
 
 URL: https://pdf.aixuno.com/crop-pdf/
 Summary: 在线免费裁剪 PDF 页面边距，去除多余空白区域。支持自定义四边边距、预设模式，实时预览效果。
@@ -422,7 +422,7 @@ Summary: 在线免费裁剪 PDF 页面边距，去除多余空白区域。支持
  支持 PDF 格式 ，单文件最大 50MB
 
  关于 裁剪 PDF
- PDFBzy 的「裁剪 PDF」工具帮你精准去除 PDF 页面的多余空白边距，或按需调整页面可见区域。无论是扫描件留白过大、排版边距不统一、还是需要统一页面尺寸，都能通过可视化方式快速完成。
+ Aixuno PDF 的「裁剪 PDF」工具帮你精准去除 PDF 页面的多余空白边距，或按需调整页面可见区域。无论是扫描件留白过大、排版边距不统一、还是需要统一页面尺寸，都能通过可视化方式快速完成。
 
 本工具在浏览器本地运行，支持四边独立设置裁剪边距（毫米精度），提供「去除多余白边」「标准边距」「自定义」三种模式。实时预览裁剪后效果，所见即所得。
 
@@ -458,7 +458,7 @@ Summary: 在线免费裁剪 PDF 页面边距，去除多余空白区域。支持
 
 ---
 
-## 删除 PDF 页面 - 免费在线 PDF 工具 | PDFBzy
+## 删除 PDF 页面 - 免费在线 PDF 工具 | Aixuno PDF
 
 URL: https://pdf.aixuno.com/delete-pages/
 Summary: 在线免费删除 PDF 中不需要的页面。可视化页面选择，支持多选、全选、反选，精准移除指定页面。
@@ -477,7 +477,7 @@ Summary: 在线免费删除 PDF 中不需要的页面。可视化页面选择，
  支持 PDF 格式 ，单文件最大 50MB
 
  关于 删除 PDF 页面
- PDFBzy 的「删除 PDF 页面」工具让你能精准移除 PDF 文档中不需要的页面。所有页面以缩略图网格展示，点击选择要删除的页面，支持多选、全选、反选、范围选择，键盘方向键导航，操作直观高效。
+ Aixuno PDF 的「删除 PDF 页面」工具让你能精准移除 PDF 文档中不需要的页面。所有页面以缩略图网格展示，点击选择要删除的页面，支持多选、全选、反选、范围选择，键盘方向键导航，操作直观高效。
 
 本工具在浏览器本地运行，基于 pdf-lib 移除页面，生成新的 PDF 文件。原文件保持不变，删除操作不可撤销（生成新文件后原文件仍在），请操作前确认。
 
@@ -513,7 +513,7 @@ Summary: 在线免费删除 PDF 中不需要的页面。可视化页面选择，
 
 ---
 
-## 提取 PDF 页面 - 免费在线 PDF 工具 | PDFBzy
+## 提取 PDF 页面 - 免费在线 PDF 工具 | Aixuno PDF
 
 URL: https://pdf.aixuno.com/extract-pages/
 Summary: 在线免费提取 PDF 中的指定页面，将选中页面保存为新的 PDF 文件。无需上传服务器，浏览器本地处理，保护隐私。
@@ -529,7 +529,7 @@ Summary: 在线免费提取 PDF 中的指定页面，将选中页面保存为新
  支持 PDF 格式 ，单文件最大 50MB
 
  关于 提取 PDF 页面
- PDFBzy 的「提取 PDF 页面」工具让你能够从任意 PDF 文档中精准提取所需的页面，生成新的 PDF 文件。无论是从合同中提取关键条款页、从报告中摘取图表页、还是从电子书中导出特定章节，都能在几秒钟内完成。
+ Aixuno PDF 的「提取 PDF 页面」工具让你能够从任意 PDF 文档中精准提取所需的页面，生成新的 PDF 文件。无论是从合同中提取关键条款页、从报告中摘取图表页、还是从电子书中导出特定章节，都能在几秒钟内完成。
 
 本工具采用 pdf-lib 引擎在浏览器本地运行，你的文件永远不会上传到任何服务器，完全保障文档隐私和安全。支持任意页码组合提取，操作直观：上传 PDF → 点击选择页码 → 一键提取 → 下载结果。
 
@@ -569,7 +569,7 @@ Summary: 在线免费提取 PDF 中的指定页面，将选中页面保存为新
 
 ---
 
-## 图片转 PDF - 免费在线 PDF 工具 | PDFBzy
+## 图片转 PDF - 免费在线 PDF 工具 | Aixuno PDF
 
 URL: https://pdf.aixuno.com/image-to-pdf/
 Summary: 在线免费将图片（JPG/PNG）转换为 PDF。混合格式图片可批量合并为一个 PDF，浏览器本地处理零上传。
@@ -589,7 +589,7 @@ Summary: 在线免费将图片（JPG/PNG）转换为 PDF。混合格式图片可
  最多 20 个文件
 
  关于 图片转 PDF
- PDFBzy 的「图片转 PDF」工具支持将 JPG、PNG 等常见格式的图片转换为 PDF 文档。与单一格式工具不同，你可以混合上传不同类型图片，工具会自动识别并统一转换为 PDF 页面，合并为一个文档。
+ Aixuno PDF 的「图片转 PDF」工具支持将 JPG、PNG 等常见格式的图片转换为 PDF 文档。与单一格式工具不同，你可以混合上传不同类型图片，工具会自动识别并统一转换为 PDF 页面，合并为一个文档。
  
  本工具在浏览器本地运行，使用 pdf-lib 嵌入图片，保持原始分辨率和质量，图片数据完全不上传服务器。
  
@@ -629,7 +629,7 @@ Summary: 在线免费将图片（JPG/PNG）转换为 PDF。混合格式图片可
 
 ---
 
-## 插入 PDF 页面 - 免费在线 PDF 工具 | PDFBzy
+## 插入 PDF 页面 - 免费在线 PDF 工具 | Aixuno PDF
 
 URL: https://pdf.aixuno.com/insert-pages/
 Summary: 在线免费在 PDF 中插入页面。支持插入空白页、从其他 PDF 导入页面，指定插入位置，灵活组合文档。
@@ -646,7 +646,7 @@ Summary: 在线免费在 PDF 中插入页面。支持插入空白页、从其他
  支持 PDF 格式 ，单文件最大 50MB
 
  关于 插入 PDF 页面
- PDFBzy 的「插入 PDF 页面」工具让你能灵活地在现有 PDF 文档中添加新页面。支持两种插入模式：插入空白页（可指定数量、纸张规格）或从另一个 PDF 文件导入指定页面。可精确控制插入位置（第 N 页之前/之后、文档开头/结尾）。
+ Aixuno PDF 的「插入 PDF 页面」工具让你能灵活地在现有 PDF 文档中添加新页面。支持两种插入模式：插入空白页（可指定数量、纸张规格）或从另一个 PDF 文件导入指定页面。可精确控制插入位置（第 N 页之前/之后、文档开头/结尾）。
 
 本工具在浏览器本地运行，基于 pdf-lib 组合页面，生成新的 PDF 文件。原文件均不修改，操作私密安全。
 
@@ -690,7 +690,7 @@ Summary: 在线免费在 PDF 中插入页面。支持插入空白页、从其他
 
 ---
 
-## JPG 转 PDF - 免费在线 PDF 工具 | PDFBzy
+## JPG 转 PDF - 免费在线 PDF 工具 | Aixuno PDF
 
 URL: https://pdf.aixuno.com/jpg-to-pdf/
 Summary: 在线免费将 JPG/PNG 图片转换为 PDF 文档。支持多图合并为一个 PDF，自动适配页面尺寸，图片质量无损。
@@ -710,7 +710,7 @@ JPG 转 PDF
  最多 20 个文件
 
  关于 JPG 转 PDF
- PDFBzy 的「JPG 转 PDF」工具能将 JPG、PNG 格式的图片快速转换为标准 PDF 文档。支持单张图片转单页 PDF，也支持多张图片合并为一个多页 PDF 文档。每张图片自动适配页面尺寸，保持原始分辨率和色彩，无任何压缩损失。
+ Aixuno PDF 的「JPG 转 PDF」工具能将 JPG、PNG 格式的图片快速转换为标准 PDF 文档。支持单张图片转单页 PDF，也支持多张图片合并为一个多页 PDF 文档。每张图片自动适配页面尺寸，保持原始分辨率和色彩，无任何压缩损失。
 
 本工具在浏览器本地运行，使用 pdf-lib 嵌入图片生成 PDF，图片数据不上传服务器，隐私完全保障。转换速度极快，通常几秒内完成。
 
@@ -746,7 +746,7 @@ JPG 转 PDF
 
 ---
 
-## 合并 PDF - 免费在线 PDF 工具 | PDFBzy
+## 合并 PDF - 免费在线 PDF 工具 | Aixuno PDF
 
 URL: https://pdf.aixuno.com/merge-pdf/
 Summary: 在线免费合并多个 PDF 文件为一个文档。按上传顺序合并，浏览器本地处理，无需上传服务器，保护隐私。
@@ -766,7 +766,7 @@ Summary: 在线免费合并多个 PDF 文件为一个文档。按上传顺序合
  最多 10 个文件
 
  关于 合并 PDF
- PDFBzy 的「合并 PDF」工具让你能将多个 PDF 文件快速合并为一个完整的文档。无论是合并合同附件、整理报告章节、汇总发票单据、还是组合电子书章节，只需上传文件、调整顺序、一键合并。
+ Aixuno PDF 的「合并 PDF」工具让你能将多个 PDF 文件快速合并为一个完整的文档。无论是合并合同附件、整理报告章节、汇总发票单据、还是组合电子书章节，只需上传文件、调整顺序、一键合并。
 
 本工具采用 pdf-lib 引擎在浏览器本地运行，你的文件永远不会上传到任何服务器，完全保障文档隐私和安全。合并过程无损质量，保持原始页面的所有内容、格式、书签、链接等元素。
 
@@ -802,7 +802,7 @@ Summary: 在线免费合并多个 PDF 文件为一个文档。按上传顺序合
 
 ---
 
-## OCR 文字识别 - 免费在线 PDF 工具 | PDFBzy
+## OCR 文字识别 - 免费在线 PDF 工具 | Aixuno PDF
 
 URL: https://pdf.aixuno.com/ocr-text/
 Summary: 在线免费 OCR 文字识别工具。识别图片和扫描版 PDF 中的文字，支持中英文，浏览器本地提取可编辑文本。
@@ -821,7 +821,7 @@ OCR 文字识别
  支持 PDF、JPG、PNG 格式 ，单文件最大 50MB
 
  关于 OCR 文字识别
- PDFBzy 的「OCR 文字识别」工具能识别图片和扫描版 PDF 中的文字，将其提取为可编辑的纯文本。基于 Tesseract OCR 引擎（WebAssembly 编译），支持简体中文和英文识别，在浏览器本地运行，文件不会上传到服务器。
+ Aixuno PDF 的「OCR 文字识别」工具能识别图片和扫描版 PDF 中的文字，将其提取为可编辑的纯文本。基于 Tesseract OCR 引擎（WebAssembly 编译），支持简体中文和英文识别，在浏览器本地运行，文件不会上传到服务器。
  
  你只需上传图片（JPG/PNG）或 PDF 文件，工具会自动渲染每一页并进行文字识别，识别结果可以一键复制、下载为 TXT 文本或导出为文本 PDF。支持中文+英文混合识别，自动处理多页 PDF。
  
@@ -861,7 +861,7 @@ OCR 文字识别
 
 ---
 
-## 添加页码 - 免费在线 PDF 工具 | PDFBzy
+## 添加页码 - 免费在线 PDF 工具 | Aixuno PDF
 
 URL: https://pdf.aixuno.com/page-number/
 Summary: 在线免费给 PDF 添加页码。支持页眉页脚位置、多种页码格式、自定义字号和颜色，浏览器本地处理。
@@ -880,7 +880,7 @@ Summary: 在线免费给 PDF 添加页码。支持页眉页脚位置、多种页
  支持 PDF 格式
 
  关于 添加页码
- PDFBzy 的「添加页码」工具能为 PDF 文档快速添加页码和页眉页脚，让多页文档更规范、更易查阅。支持六种位置（底部居中/左右、顶部居中/左右）、三种格式（纯数字、第 X 页、第 X 页/共 X 页），并可自定义字号、颜色和起始页码。
+ Aixuno PDF 的「添加页码」工具能为 PDF 文档快速添加页码和页眉页脚，让多页文档更规范、更易查阅。支持六种位置（底部居中/左右、顶部居中/左右）、三种格式（纯数字、第 X 页、第 X 页/共 X 页），并可自定义字号、颜色和起始页码。
  
  页码通过 Canvas 渲染嵌入，中文格式完美显示，不会出现乱码。自动为每一页编号，页码从你指定的起始数字开始连续排列。
  
@@ -922,7 +922,7 @@ Summary: 在线免费给 PDF 添加页码。支持页眉页脚位置、多种页
 
 ---
 
-## PDF 文档信息 - 免费在线 PDF 工具 | PDFBzy
+## PDF 文档信息 - 免费在线 PDF 工具 | Aixuno PDF
 
 URL: https://pdf.aixuno.com/pdf-info/
 Summary: 在线免费查看 PDF 文档详细信息：页数、文件大小、元数据（作者、标题、创建时间等）。浏览器本地读取，不上传服务器。
@@ -938,7 +938,7 @@ PDF 文档信息
  支持 PDF 格式 ，单文件最大 50MB
 
  关于 PDF 文档信息
- PDFBzy 的「PDF 文档信息」工具让你能即时查看任意 PDF 文件的完整属性信息。无需安装任何软件，上传文件即刻显示：页数、文件大小、PDF 版本、标题、作者、主题、关键词、创建时间、修改时间、创建应用程序等元数据。
+ Aixuno PDF 的「PDF 文档信息」工具让你能即时查看任意 PDF 文件的完整属性信息。无需安装任何软件，上传文件即刻显示：页数、文件大小、PDF 版本、标题、作者、主题、关键词、创建时间、修改时间、创建应用程序等元数据。
 
 本工具在浏览器本地使用 pdf-lib 解析文件结构，不上传服务器，保护隐私。读取速度极快，通常在 1 秒内完成。还提供一键复制功能，方便记录或填写文档管理系统。
 
@@ -978,7 +978,7 @@ PDF 文档信息
 
 ---
 
-## PDF 转 JPG - 免费在线 PDF 工具 | PDFBzy
+## PDF 转 JPG - 免费在线 PDF 工具 | Aixuno PDF
 
 URL: https://pdf.aixuno.com/pdf-to-jpg/
 Summary: 在线免费将 PDF 每一页转换为 JPG 图片。基于 PDF.js 浏览器渲染，清晰度高，文件不上传服务器。
@@ -997,7 +997,7 @@ PDF 转 JPG
  支持 PDF 格式 ，单文件最大 50MB
 
  关于 PDF 转 JPG
- PDFBzy 的「PDF 转 JPG」工具能将 PDF 文档的每一页精准渲染为 JPG 图片。基于 PDF.js 渲染引擎，支持选择清晰度（标准/高清/超清），图片质量高、文字锐利，适合分享、插入文档或用于素材提取。
+ Aixuno PDF 的「PDF 转 JPG」工具能将 PDF 文档的每一页精准渲染为 JPG 图片。基于 PDF.js 渲染引擎，支持选择清晰度（标准/高清/超清），图片质量高、文字锐利，适合分享、插入文档或用于素材提取。
  
  本工具完全在浏览器本地运行，PDF 文件不会上传到任何服务器，隐私安全有保障。转换后每页生成一张独立 JPG 图片，可按页单独下载或一键下载全部。
  
@@ -1037,7 +1037,7 @@ PDF 转 JPG
 
 ---
 
-## PDF 转 PNG - 免费在线 PDF 工具 | PDFBzy
+## PDF 转 PNG - 免费在线 PDF 工具 | Aixuno PDF
 
 URL: https://pdf.aixuno.com/pdf-to-png/
 Summary: 在线免费将 PDF 每一页转换为 PNG 图片。无损格式、细节清晰，支持透明处理，浏览器本地渲染。
@@ -1056,7 +1056,7 @@ PDF 转 PNG
  支持 PDF 格式 ，单文件最大 50MB
 
  关于 PDF 转 PNG
- PDFBzy 的「PDF 转 PNG」工具能把 PDF 文档的每一页渲染为高保真 PNG 图片。PNG 采用无损压缩，文字和图像细节完美保留，色彩还原准确，是高质量输出的首选格式。
+ Aixuno PDF 的「PDF 转 PNG」工具能把 PDF 文档的每一页渲染为高保真 PNG 图片。PNG 采用无损压缩，文字和图像细节完美保留，色彩还原准确，是高质量输出的首选格式。
  
  本工具基于 PDF.js 在浏览器本地渲染，文件不上传服务器。支持选择清晰度倍率，适合需要高清图片的场景（设计素材、印刷、后期编辑）。
  
@@ -1092,7 +1092,7 @@ PDF 转 PNG
 
 ---
 
-## PNG 转 PDF - 免费在线 PDF 工具 | PDFBzy
+## PNG 转 PDF - 免费在线 PDF 工具 | Aixuno PDF
 
 URL: https://pdf.aixuno.com/png-to-pdf/
 Summary: 在线免费将 PNG 图片转换为 PDF 文档。支持多张 PNG 合并为一个 PDF，保留透明通道，浏览器本地处理。
@@ -1112,7 +1112,7 @@ PNG 转 PDF
  最多 20 个文件
 
  关于 PNG 转 PDF
- PDFBzy 的「PNG 转 PDF」工具专注于将 PNG 图片转换为 PDF 文档。支持单张 PNG 转单页 PDF，或批量上传多张 PNG 合并为一个多页 PDF。PNG 的透明背景在 PDF 中得以保留，适合图表、图标、截图等素材归档。
+ Aixuno PDF 的「PNG 转 PDF」工具专注于将 PNG 图片转换为 PDF 文档。支持单张 PNG 转单页 PDF，或批量上传多张 PNG 合并为一个多页 PDF。PNG 的透明背景在 PDF 中得以保留，适合图表、图标、截图等素材归档。
  
  本工具在浏览器本地运行，图片不上传服务器。使用 pdf-lib 将 PNG 无损嵌入 PDF，保持原始分辨率和质量。
  
@@ -1152,19 +1152,19 @@ PNG 转 PDF
 
 ---
 
-## 隐私政策 - 免费在线 PDF 工具 | PDFBzy
+## 隐私政策 - 免费在线 PDF 工具 | Aixuno PDF
 
 URL: https://pdf.aixuno.com/privacy/
-Summary: PDFBzy 隐私政策：所有 PDF 处理在浏览器本地完成，文件不上传服务器，我们不会收集、存储或分享你的文档数据。
+Summary: Aixuno PDF 隐私政策：所有 PDF 处理在浏览器本地完成，文件不上传服务器，我们不会收集、存储或分享你的文档数据。
 
 隐私政策
  更新日期：2026 年 8 月
  1. 我们收集什么
- PDFBzy 的核心原则是 本地处理 。我们的 PDF 工具全部在您的浏览器中运行， 您的文件和文档内容 永远不会上传到我们的服务器 ，因此我们不会收集您的文档数据。
+ Aixuno PDF 的核心原则是 本地处理 。我们的 PDF 工具全部在您的浏览器中运行， 您的文件和文档内容 永远不会上传到我们的服务器 ，因此我们不会收集您的文档数据。
  我们本身不设置任何数据采集功能。您在上传文件、使用工具的过程中，不涉及注册、登录、 表单填写等个人信息的收集。
 
  2. 文件数据如何处理
- 您在 PDFBzy 上传的文件仅在你的浏览器内存中处理。关闭或刷新页面后， 文件数据立即销毁，不留存、不复制、不备份。
+ 您在 Aixuno PDF 上传的文件仅在你的浏览器内存中处理。关闭或刷新页面后， 文件数据立即销毁，不留存、不复制、不备份。
 
  3. 网站日志与部署平台
  本站为纯静态网站，托管平台或网络服务商可能会按其默认配置保留基础的服务器访问日志 （如 IP 地址、请求时间、访问页面）以保障服务安全与稳定。我们本身不采集、不使用这些日志， 也不会将其用于任何形式的文档内容分析。
@@ -1180,7 +1180,7 @@ Summary: PDFBzy 隐私政策：所有 PDF 处理在浏览器本地完成，文�
 
 ---
 
-## 加密 PDF - 免费在线 PDF 工具 | PDFBzy
+## 加密 PDF - 免费在线 PDF 工具 | Aixuno PDF
 
 URL: https://pdf.aixuno.com/protect-pdf/
 Summary: 在线免费为 PDF 文件添加密码保护，设置打开密码，防止未授权访问。浏览器本地加密，文件不上传服务器。
@@ -1196,7 +1196,7 @@ Summary: 在线免费为 PDF 文件添加密码保护，设置打开密码，防
  支持 PDF 格式 ，单文件最大 50MB
 
  关于 加密 PDF
- PDFBzy 的「加密 PDF」工具让你能为任意 PDF 文档快速添加密码保护。设置打开密码后，只有知道密码的人才能打开查看文档内容，有效保护敏感信息不被泄露。
+ Aixuno PDF 的「加密 PDF」工具让你能为任意 PDF 文档快速添加密码保护。设置打开密码后，只有知道密码的人才能打开查看文档内容，有效保护敏感信息不被泄露。
 
 本工具使用 pdf-lib 在浏览器本地执行 AES-256 加密算法，你的文件和密码永远不会离开你的设备，也不会上传到任何服务器。加密过程通常在 1-3 秒内完成，支持自定义密码强度检测，实时显示密码安全等级（弱/中/强/极强）。
 
@@ -1236,7 +1236,7 @@ Summary: 在线免费为 PDF 文件添加密码保护，设置打开密码，防
 
 ---
 
-## 重排 PDF 页面 - 免费在线 PDF 工具 | PDFBzy
+## 重排 PDF 页面 - 免费在线 PDF 工具 | Aixuno PDF
 
 URL: https://pdf.aixuno.com/reorder-pages/
 Summary: 在线免费重排 PDF 页面顺序。拖拽页面即可直观调整排列，也支持按钮与键盘操作，所见即所得。
@@ -1252,7 +1252,7 @@ Summary: 在线免费重排 PDF 页面顺序。拖拽页面即可直观调整排
  支持 PDF 格式 ，单文件最大 50MB
 
  关于 重排 PDF 页面
- PDFBzy 的「重排 PDF 页面」工具让你能直观地调整 PDF 文档的页面顺序。所有页面以卡片形式展示，直接按住行拖拽即可重新排列，也可以用「移到最前」「上移」「下移」「移到最后」按钮精确调整，支持键盘方向键选中后微调，所见即所得。
+ Aixuno PDF 的「重排 PDF 页面」工具让你能直观地调整 PDF 文档的页面顺序。所有页面以卡片形式展示，直接按住行拖拽即可重新排列，也可以用「移到最前」「上移」「下移」「移到最后」按钮精确调整，支持键盘方向键选中后微调，所见即所得。
 
 本工具在浏览器本地运行，基于 pdf-lib 重新组织页面顺序，生成新的 PDF 文件。原文件保持不变，操作过程完全私密，文件不上传服务器。
 
@@ -1296,7 +1296,7 @@ Summary: 在线免费重排 PDF 页面顺序。拖拽页面即可直观调整排
 
 ---
 
-## 旋转 PDF - 免费在线 PDF 工具 | PDFBzy
+## 旋转 PDF - 免费在线 PDF 工具 | Aixuno PDF
 
 URL: https://pdf.aixuno.com/rotate-pdf/
 Summary: 在线免费旋转 PDF 页面方向。支持 90°/180°/270° 旋转，可选择旋转所有页面或指定页面。浏览器本地处理。
@@ -1315,7 +1315,7 @@ Summary: 在线免费旋转 PDF 页面方向。支持 90°/180°/270° 旋转，
  支持 PDF 格式 ，单文件最大 50MB
 
  关于 旋转 PDF
- PDFBzy 的「旋转 PDF」工具能快速修正 PDF 页面的方向。无论是扫描倒置的文档、横向扫描的合同、还是需要调整阅读方向的报告，只需选择旋转角度（90°顺时针、180°、90°逆时针）即可一键完成。
+ Aixuno PDF 的「旋转 PDF」工具能快速修正 PDF 页面的方向。无论是扫描倒置的文档、横向扫描的合同、还是需要调整阅读方向的报告，只需选择旋转角度（90°顺时针、180°、90°逆时针）即可一键完成。
 
 本工具在浏览器本地运行，基于 pdf-lib 修改页面旋转属性，无损质量，不重新渲染页面内容，处理速度极快。
 
@@ -1351,7 +1351,7 @@ Summary: 在线免费旋转 PDF 页面方向。支持 90°/180°/270° 旋转，
 
 ---
 
-## 签署 PDF - 免费在线 PDF 工具 | PDFBzy
+## 签署 PDF - 免费在线 PDF 工具 | Aixuno PDF
 
 URL: https://pdf.aixuno.com/sign-pdf/
 Summary: 在线免费为 PDF 添加电子签名。手绘签名或上传签名图片，自定义位置和大小，完全浏览器本地处理。
@@ -1370,7 +1370,7 @@ Summary: 在线免费为 PDF 添加电子签名。手绘签名或上传签名图
  支持 PDF 格式 ，单文件最大 50MB
 
  关于 签署 PDF
- PDFBzy 的「签署 PDF」工具让你能快速为 PDF 文档添加电子签名，告别打印、手写、扫描的繁琐流程。支持两种签名方式：直接在画板上手绘签名（鼠标或手指书写），或上传已有签名图片，选择签名位置和大小后一键嵌入 PDF。
+ Aixuno PDF 的「签署 PDF」工具让你能快速为 PDF 文档添加电子签名，告别打印、手写、扫描的繁琐流程。支持两种签名方式：直接在画板上手绘签名（鼠标或手指书写），或上传已有签名图片，选择签名位置和大小后一键嵌入 PDF。
  
  本工具在浏览器本地运行，你的 PDF 文件和签名数据不会上传到任何服务器，完全保障文档安全和签名隐私。签名默认放置在文档最后一页右下角，也可自定义位置（右下角、底部居中、右上角、居中）和大小（页面宽度的 10%-50%）。
  
@@ -1410,7 +1410,7 @@ Summary: 在线免费为 PDF 添加电子签名。手绘签名或上传签名图
 
 ---
 
-## 拆分 PDF - 免费在线 PDF 工具 | PDFBzy
+## 拆分 PDF - 免费在线 PDF 工具 | Aixuno PDF
 
 URL: https://pdf.aixuno.com/split-pdf/
 Summary: 在线免费将 PDF 按页拆分为多个独立文件。每页生成一个 PDF，或自定义拆分范围。浏览器本地处理，保护隐私。
@@ -1429,7 +1429,7 @@ Summary: 在线免费将 PDF 按页拆分为多个独立文件。每页生成一
  支持 PDF 格式 ，单文件最大 50MB
 
  关于 拆分 PDF
- PDFBzy 的「拆分 PDF」工具能将一个多页的 PDF 文档拆分为多个独立的 PDF 文件。支持两种模式：逐页拆分（每页生成一个文件）和范围拆分（指定页码范围生成文件）。
+ Aixuno PDF 的「拆分 PDF」工具能将一个多页的 PDF 文档拆分为多个独立的 PDF 文件。支持两种模式：逐页拆分（每页生成一个文件）和范围拆分（指定页码范围生成文件）。
 
 本工具在浏览器本地运行，文件不上传服务器。拆分过程无损质量，每个输出文件保持原始页面的完整内容和格式。
 
@@ -1465,27 +1465,27 @@ Summary: 在线免费将 PDF 按页拆分为多个独立文件。每页生成一
 
 ---
 
-## 使用条款 - 免费在线 PDF 工具 | PDFBzy
+## 使用条款 - 免费在线 PDF 工具 | Aixuno PDF
 
 URL: https://pdf.aixuno.com/terms/
-Summary: PDFBzy 使用条款：免费在线 PDF 工具服务的使用规则、免责声明与用户责任说明。
+Summary: Aixuno PDF 使用条款：免费在线 PDF 工具服务的使用规则、免责声明与用户责任说明。
 
 使用条款
  更新日期：2026 年 8 月
  1. 服务说明
- PDFBzy 提供免费的在线 PDF 处理工具，所有工具在用户浏览器本地运行。 我们尽力保证服务的可用性和正确性，但不保证绝对无差错。
+ Aixuno PDF 提供免费的在线 PDF 处理工具，所有工具在用户浏览器本地运行。 我们尽力保证服务的可用性和正确性，但不保证绝对无差错。
 
  2. 服务免费原则
- PDFBzy 的核心工具保持永久免费。我们保留未来推出增值服务的权利，但任何付费功能都会明确标注。
+ Aixuno PDF 的核心工具保持永久免费。我们保留未来推出增值服务的权利，但任何付费功能都会明确标注。
 
  3. 用户责任
  用户仅可处理自己拥有合法权利的文件。用户应对使用本服务处理文件的行为及其后果负全部责任， 包括确保不侵犯他人版权、隐私和其他合法权益。
 
  4. 免责声明
- 由于文件处理在本地区完成，PDFBzy 不存储任何用户文件，也不对因文件处理结果（包括但不限于处理错误、 数据损坏）产生的损失承担责任。重要文件请务必保留原件并自行验证处理结果。
+ 由于文件处理在本地区完成，Aixuno PDF 不存储任何用户文件，也不对因文件处理结果（包括但不限于处理错误、 数据损坏）产生的损失承担责任。重要文件请务必保留原件并自行验证处理结果。
 
  5. 知识产权
- 本网站的设计、代码、文案等知识产权归 PDFBzy 所有，未经许可不得复制或用于商业用途。
+ 本网站的设计、代码、文案等知识产权归 Aixuno PDF 所有，未经许可不得复制或用于商业用途。
 
  6. 条款变更
  我们保留修改本条款的权利。变更后的条款自发布时生效，继续使用本网站即视为接受新条款。
@@ -1495,7 +1495,7 @@ Summary: PDFBzy 使用条款：免费在线 PDF 工具服务的使用规则、�
 ## 所有 PDF 在线工具 - 22+ 种免费 PDF 处理工具
 
 URL: https://pdf.aixuno.com/tools/
-Summary: PDFBzy 提供 22+ 种免费在线 PDF 工具，包括合并、拆分、压缩、转换、编辑、签名等功能。全部免费使用，无需注册，浏览器本地处理。
+Summary: Aixuno PDF 提供 22+ 种免费在线 PDF 工具，包括合并、拆分、压缩、转换、编辑、签名等功能。全部免费使用，无需注册，浏览器本地处理。
 
 所有 PDF 在线工具
  免费在线处理 PDF 文件，全部工具无需注册、无需上传服务器，即用即走
@@ -1615,7 +1615,7 @@ Summary: PDFBzy 提供 22+ 种免费在线 PDF 工具，包括合并、拆分、
 
 ---
 
-## 解密 PDF - 免费在线 PDF 工具 | PDFBzy
+## 解密 PDF - 免费在线 PDF 工具 | Aixuno PDF
 
 URL: https://pdf.aixuno.com/unlock-pdf/
 Summary: 在线免费移除 PDF 文件的密码保护，输入密码即可解锁。浏览器本地处理，保障数据安全。
@@ -1631,7 +1631,7 @@ Summary: 在线免费移除 PDF 文件的密码保护，输入密码即可解锁
  支持 PDF 格式 ，单文件最大 50MB
 
  关于 解密 PDF
- PDFBzy 的「解密 PDF」工具帮你快速移除 PDF 文档的密码保护。只需上传加密文件并输入正确的打开密码，即可生成无密码保护的新 PDF 文件，方便后续编辑、打印或分享。
+ Aixuno PDF 的「解密 PDF」工具帮你快速移除 PDF 文档的密码保护。只需上传加密文件并输入正确的打开密码，即可生成无密码保护的新 PDF 文件，方便后续编辑、打印或分享。
 
 本工具在浏览器本地运行，你的文件和密码不会上传到任何服务器。解密过程会验证密码正确性，密码错误会提示重试。对于只有编辑权限密码（无打开密码）的文件，也可以直接移除限制。
 
@@ -1667,7 +1667,7 @@ Summary: 在线免费移除 PDF 文件的密码保护，输入密码即可解锁
 
 ---
 
-## 添加水印 - 免费在线 PDF 工具 | PDFBzy
+## 添加水印 - 免费在线 PDF 工具 | Aixuno PDF
 
 URL: https://pdf.aixuno.com/watermark-pdf/
 Summary: 在线免费给 PDF 添加文字水印。支持中文、自定义透明度与旋转角度、平铺或居中排版，浏览器本地处理。
@@ -1686,7 +1686,7 @@ Summary: 在线免费给 PDF 添加文字水印。支持中文、自定义透明
  支持 PDF 格式
 
  关于 添加水印
- PDFBzy 的「添加水印」工具能为 PDF 文档批量添加文字水印，有效保护文档版权和内容安全。支持中文水印内容，可自定义透明度、旋转角度、字号和颜色，并选择平铺铺满或居中显示两种排版方式。
+ Aixuno PDF 的「添加水印」工具能为 PDF 文档批量添加文字水印，有效保护文档版权和内容安全。支持中文水印内容，可自定义透明度、旋转角度、字号和颜色，并选择平铺铺满或居中显示两种排版方式。
  
  水印通过 Canvas 渲染后嵌入 PDF 每一页，中英文均完美支持。水印透明度可调至极浅（防止干扰阅读）或明显（加强版权警示），旋转角度支持 0-90 度任意设置，平铺模式自动适应页面大小。
  

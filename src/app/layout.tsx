@@ -74,9 +74,7 @@ export default function RootLayout({
   return (
     <html lang="zh-CN">
       <head>
-        {/* 性能：提前建立百度统计与 OCR 语言包 CDN 连接，缩短首屏第三方请求延迟 */}
-        <link rel="preconnect" href="https://hm.baidu.com" />
-        <link rel="dns-prefetch" href="https://hm.baidu.com" />
+        {/* 性能：提前建立 OCR 语言包 CDN 连接，缩短首屏第三方请求延迟 */}
         <link rel="dns-prefetch" href="https://tessdata.projectnaptha.com" />
         {/* 网站标识 JSON-LD */}
         <script
@@ -170,12 +168,6 @@ export default function RootLayout({
           <main className="flex-1">{children}</main>
           <Footer />
         </div>
-        {/* 百度统计 */}
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `var _hmt=_hmt||[];(function(){var hm=document.createElement("script");hm.src="https://hm.baidu.com/hm.js?ef887868142b18a0c32bd9e20da7d91f";var s=document.getElementsByTagName("script")[0];s.parentNode.insertBefore(hm,s);})();`,
-          }}
-        />
       </body>
     </html>
   );
