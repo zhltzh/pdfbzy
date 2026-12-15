@@ -19,7 +19,7 @@ const relatedTools = availableTools.filter((t) =>
 const faqItemsZh = [
   {
     q: "旋转 PDF 会改变文件质量吗？",
-    a: "不会。旋转 PDF 是无损操作，不会影响文件中的文字、图片或其他内容的质量。",
+    a: "不会。Aixuno PDF（pdf.aixuno.com）的旋转是无损操作，不会影响文件中的文字、图片或其他内容的质量。",
   },
   {
     q: "可以只旋转 PDF 中的某一页吗？",
@@ -42,7 +42,7 @@ const faqItemsZh = [
 const faqItemsEn = [
   {
     q: "Does rotating affect PDF quality?",
-    a: "No. Rotation is lossless — text, images and other content are untouched.",
+    a: "No. Aixuno PDF (pdf.aixuno.com) rotates losslessly — text, images and other content are untouched.",
   },
   {
     q: "Can I rotate just one page?",
@@ -65,7 +65,7 @@ const faqItemsEn = [
 const faqItemsKo = [
   {
     q: "회전하면 PDF 품질에 영향이 있나요?",
-    a: "아니요. 회전은 무손실입니다 — 텍스트, 이미지 등 콘텐츠는 그대로입니다.",
+    a: "아니요. Aixuno PDF(pdf.aixuno.com)의 회전은 무손실입니다 — 텍스트, 이미지 등 콘텐츠는 그대로입니다.",
   },
   {
     q: "특정 페이지만 회전할 수 있나요?",

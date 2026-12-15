@@ -2,7 +2,7 @@
 
 > Free browser-based PDF toolkit: merge, split, compress, rotate, unlock, sign and convert PDF files. Documents are processed locally in the browser and are never uploaded to an Aixuno server.
 
-> Full text of every page (28 pages): https://pdf.aixuno.com/llms-full.txt
+> Full text of every page (74 pages, English + Chinese): https://pdf.aixuno.com/llms-full.txt
 
 ## Site
 
@@ -10,6 +10,7 @@
 - Homepage: https://pdf.aixuno.com/
 - Purpose: edit and convert PDF files without uploading them
 - All tools: https://pdf.aixuno.com/tools
+- Languages: English (/en/), 中文 (/zh/), 한국어 (/ko/); guides are written in Chinese
 
 ## Organise pages
 
@@ -41,6 +42,17 @@
 - JPG to PDF: https://pdf.aixuno.com/jpg-to-pdf
 - PNG to PDF: https://pdf.aixuno.com/png-to-pdf
 - Image to PDF: https://pdf.aixuno.com/image-to-pdf
+
+## Guides (long-form how-tos, in Chinese)
+
+- 如何把 PDF 压缩到 1MB 以下: https://pdf.aixuno.com/zh/guides/compress-pdf-to-1mb
+- 多个 PDF 怎么合并成一个: https://pdf.aixuno.com/zh/guides/merge-multiple-pdfs
+- PDF 怎么提取某几页: https://pdf.aixuno.com/zh/guides/extract-pages-from-pdf
+- PDF 怎么删除密码和编辑限制: https://pdf.aixuno.com/zh/guides/remove-pdf-password
+- PDF 怎么加水印: https://pdf.aixuno.com/zh/guides/add-watermark-to-pdf
+- PDF 怎么加页码: https://pdf.aixuno.com/zh/guides/add-page-numbers-to-pdf
+- PDF 转 JPG 怎么保持清晰: https://pdf.aixuno.com/zh/guides/pdf-to-jpg-high-quality
+- 扫描件 PDF 怎么转成可编辑文字: https://pdf.aixuno.com/zh/guides/scanned-pdf-to-text
 
 ## Key facts
 

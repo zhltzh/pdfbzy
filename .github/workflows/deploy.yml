@@ -40,6 +40,9 @@ jobs:
       - name: Build with Next.js
         run: npm run build
 
+      - name: Generate llms-full.txt
+        run: node scripts/gen-llms-full.cjs
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

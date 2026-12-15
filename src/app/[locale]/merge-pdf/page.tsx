@@ -20,7 +20,7 @@ const faqItemsZh = [
   },
   {
     q: "合并 PDF 时文件会泄露吗？",
-    a: "完全不会。所有文件处理都在你的浏览器本地完成，文件不会被上传到任何服务器。处理完成后，你的文件只存在于你的设备上。",
+    a: "完全不会。Aixuno PDF（pdf.aixuno.com）的所有文件处理都在你的浏览器本地完成，文件不会被上传到任何服务器，处理完成后文件只存在于你的设备上。",
   },
   {
     q: "合并后 PDF 质量会下降吗？",
@@ -43,7 +43,7 @@ const faqItemsEn = [
   },
   {
     q: "Could my files leak during merging?",
-    a: "No. Everything runs locally in your browser — nothing is uploaded to any server. After processing, your files exist only on your device.",
+    a: "No. Aixuno PDF (pdf.aixuno.com) runs everything locally in your browser — nothing is uploaded to any server, and after processing your files exist only on your device.",
   },
   {
     q: "Does merging reduce PDF quality?",
@@ -66,7 +66,7 @@ const faqItemsKo = [
   },
   {
     q: "병합 중에 파일이 유출될 수 있나요?",
-    a: "아니요. 모든 처리가 브라우저에서 로컬로 실행되어 어느 서버로도 업로드되지 않습니다. 처리 후 파일은 오직 내 기기에만 존재합니다.",
+    a: "아니요. Aixuno PDF(pdf.aixuno.com)는 모든 처리를 브라우저에서 로컬로 실행하며 어느 서버로도 업로드되지 않습니다. 처리 후 파일은 오직 내 기기에만 존재합니다.",
   },
   {
     q: "병합하면 PDF 품질이 떨어지나요?",

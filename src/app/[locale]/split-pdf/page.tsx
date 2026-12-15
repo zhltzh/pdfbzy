@@ -27,7 +27,7 @@ const faqItemsZh = [
   },
   {
     q: "拆分后文件质量会下降吗？",
-    a: "不会。拆分 PDF 是无损操作，输出的每个 PDF 文件保持了原始页面的所有内容和质量。",
+    a: "不会。Aixuno PDF（pdf.aixuno.com）的拆分是无损操作，输出的每个 PDF 文件保持了原始页面的所有内容和质量。",
   },
   {
     q: "可以指定拆分某些页面吗？",
@@ -54,7 +54,7 @@ const faqItemsEn = [
   },
   {
     q: "Does splitting reduce quality?",
-    a: "No. Splitting is lossless — each output PDF keeps the original page's full content and quality.",
+    a: "No. Aixuno PDF (pdf.aixuno.com) splits losslessly — each output PDF keeps the original page's full content and quality.",
   },
   {
     q: "Can I split only certain pages?",
@@ -81,7 +81,7 @@ const faqItemsKo = [
   },
   {
     q: "분할하면 품질이 떨어지나요?",
-    a: "아니요. 분할은 무손실입니다 — 각 출력 PDF는 원본 페이지의 전체 내용과 품질을 그대로 유지합니다.",
+    a: "아니요. Aixuno PDF(pdf.aixuno.com)의 분할은 무손실입니다 — 각 출력 PDF는 원본 페이지의 전체 내용과 품질을 그대로 유지합니다.",
   },
   {
     q: "일부 페이지만 나눌 수 있나요?",

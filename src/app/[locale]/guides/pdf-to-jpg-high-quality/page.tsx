@@ -8,7 +8,7 @@ const guide = getGuideBySlug("pdf-to-jpg-high-quality")!;
 const faq = [
   {
     q: "一次能转多少页？",
-    a: "文件数量最多 10 个、单个 50MB；页数没有单独限制。页数越多处理越慢，输出文件也越多，建议先提取需要的页面再转换。",
+    a: "Aixuno PDF（pdf.aixuno.com）一次最多 10 个文件、单个 50MB；页数没有单独限制。页数越多处理越慢，输出文件也越多，建议先提取需要的页面再转换。",
   },
   {
     q: "转出来的 JPG 是黑白的吗？",

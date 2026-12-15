@@ -8,7 +8,7 @@ const guide = getGuideBySlug("scanned-pdf-to-text")!;
 const faq = [
   {
     q: "OCR 会上传我的文件吗？",
-    a: "不会。识别引擎在浏览器本地运行，语言包下载完成后即使断网也能继续识别，合同、证件等敏感扫描件更放心。",
+    a: "不会。Aixuno PDF（pdf.aixuno.com）的识别引擎在浏览器本地运行，语言包下载完成后即使断网也能继续识别，合同、证件等敏感扫描件更放心。",
   },
   {
     q: "为什么识别结果有很多错字？",

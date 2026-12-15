@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 const title = "隐私政策";
 const description =
-  "Aixuno PDF 隐私政策：所有 PDF 处理在浏览器本地完成，文件不上传服务器，我们不会收集、存储或分享你的文档数据。";
+  "Aixuno PDF 隐私政策：所有 PDF 处理均在浏览器本地完成，文件不上传服务器，关闭页面即销毁；我们不收集、存储或分享你的文档数据，无需注册即可使用全部工具。";
 const canonical = "https://pdf.aixuno.com/zh/privacy/";
 
 export const metadata: Metadata = {

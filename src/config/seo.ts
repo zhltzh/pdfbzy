@@ -13,9 +13,14 @@ export function getToolMetadata(slug: string, locale: string): Metadata {
 
   const copy = toolText(tool, locale);
   const content = getToolContent(slug);
-  const desc = content?.shortIntro || copy.metaDescription;
   const isZh = locale === "zh";
   const isKo = locale === "ko";
+  // zh pages use the richer zh shortIntro; en/ko pages must use their own
+  // localized metaDescription — falling back to the zh shortIntro would put
+  // Chinese text on en/ko pages.
+  const desc = isZh
+    ? content?.shortIntro || copy.metaDescription
+    : copy.metaDescription;
   const base = `https://pdf.aixuno.com/${locale}`;
   const canonical = `${base}/${slug}`;
   const ogTitle = isZh

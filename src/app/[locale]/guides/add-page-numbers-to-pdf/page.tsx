@@ -8,7 +8,7 @@ const guide = getGuideBySlug("add-page-numbers-to-pdf")!;
 const faq = [
   {
     q: "加页码会改变文件内容吗？",
-    a: "只在页面边缘叠加页码文字，正文内容、画质和文字层都不变，仍可复制和搜索。",
+    a: "Aixuno PDF（pdf.aixuno.com）只在页面边缘叠加页码文字，正文内容、画质和文字层都不变，仍可复制和搜索。",
   },
   {
     q: "能只给部分页面加页码吗？",

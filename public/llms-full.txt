@@ -1,1727 +1,4108 @@
 # Aixuno PDF — complete content reference
 
-> Free online PDF tools that run entirely in the browser.
+> Free browser-based PDF tools: merge, split, compress, rotate, sign, unlock, OCR and convert PDF files. Documents are processed locally in the browser and are never uploaded to an Aixuno server.
 > Full text of every public page on https://pdf.aixuno.com, generated for language models.
 > The condensed index is at https://pdf.aixuno.com/llms.txt.
-> Generated 2026-11-03. 28 pages.
+> Generated 2026-12-15. 74 pages (English en/ and Chinese zh/ editions; the Korean ko/ edition shares the English long-form content).
 
 ## Contents
 
-- [Aixuno PDF - 免费在线 PDF 工具 | 22+ 种合并、拆分、转换、编辑 PDF 工具](https://pdf.aixuno.com/)
-- [关于我们 - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/about/)
-- [压缩 PDF - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/compress-pdf/)
-- [联系我们 - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/contact/)
-- [创建空白 PDF - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/create-blank-pdf/)
-- [裁剪 PDF - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/crop-pdf/)
-- [删除 PDF 页面 - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/delete-pages/)
-- [提取 PDF 页面 - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/extract-pages/)
-- [图片转 PDF - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/image-to-pdf/)
-- [插入 PDF 页面 - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/insert-pages/)
-- [JPG 转 PDF - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/jpg-to-pdf/)
-- [合并 PDF - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/merge-pdf/)
-- [OCR 文字识别 - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/ocr-text/)
-- [添加页码 - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/page-number/)
-- [PDF 文档信息 - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/pdf-info/)
-- [PDF 转 JPG - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/pdf-to-jpg/)
-- [PDF 转 PNG - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/pdf-to-png/)
-- [PNG 转 PDF - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/png-to-pdf/)
-- [隐私政策 - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/privacy/)
-- [加密 PDF - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/protect-pdf/)
-- [重排 PDF 页面 - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/reorder-pages/)
-- [旋转 PDF - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/rotate-pdf/)
-- [签署 PDF - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/sign-pdf/)
-- [拆分 PDF - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/split-pdf/)
-- [使用条款 - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/terms/)
-- [所有 PDF 在线工具 - 22+ 种免费 PDF 处理工具](https://pdf.aixuno.com/tools/)
-- [解密 PDF - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/unlock-pdf/)
-- [添加水印 - 免费在线 PDF 工具 | Aixuno PDF](https://pdf.aixuno.com/watermark-pdf/)
+- [Free Online PDF Tools — Merge, Split, Convert & Sign (No Upload) | Aixuno PDF](https://pdf.aixuno.com/en/)
+- [关于我们 - Aixuno PDF](https://pdf.aixuno.com/en/about/)
+- [Compress PDF - Aixuno PDF](https://pdf.aixuno.com/en/compress-pdf/)
+- [联系我们 - Aixuno PDF](https://pdf.aixuno.com/en/contact/)
+- [Create Blank PDF - Aixuno PDF](https://pdf.aixuno.com/en/create-blank-pdf/)
+- [Crop PDF - Aixuno PDF](https://pdf.aixuno.com/en/crop-pdf/)
+- [Delete PDF Pages - Aixuno PDF](https://pdf.aixuno.com/en/delete-pages/)
+- [Extract PDF Pages - Aixuno PDF](https://pdf.aixuno.com/en/extract-pages/)
+- [PDF 使用教程 - 免费在线 PDF 工具](https://pdf.aixuno.com/en/guides/)
+- [PDF 怎么加页码？位置、格式、起始数字全解析 - Aixuno PDF](https://pdf.aixuno.com/en/guides/add-page-numbers-to-pdf/)
+- [PDF 怎么加水印？文字水印透明度与角度设置 - Aixuno PDF](https://pdf.aixuno.com/en/guides/add-watermark-to-pdf/)
+- [PDF 怎么压缩到 1MB 以下？4 档压缩实测对比 - Aixuno PDF](https://pdf.aixuno.com/en/guides/compress-pdf-to-1mb/)
+- [PDF 怎么提取某几页？只保留需要的页面 - Aixuno PDF](https://pdf.aixuno.com/en/guides/extract-pages-from-pdf/)
+- [多个 PDF 怎么合并成一个？顺序与大小注意事项 - Aixuno PDF](https://pdf.aixuno.com/en/guides/merge-multiple-pdfs/)
+- [PDF 转 JPG 图片怎么保持清晰？分辨率选择实测 - Aixuno PDF](https://pdf.aixuno.com/en/guides/pdf-to-jpg-high-quality/)
+- [PDF 怎么删除密码和编辑限制？两种情况分别处理 - Aixuno PDF](https://pdf.aixuno.com/en/guides/remove-pdf-password/)
+- [扫描件 PDF 怎么转成可编辑文字？OCR 识别教程 - Aixuno PDF](https://pdf.aixuno.com/en/guides/scanned-pdf-to-text/)
+- [Image to PDF - Aixuno PDF](https://pdf.aixuno.com/en/image-to-pdf/)
+- [Insert Pages into PDF - Aixuno PDF](https://pdf.aixuno.com/en/insert-pages/)
+- [JPG to PDF - Aixuno PDF](https://pdf.aixuno.com/en/jpg-to-pdf/)
+- [Merge PDF - Aixuno PDF](https://pdf.aixuno.com/en/merge-pdf/)
+- [OCR PDF to Text - Aixuno PDF](https://pdf.aixuno.com/en/ocr-text/)
+- [Add Page Numbers - Aixuno PDF](https://pdf.aixuno.com/en/page-number/)
+- [PDF Document Info - Aixuno PDF](https://pdf.aixuno.com/en/pdf-info/)
+- [PDF to JPG - Aixuno PDF](https://pdf.aixuno.com/en/pdf-to-jpg/)
+- [PDF to PNG - Aixuno PDF](https://pdf.aixuno.com/en/pdf-to-png/)
+- [PNG to PDF - Aixuno PDF](https://pdf.aixuno.com/en/png-to-pdf/)
+- [隐私政策 - Aixuno PDF](https://pdf.aixuno.com/en/privacy/)
+- [Protect PDF - Aixuno PDF](https://pdf.aixuno.com/en/protect-pdf/)
+- [Reorder PDF Pages - Aixuno PDF](https://pdf.aixuno.com/en/reorder-pages/)
+- [Rotate PDF - Aixuno PDF](https://pdf.aixuno.com/en/rotate-pdf/)
+- [Sign PDF - Aixuno PDF](https://pdf.aixuno.com/en/sign-pdf/)
+- [Split PDF - Aixuno PDF](https://pdf.aixuno.com/en/split-pdf/)
+- [使用条款 - Aixuno PDF](https://pdf.aixuno.com/en/terms/)
+- [All Online PDF Tools - 22+ Free PDF Utilities](https://pdf.aixuno.com/en/tools/)
+- [Unlock PDF - Aixuno PDF](https://pdf.aixuno.com/en/unlock-pdf/)
+- [Watermark PDF - Aixuno PDF](https://pdf.aixuno.com/en/watermark-pdf/)
+- [免费在线 PDF 工具 — 合并、拆分、转换、签名（本地处理不上传） | Aixuno PDF](https://pdf.aixuno.com/zh/)
+- [关于我们 - Aixuno PDF](https://pdf.aixuno.com/zh/about/)
+- [压缩 PDF - Aixuno PDF](https://pdf.aixuno.com/zh/compress-pdf/)
+- [联系我们 - Aixuno PDF](https://pdf.aixuno.com/zh/contact/)
+- [创建空白 PDF - Aixuno PDF](https://pdf.aixuno.com/zh/create-blank-pdf/)
+- [裁剪 PDF - Aixuno PDF](https://pdf.aixuno.com/zh/crop-pdf/)
+- [删除 PDF 页面 - Aixuno PDF](https://pdf.aixuno.com/zh/delete-pages/)
+- [提取 PDF 页面 - Aixuno PDF](https://pdf.aixuno.com/zh/extract-pages/)
+- [PDF 使用教程 - 免费在线 PDF 工具](https://pdf.aixuno.com/zh/guides/)
+- [PDF 怎么加页码？位置、格式、起始数字全解析 - Aixuno PDF](https://pdf.aixuno.com/zh/guides/add-page-numbers-to-pdf/)
+- [PDF 怎么加水印？文字水印透明度与角度设置 - Aixuno PDF](https://pdf.aixuno.com/zh/guides/add-watermark-to-pdf/)
+- [PDF 怎么压缩到 1MB 以下？4 档压缩实测对比 - Aixuno PDF](https://pdf.aixuno.com/zh/guides/compress-pdf-to-1mb/)
+- [PDF 怎么提取某几页？只保留需要的页面 - Aixuno PDF](https://pdf.aixuno.com/zh/guides/extract-pages-from-pdf/)
+- [多个 PDF 怎么合并成一个？顺序与大小注意事项 - Aixuno PDF](https://pdf.aixuno.com/zh/guides/merge-multiple-pdfs/)
+- [PDF 转 JPG 图片怎么保持清晰？分辨率选择实测 - Aixuno PDF](https://pdf.aixuno.com/zh/guides/pdf-to-jpg-high-quality/)
+- [PDF 怎么删除密码和编辑限制？两种情况分别处理 - Aixuno PDF](https://pdf.aixuno.com/zh/guides/remove-pdf-password/)
+- [扫描件 PDF 怎么转成可编辑文字？OCR 识别教程 - Aixuno PDF](https://pdf.aixuno.com/zh/guides/scanned-pdf-to-text/)
+- [图片转 PDF - Aixuno PDF](https://pdf.aixuno.com/zh/image-to-pdf/)
+- [插入 PDF 页面 - Aixuno PDF](https://pdf.aixuno.com/zh/insert-pages/)
+- [JPG 转 PDF - Aixuno PDF](https://pdf.aixuno.com/zh/jpg-to-pdf/)
+- [合并 PDF - Aixuno PDF](https://pdf.aixuno.com/zh/merge-pdf/)
+- [OCR 文字识别 - Aixuno PDF](https://pdf.aixuno.com/zh/ocr-text/)
+- [添加页码 - Aixuno PDF](https://pdf.aixuno.com/zh/page-number/)
+- [PDF 文档信息 - Aixuno PDF](https://pdf.aixuno.com/zh/pdf-info/)
+- [PDF 转 JPG - Aixuno PDF](https://pdf.aixuno.com/zh/pdf-to-jpg/)
+- [PDF 转 PNG - Aixuno PDF](https://pdf.aixuno.com/zh/pdf-to-png/)
+- [PNG 转 PDF - Aixuno PDF](https://pdf.aixuno.com/zh/png-to-pdf/)
+- [隐私政策 - Aixuno PDF](https://pdf.aixuno.com/zh/privacy/)
+- [加密 PDF - Aixuno PDF](https://pdf.aixuno.com/zh/protect-pdf/)
+- [重排 PDF 页面 - Aixuno PDF](https://pdf.aixuno.com/zh/reorder-pages/)
+- [旋转 PDF - Aixuno PDF](https://pdf.aixuno.com/zh/rotate-pdf/)
+- [签署 PDF - Aixuno PDF](https://pdf.aixuno.com/zh/sign-pdf/)
+- [拆分 PDF - Aixuno PDF](https://pdf.aixuno.com/zh/split-pdf/)
+- [使用条款 - Aixuno PDF](https://pdf.aixuno.com/zh/terms/)
+- [所有 PDF 在线工具 - 22+ 种免费 PDF 处理工具](https://pdf.aixuno.com/zh/tools/)
+- [解密 PDF - Aixuno PDF](https://pdf.aixuno.com/zh/unlock-pdf/)
+- [添加水印 - Aixuno PDF](https://pdf.aixuno.com/zh/watermark-pdf/)
+
+---
+## Free Online PDF Tools — Merge, Split, Convert & Sign (No Upload) | Aixuno PDF
+
+URL: https://pdf.aixuno.com/en/
+Summary: 25+ free online PDF tools that run entirely in your browser: merge, split, compress, convert, edit and sign PDFs. No sign-up, no upload — your files never leave your device.
+
+PDF work, made simple
+Aixuno PDF gives you 22+ free online PDF tools. Merge, split, convert, edit, sign — everything runs locally in your browser, nothing is uploaded.
+No uploadNo sign-up22+ tools
+Merge PDFSplit PDFCompress PDFPDF to JPG
+Start with PDFsBrowse all tools
+Works on phones and desktops · nothing to install
+Report.pdf
+2 pages
+Appendix.pdf
+3 pages
+Merged.pdf · 5 pages
+Merged locally · files stay on device
+22+ tools
+100% local
+0 bytes uploaded
+Every PDF tool you need
+From editing and conversion to protection — grouped by what you need to do
+Edit & Read
+Edit, annotate and read PDF documents
+View all
+Merge PDF
+Combine multiple PDF files into one document, in your browser.
+Split PDF
+Split one PDF into several files by page ranges.
+Rotate PDF
+Rotate PDF pages 90°, 180° or 270° and save the result.
+Delete PDF Pages
+Remove unwanted pages from a PDF document.
+Extract PDF Pages
+Pick pages from a PDF and save them as a new file.
+Crop PDF
+Trim PDF margins or cut pages to a custom area.
+Unlock PDF
+Remove the password from PDFs you own.
+Reorder PDF Pages
+Drag pages into a new order and save the result.
+PDF Document Info
+Inspect page count, size, and metadata of a PDF.
+Watermark PDF
+Stamp text watermarks across PDF pages.
+Convert from PDF
+Turn PDFs into images and other formats
+View all
+PDF to JPG
+Export PDF pages as JPG images.
+PDF to PNG
+Export PDF pages as PNG images.
+Convert to PDF
+Turn images and documents into PDFs
+View all
+JPG to PDF
+Combine JPG images into one PDF document.
+PNG to PDF
+Combine PNG images into one PDF document.
+Image to PDF
+Turn JPG, PNG and WebP images into a PDF.
+More Tools
+Sign, rotate, page management and more
+View all
+Create Blank PDF
+Generate empty PDFs with custom size and page count.
+Sign PDF
+Draw or type your signature and place it on a PDF.
+Protect PDF
+Add an open password to a PDF document.
+Insert Pages into PDF
+Add pages from one PDF into another at any position.
+Compress PDF
+Shrink PDF file size with quality presets.
+OCR PDF to Text
+Recognize text in scanned PDFs and export it.
+See all tools
+22 tools grouped by purpose — editing, conversion and protection in one place.
+Three steps per job
+No sign-up, no download — just open a tab
+1
+Pick files
+Drag and drop, or click to choose
+2
+One click
+Hit the button and it processes
+3
+Download
+Grab your result instantly
+Use casesWhen do you need Aixuno PDF?
+Contract archiving
+Merge scattered contracts and attachments into one complete PDF — archive and send in a single step.
+Split and reorder
+Extract selected pages from a report, split by chapter, and reorder pages freely.
+Format conversion
+Turn images into PDF in one click, or export PDF pages as JPG/PNG for any device.
+Sign and stamp
+Sign electronically, watermark the purpose, and produce official documents fast.
+Slim before sending
+Compress PDFs under email size limits so attachments never fail to send.
+Encrypt sensitive files
+Password-protect contracts and certificates — important documents stay on your device.
+Why Aixuno PDF?
+Completely free
+Every tool is free forever — no watermarks, no usage limits, no subscription.
+Private by design
+Files are processed locally in your browser and never uploaded to any server.
+Instant
+No downloads, no accounts — open a tab and start working.
+Works everywhere
+Windows, Mac, Linux, phones, tablets — if it has a browser, it works.
+Professional output
+Professional PDF engines keep layout and typography accurate in every output.
+Always improving
+New tools and features ship regularly as the toolkit grows.
+ComparisonWhy not a cloud PDF site?
+Most online PDF tools upload your files first. The difference is clear:
+CapabilityAixuno PDFCloud PDF siteDesktop app
+Files leave your device✓ NeverUploaded to a serverNo
+Free tier & limits✓ All free · no limitsFree tier often size/count-limitedPro version costs money
+Sensitive documents✓ IdealRead the privacy policy firstAcceptable
+Ready to use✓ Any browserWait for upload & downloadDownload & install
+Processing speed✓ Instant, localLimited by bandwidthInstant, local
+100%Processed locally
+0Bytes uploaded
+22+Online tools
+0Sign-up required
+FAQ
+What people usually ask about Aixuno PDF
+Is Aixuno PDF really free?Yes. Every tool on Aixuno PDF is free forever — no watermarks, no usage limits, no subscription.
+Are my files uploaded to a server?No. All tools run locally in your browser — your PDF and image data never touch any server, so privacy is protected at the source.
+Do I need an account?No sign-up, no login. Open your browser and use every tool instantly, with nothing left behind.
+Which devices are supported?Built on web technology: Windows, macOS, Linux, Android, iOS — anything with a modern browser works.
+How large can my PDF be?Up to 50MB per file, which covers everyday documents. For larger files, split or compress first.
+What PDF operations are supported?22+ tools today — merge, split, rotate, delete, extract, crop, reorder, insert, encrypt, sign, convert and more, with new tools shipping regularly.
+Start using Aixuno PDF free
+No sign-up, no download — open your browser and process PDFs right away.
+Get startedBrowse all tools
 
 ---
 
-## Aixuno PDF - 免费在线 PDF 工具 | 22+ 种合并、拆分、转换、编辑 PDF 工具
+## 关于我们 - Aixuno PDF
 
-URL: https://pdf.aixuno.com/
-Summary: Aixuno PDF 提供 22+ 种免费在线 PDF 工具，包括合并、拆分、压缩、转换、编辑、签名等功能。无需注册、无需上传服务器、浏览器本地处理，保护你的文档隐私。
-
-完全免费 · 无需注册 · 即用即走
- PDF 处理， 就这么简单 
- Aixuno PDF 提供免费在线 PDF 工具。 合并、拆分、转换、编辑、签名……全部在浏览器本地完成，不上传服务器。
-
- 所有 PDF 工具，一应俱全
- 从编辑、转换到安全保护，满足你所有的 PDF 处理需求
-
- 编辑 & 阅读
- 编辑、注释、阅读 PDF 文档
-
- 查看全部 
- 
- 合并 PDF
- 将多个 PDF 文件合并为一个 PDF 文件
- 
- 拆分 PDF
- 将 PDF 按页拆分为多个独立的 PDF 文件
- 
- 旋转 PDF
- 旋转 PDF 页面方向，支持 90°/180°/270°
- 
- 删除 PDF 页面
- 从 PDF 中删除不需要的页面
- 
- 提取 PDF 页面
- 从 PDF 中提取指定页面生成新文档
- 
- 裁剪 PDF
- 裁剪 PDF 页面边缘，去除多余空白区域
- 
- 解密 PDF
- 移除 PDF 的密码保护，解锁文档
- 
- 重排 PDF 页面
- 调整 PDF 页面的排列顺序
- 
- PDF 文档信息
- 查看 PDF 文件的详细属性信息
- 
- 添加水印
- 为 PDF 添加文字水印，保护文档版权和内容安全
- 
-
- 将 PDF 转为其他格式
- 将 PDF 转换为 Word、图片等格式
-
- 查看全部 
- 
- PDF 转 JPG
- 将 PDF 页面转换为 JPG 图片
- 
- PDF 转 PNG
- 将 PDF 页面转换为 PNG 图片
- 
-
- 其他格式转为 PDF
- 将图片、Office 文档转换为 PDF
-
- 查看全部 
- 
- JPG 转 PDF
- 将 JPG 图片转换为 PDF 文档
- 
- PNG 转 PDF
- 将 PNG 图片转换为 PDF 文档
- 
- 图片转 PDF
- 将图片（JPG/PNG）转换为 PDF
- 
-
- 其他工具
- 签名、旋转、页面管理等更多功能
-
- 查看全部 
- 
- 创建空白 PDF
- 创建自定义尺寸和页数的空白 PDF
- 
- 签署 PDF
- 在 PDF 文档中添加电子签名
- 
- 加密 PDF
- 为 PDF 添加密码保护
- 
- 插入 PDF 页面
- 在 PDF 中插入空白页或其他文件页面
- 
- 压缩 PDF
- 压缩 PDF 文件大小，方便存储和分享
- 
- OCR 文字识别
- 识别图片和扫描版 PDF 中的文字，提取为可编辑文本
- 
-
- 查看全部工具 
-
- 三步完成 PDF 处理
- 无需注册，无需下载，打开浏览器即可使用
-
- 
- 1 
- 上传文件
- 拖拽或点击选择你的 PDF 文件
-
- 
- 2 
- 一键处理
- 点击按钮，自动完成处理
-
- 
- 3 
- 下载结果
- 处理完成后直接下载
-
- 为什么选择 Aixuno PDF？
-
- 
- 完全免费
- 所有工具永久免费使用，无水印、无次数限制、无需付费。
-
- 
- 隐私安全
- 文件在浏览器本地处理，不会上传到任何服务器，保护你的文档安全。
-
- 
- 快速高效
- 无需下载安装，无需注册账号，打开浏览器即可使用。
-
- 
- 全平台支持
- Windows、Mac、Linux、手机、平板，有浏览器就能用。
-
- 
- 高质量输出
- 采用专业 PDF 引擎处理，确保输出质量和排版准确。
-
- 
- 持续更新
- 持续增加新工具和新功能，满足你的各种 PDF 处理需求。
-
- 
- 22+
- 在线工具
-
- 
- 100%
- 免费使用
-
- 
- 100%
- 浏览器本地处理
-
- 
- 0 门槛
- 无需注册
-
- 常见问题
- 关于 Aixuno PDF，你可能想知道这些
-
- Aixuno PDF 是免费的吗？ 
- 是的，Aixuno PDF 的所有工具都永久免费使用，无水印、无次数限制、无需付费订阅。我们希望通过免费的工具帮助用户轻松处理 PDF 文件。
-
- 我的文件会上传到服务器吗？ 
- 不会。Aixuno PDF 的所有工具都在浏览器本地处理文件，你的 PDF 和图片数据不会上传到任何服务器，从源头保障文档隐私安全，即使离线断开网络，已上传的文件也能被完整处理。
-
- 需要注册账号才能使用吗？ 
- 不需要。Aixuno PDF 无需注册、无需登录，打开浏览器即可使用所有工具，即用即走，不留下任何个人信息。
-
- Aixuno PDF 支持哪些设备？ 
- Aixuno PDF 基于 Web 技术构建，支持 Windows、macOS、Linux、Android、iOS 等所有主流平台，只要有浏览器就能使用，包括 Chrome、Edge、Safari、Firefox 等。
-
- 可以处理多大的 PDF 文件？ 
- 单个文件最大支持 50MB。绝大多数日常文档都在此范围内。对于超大文件，建议先拆分或压缩后再处理。
-
- Aixuno PDF 支持哪些 PDF 操作？ 
- 目前提供 22+ 种工具，覆盖合并、拆分、旋转、删除、提取、裁剪、重排、插入、加密解密、签名、图片转换等常用功能，并且持续新增中。
-
- 
- 
-
- 开始免费使用 Aixuno PDF
- 无需注册，无需下载，打开浏览器即可处理你的 PDF 文件。
- 立即开始 浏览所有工具
-
----
-
-## 关于我们 - 免费在线 PDF 工具 | Aixuno PDF
-
-URL: https://pdf.aixuno.com/about/
+URL: https://pdf.aixuno.com/en/about/
 Summary: Aixuno PDF 是一个免费在线 PDF 工具平台，提供合并、拆分、转换、编辑、签名等 22+ 种 PDF 处理工具。所有工具在浏览器本地运行，无需注册，保护用户隐私。
 
 关于 Aixuno PDF
- Aixuno PDF 是一个专注于 PDF 处理的在线工具平台。我们的使命是让 PDF 处理变得简单、免费、安全，让每个人都能在浏览器中轻松完成各种 PDF 操作，无需安装任何软件。
- 我们的理念
- 完全免费 ：所有工具永久免费使用，无水印、无次数限制。
- 隐私优先 ：所有处理在浏览器本地完成，文件绝不离开你的设备。
- 无需注册 ：打开网页即可使用，流程简洁高效。
- 持续更新 ：不断新增工具，满足用户多样化的 PDF 处理需求。
-
- 技术架构
- Aixuno PDF 使用先进的浏览器端 PDF 引擎（pdf-lib、PDF.js、Ghostscript WASM、Tesseract OCR）， 在客户端本地完成全部处理逻辑，包括合并拆分、压缩、转换、加密解密、文字识别等。 这意味着你的文档隐私得到最大程度保护，同时处理速度快、无需等待上传下载。
- 联系我们
- 如有任何问题、建议或合作意向，欢迎通过 联系我们页面 与我们取得联系。
+Aixuno PDF 是一个专注于 PDF 处理的在线工具平台。我们的使命是让 PDF 处理变得简单、免费、安全，让每个人都能在浏览器中轻松完成各种 PDF 操作，无需安装任何软件。
+我们的理念
+完全免费：所有工具永久免费使用，无水印、无次数限制。
+隐私优先：所有处理在浏览器本地完成，文件绝不离开你的设备。
+无需注册：打开网页即可使用，流程简洁高效。
+持续更新：不断新增工具，满足用户多样化的 PDF 处理需求。
+技术架构
+Aixuno PDF 使用先进的浏览器端 PDF 引擎（pdf-lib、PDF.js、Ghostscript WASM、Tesseract OCR）， 在客户端本地完成全部处理逻辑，包括合并拆分、压缩、转换、加密解密、文字识别等。 这意味着你的文档隐私得到最大程度保护，同时处理速度快、无需等待上传下载。
+联系我们
+如有任何问题、建议或合作意向，欢迎通过 联系我们页面 与我们取得联系。
 
 ---
 
-## 压缩 PDF - 免费在线 PDF 工具 | Aixuno PDF
+## Compress PDF - Aixuno PDF
 
-URL: https://pdf.aixuno.com/compress-pdf/
+URL: https://pdf.aixuno.com/en/compress-pdf/
 Summary: 在线免费压缩 PDF 文件大小。基于 Ghostscript 专业引擎，多档压缩强度可选，浏览器本地处理文件不上传。
 
-压缩 PDF
- 压缩 PDF 文件大小，方便存储和分享
+Compress PDF
+Shrink PDF file size with quality presets.
+FreeLocal processing, nothing uploadedNo sign-up, instant use~15-60 秒
+Click to choose files or drag and drop them here
+Accepts PDF
+Up to 10 files
+💡 Tips
+Add up to 10 PDFs at once — they all use the same compression level. Powered by Ghostscript in your browser: files never leave your device. The engine (~15MB) loads on first use and is then cached.
+About Compress PDF
+PDFBzy's Compress PDF tool dramatically reduces PDF file size for easier storage, transfer and email. Built on the professional Ghostscript compression engine (compiled to WebAssembly), it re-samples images, subsets fonts and re-encodes data streams while preserving readable quality — far beyond what plain-JS compressors achieve.
+Four strength presets: Maximum (70–85% smaller, ideal for web/email), Recommended (45–55%, balanced for reading), Print quality (25–35%) and Prepress (10–20%).
+The tool runs entirely in your browser — PDF files are never uploaded to any server. First use downloads the ~15MB engine, which your browser then caches for instant reuse.
+How to use Compress PDF
+1
+Upload PDF files
+Click to upload or drag the PDFs you want to compress, up to 200MB each.
+2
+Choose a strength
+Pick a preset based on your use case: Maximum, Recommended, Print or Prepress.
+3
+Compress & download
+Hit Compress, then download the smaller files individually or as a zip.
+FAQ
+Related tools
+Merge PDF
+Combine multiple PDF files into one document, in your browser.
+PDF Document Info
+Inspect page count, size, and metadata of a PDF.
+Delete PDF Pages
+Remove unwanted pages from a PDF document.
+PDF to JPG
+Export PDF pages as JPG images.
 
- 完全免费 本地处理，不上传服务器 无需注册，即刻使用 约 15-60 秒 难度： 简单 
- 
+FAQ:
+Q: How much smaller will my PDF get?
+A: It depends on content: Maximum typically reduces 70–85%, Recommended 45–55%, Print 25–35%, Prepress 10–20%. Scanned and image-heavy documents compress the most.
 
- 💡 使用提示
- 基于 Ghostscript 专业压缩引擎，在浏览器本地完成压缩，文件不会上传到服务器。 首次使用需加载压缩引擎（约 15MB），之后浏览器会缓存。
+Q: Is the file quality still good after compression?
+A: Yes. The engine balances size against readability — text stays crisp on Recommended and above. Use Print or Prepress when quality matters most.
 
- 
- 点击选择文件 或拖拽文件到此处
- 支持 PDF 格式
+Q: Are my files uploaded anywhere?
+A: No. Aixuno PDF (pdf.aixuno.com) compresses files locally in your browser via WebAssembly — files never leave your device, and the tool is free with no sign-up.
 
- 关于 压缩 PDF
- Aixuno PDF 的「压缩 PDF」工具能大幅减小 PDF 文件体积，让文档更便于存储、传输和邮件发送。本工具基于 Ghostscript 专业压缩引擎（WebAssembly 编译），会在保留可读质量的前提下，对文档中的图片重新采样、对字体进行子集化、对数据流重新编码，压缩效果远超普通纯 JS 方案。
- 
- 提供四档压缩强度：最大压缩（适合网页/邮件，可减少 70-85%）、推荐压缩（适合平板/手机阅读，约减少 45-55%）、打印质量（约减少 25-35%）、印刷品质（约减少 10-20%）。你可以根据使用场景灵活选择。
- 
- 本工具完全在浏览器本地运行，PDF 文件不会上传到任何服务器，文档隐私安全有保障。首次使用需加载约 15MB 压缩引擎（浏览器自动缓存，之后秒开）。
- 
- 适用场景：邮件附件瘦身、网盘上传提速、存储空间优化、扫描文档精简、分享传输加速。
+Q: Why does the first run take longer?
+A: The first use downloads the ~15MB compression engine, which your browser then caches. Subsequent runs start instantly.
 
- 如何使用 压缩 PDF
- 1
- 上传 PDF 文件
- 点击上传或拖拽需要压缩的 PDF 文件，最大支持 200MB。
-
- 2
- 选择压缩强度
- 根据用途选择压缩档位：最大压缩、推荐压缩、打印质量或印刷品质。
-
- 3
- 压缩并下载
- 点击「压缩 PDF」按钮，处理完成后下载压缩后的文件，并可对比压缩前后大小。
-
- 
- 常见问题 
- 相关工具
- 
- 合并 PDF
- 将多个 PDF 文件合并为一个 PDF 文件
-
- 
- PDF 文档信息
- 查看 PDF 文件的详细属性信息
-
- 
- 删除 PDF 页面
- 从 PDF 中删除不需要的页面
-
- 
- PDF 转 JPG
- 将 PDF 页面转换为 JPG 图片
+Q: Can I compress multiple PDFs at once?
+A: Yes, up to 10 files per run, all with the same preset. Batch results are listed together with original and compressed sizes.
 
 ---
 
-## 联系我们 - 免费在线 PDF 工具 | Aixuno PDF
+## 联系我们 - Aixuno PDF
 
-URL: https://pdf.aixuno.com/contact/
+URL: https://pdf.aixuno.com/en/contact/
 Summary: 联系 Aixuno PDF 团队：如有建议、问题反馈或合作意向，欢迎随时联系我们。
 
 联系我们
- 有任何问题、功能建议或合作意向？欢迎点击下方邮件地址给我们写信。
- ✉️ 电子邮件
- support@pdfbzy.com 用于一般咨询与反馈
-
- 💡 功能建议
- 希望新增某个 PDF 工具？告诉我们你的需求，我们会评估并优先开发。
- 提交功能建议 
-
- 隐私保障
- 请注意：请勿在邮件中发送包含敏感信息的 PDF 文件。 使用 Aixuno PDF 工具时，文件仅在你的浏览器本地处理，我们会始终保护你的隐私。
+有任何问题、功能建议或合作意向？欢迎点击下方邮件地址给我们写信。
+✉️ 电子邮件
+hello@aixuno.com用于一般咨询与反馈
+💡 功能建议
+希望新增某个 PDF 工具？告诉我们你的需求，我们会评估并优先开发。
+提交功能建议
+隐私保障
+请注意：请勿在邮件中发送包含敏感信息的 PDF 文件。 使用 Aixuno PDF 工具时，文件仅在你的浏览器本地处理，我们会始终保护你的隐私。
 
 ---
 
-## 创建空白 PDF - 免费在线 PDF 工具 | Aixuno PDF
+## Create Blank PDF - Aixuno PDF
 
-URL: https://pdf.aixuno.com/create-blank-pdf/
+URL: https://pdf.aixuno.com/en/create-blank-pdf/
 Summary: 在线免费创建空白 PDF 文件。自定义页数、纸张尺寸（A4/Letter/A3 等）、方向，快速生成空白文档。
 
-创建空白 PDF
- 创建自定义尺寸和页数的空白 PDF
+Create Blank PDF
+Generate empty PDFs with custom size and page count.
+FreeLocal processing, nothing uploadedNo sign-up, instant use~3-5 秒
+Page sizeA4
+210 × 297 mm
+A3
+297 × 420 mm
+A5
+148 × 210 mm
+Letter
+8.5 × 11 in
+Legal
+8.5 × 14 in
+OrientationPortrait
+height > width
+Landscape
+width > height
+Pages (1-100)
+A4 · {L.portrait}
+595 × 842 pt（210 × 297 mm）· 1 pages
+Create blank PDF
+About Create Blank PDF
+PDFBzy's Create Blank PDF tool generates standard blank PDFs without any software. Set the page count (1–100), paper size (A4, A3, A5, Letter, Legal) and orientation (portrait/landscape). The output is a fully standard PDF, ready for printing, forms or as a template base.
+Generation happens locally with pdf-lib — instant, no uploads, and the pages carry no watermark, header or footer.
+Typical uses: print templates, notebook pages, form drafts, presentation placeholders, and standard document skeletons.
+How to use Create Blank PDF
+1
+Choose paper size
+A4 (210×297mm), A3, A5, Letter (8.5×11in) or Legal (8.5×14in).
+2
+Set pages & orientation
+1–100 pages, portrait or landscape, with a live aspect preview.
+3
+Generate & download
+Hit Create and download the standard blank PDF.
+FAQ
+Related tools
+Merge PDF
+Combine multiple PDF files into one document, in your browser.
+Insert Pages into PDF
+Add pages from one PDF into another at any position.
+PDF to JPG
+Export PDF pages as JPG images.
+JPG to PDF
+Combine JPG images into one PDF document.
 
- 完全免费 本地处理，不上传服务器 无需注册，即刻使用 约 3-5 秒 难度： 简单 
- 
+FAQ:
+Q: Does the PDF have a watermark?
+A: None at all. Aixuno PDF (pdf.aixuno.com) generates pure, standard blank pages free of charge — no watermark, header or footer.
 
- 纸张尺寸 A4
- 210 × 297 mm
- A3
- 297 × 420 mm
- A5
- 148 × 210 mm
- Letter
- 8.5 × 11 in
- Legal
- 8.5 × 14 in
- 
+Q: What is the page limit?
+A: 100 pages per run. For more, generate multiple files and merge them.
 
- 页面方向 纵向
- 高 > 宽
- 横向
- 宽 > 高
- 
+Q: Can I use a custom size?
+A: Five standard sizes are supported. For non-standard dimensions, generate A4 and crop afterwards.
 
- 页数（1-100） 
- 
- A4 · 纵向
- 595 × 842 pt（ 210 × 297 mm）· 共 1 页
+Q: Which PDF version is produced?
+A: PDF 1.7 (Acrobat 8.x compatible) — works in every mainstream reader.
 
- 创建空白 PDF 
-
- 关于 创建空白 PDF
- Aixuno PDF 的「新建空白 PDF」工具让你无需任何软件即可创建标准的空白 PDF 文档。支持自定义页数（1-100 页）、多种标准纸张尺寸（A4、A3、A5、Letter、Legal 等）、页面方向（纵向/横向），生成的 PDF 完全符合标准，可直接用于打印、填表、作为模板基础。
-
-本工具在浏览器本地使用 pdf-lib 生成 PDF 结构，无需上传服务器，瞬间完成。生成的空白页无任何水印、页眉页脚，纯净标准。
-
-适用场景：制作打印模板、创建笔记本页面、生成表单底稿、制作演示文稿占位页、快速创建标准文档框架。
-
- 如何使用 创建空白 PDF
- 1
- 设置纸张尺寸
- 选择标准尺寸：A4 (210×297mm)、A3 (297×420mm)、A5 (148×210mm)、Letter (8.5×11in)、Legal (8.5×14in)。
-
- 2
- 设置页数和方向
- 输入页数（1-100），选择纵向或横向。实时预览纸张比例示意图。
-
- 3
- 生成并下载
- 点击「创建空白 PDF」按钮，生成标准 PDF 文件后点击下载。
-
- 
- 常见问题 
- 相关工具
- 
- 合并 PDF
- 将多个 PDF 文件合并为一个 PDF 文件
-
- 
- 插入 PDF 页面
- 在 PDF 中插入空白页或其他文件页面
-
- 
- PDF 转 JPG
- 将 PDF 页面转换为 JPG 图片
-
- 
- JPG 转 PDF
- 将 JPG 图片转换为 PDF 文档
+Q: Can I print it directly?
+A: Yes — it meets print standards with zero margins. Just download and print.
 
 ---
 
-## 裁剪 PDF - 免费在线 PDF 工具 | Aixuno PDF
+## Crop PDF - Aixuno PDF
 
-URL: https://pdf.aixuno.com/crop-pdf/
+URL: https://pdf.aixuno.com/en/crop-pdf/
 Summary: 在线免费裁剪 PDF 页面边距，去除多余空白区域。支持自定义四边边距、预设模式，实时预览效果。
 
-裁剪 PDF
- 裁剪 PDF 页面边缘，去除多余空白区域
+Crop PDF
+Trim PDF margins or cut pages to a custom area.
+FreeLocal processing, nothing uploadedNo sign-up, instant use~10-30 秒
+This tool crops one file at a time because regions are boxed per file. For bulk runs, merge files with Merge PDF first.
+Click to choose files or drag and drop them here
+Accepts PDF, up to 50MB per file
+About Crop PDF
+PDFBzy's Crop PDF tool removes excess whitespace from PDF pages or adjusts the visible area as needed. Oversized scan margins, inconsistent layout spacing, or unifying page sizes — all handled visually.
+The tool runs locally in your browser. Set margins independently on all four sides (millimeter precision), or pick from three modes: auto-trim whitespace, standard margin, or fully custom. The live preview shows exactly what you'll get.
+Typical uses: trimming scans, unifying page sizes, adjusting print margins, and removing header/footer zones.
+How to use Crop PDF
+1
+Upload a PDF
+Select the file to crop, up to 50MB. A preview of page one is shown.
+2
+Set crop margins
+Choose auto-trim, standard 2cm margins, or custom values for top/bottom/left/right.
+3
+Crop & download
+Hit Crop PDF — all pages are processed and the result downloads.
+FAQ
+Related tools
+Rotate PDF
+Rotate PDF pages 90°, 180° or 270° and save the result.
+Split PDF
+Split one PDF into several files by page ranges.
+Compress PDF
+Shrink PDF file size with quality presets.
 
- 完全免费 本地处理，不上传服务器 无需注册，即刻使用 约 10-30 秒 难度： 简单 
- 
+FAQ:
+Q: Does cropping delete page content?
+A: No — Aixuno PDF (pdf.aixuno.com) only changes the visible area, never the content itself. If content gets cut off, reduce the margins and crop again.
 
- 
- 点击选择文件 或拖拽文件到此处
- 支持 PDF 格式 ，单文件最大 50MB
+Q: Can I crop only some pages?
+A: The current version applies one setting to all pages. For per-page crops, split the file first, then merge back.
 
- 关于 裁剪 PDF
- Aixuno PDF 的「裁剪 PDF」工具帮你精准去除 PDF 页面的多余空白边距，或按需调整页面可见区域。无论是扫描件留白过大、排版边距不统一、还是需要统一页面尺寸，都能通过可视化方式快速完成。
+Q: How does auto-trim work?
+A: The tool detects the actual content boundary (non-white pixels) and computes the minimal margin that keeps everything visible.
 
-本工具在浏览器本地运行，支持四边独立设置裁剪边距（毫米精度），提供「去除多余白边」「标准边距」「自定义」三种模式。实时预览裁剪后效果，所见即所得。
+Q: Does cropping shrink the file size?
+A: Usually not — the content stream is still stored; only the CropBox changes. Use Compress PDF to reduce size.
 
-适用场景：扫描文档去白边、统一文档页面尺寸、调整打印边距、去除页眉页脚区域、制作统一规格的文档集。
-
- 如何使用 裁剪 PDF
- 1
- 上传 PDF 文件
- 上传需要裁剪的 PDF，最大 50MB。工具会显示第一页预览。
-
- 2
- 设置裁剪边距
- 选择模式：自动去除白边 / 标准边距(2cm) / 自定义四边边距。输入上/下/左/右边距值，实时预览效果。
-
- 3
- 裁剪并下载
- 点击「裁剪 PDF」按钮，处理所有页面并下载裁剪后的文件。
-
- 
- 常见问题 
- 相关工具
- 
- 旋转 PDF
- 旋转 PDF 页面方向，支持 90°/180°/270°
-
- 
- 拆分 PDF
- 将 PDF 按页拆分为多个独立的 PDF 文件
-
- 
- 压缩 PDF
- 压缩 PDF 文件大小，方便存储和分享
+Q: Should I rotate before or after cropping?
+A: Either order works. If the document is sideways, rotating first makes margin values more intuitive.
 
 ---
 
-## 删除 PDF 页面 - 免费在线 PDF 工具 | Aixuno PDF
+## Delete PDF Pages - Aixuno PDF
 
-URL: https://pdf.aixuno.com/delete-pages/
+URL: https://pdf.aixuno.com/en/delete-pages/
 Summary: 在线免费删除 PDF 中不需要的页面。可视化页面选择，支持多选、全选、反选，精准移除指定页面。
 
-删除 PDF 页面
- 从 PDF 中删除不需要的页面
+Delete PDF Pages
+Remove unwanted pages from a PDF document.
+FreeLocal processing, nothing uploadedNo sign-up, instant use~10-30 秒
+Deletion cannot be undone
+Deleted pages are permanently removed from the PDF. Back up the original first.
+This tool picks pages one file at a time. For bulk runs, merge files with Merge PDF first.
+Click to choose files or drag and drop them here
+Accepts PDF, up to 50MB per file
+About Delete PDF Pages
+PDFBzy's Delete PDF Pages tool removes exactly the pages you don't want. All pages appear as a thumbnail grid — click to select, with multi-select, select-all, invert and range selection; arrow keys navigate.
+The tool runs locally on pdf-lib and generates a new PDF; the original stays unchanged. Deletion can't be undone in the new file, so double-check before confirming.
+Typical uses: removing blank scans, contract annexes, irrelevant chapters, duplicate pages, and slimming documents down.
+How to use Delete PDF Pages
+1
+Upload a PDF
+Thumbnails are generated automatically and the page count shown.
+2
+Select pages to delete
+Click thumbnails (red highlight = selected); select-all, invert and Shift-range all work.
+3
+Delete & download
+Confirm and hit Delete Selected Pages to download the new file.
+FAQ
+Related tools
+Merge PDF
+Combine multiple PDF files into one document, in your browser.
+Split PDF
+Split one PDF into several files by page ranges.
+Extract PDF Pages
+Pick pages from a PDF and save them as a new file.
 
- 完全免费 本地处理，不上传服务器 无需注册，即刻使用 约 10-30 秒 难度： 简单 
- 
+FAQ:
+Q: 删除页面后可以恢复吗？
+A: 不可以。删除操作会永久移除选中的页面。建议在操作前先备份原始文件，防止误删重要内容。
 
- 删除操作不可撤销
- 删除的页面将永久从 PDF 中移除。建议在操作前备份原始文件。
+Q: 可以一次性删除多个页面吗？
+A: 是的，你可以点击多个页码选择要删除的页面，然后一次性全部删除。选中的页面会以红色高亮显示。
 
- 
- 点击选择文件 或拖拽文件到此处
- 支持 PDF 格式 ，单文件最大 50MB
+Q: 选择页面后会重新编号吗？
+A: 会的。删除页面后，剩余的页面会按顺序重新编号。例如删除第 2 页后，原来的第 3 页会变成新的第 2 页。
 
- 关于 删除 PDF 页面
- Aixuno PDF 的「删除 PDF 页面」工具让你能精准移除 PDF 文档中不需要的页面。所有页面以缩略图网格展示，点击选择要删除的页面，支持多选、全选、反选、范围选择，键盘方向键导航，操作直观高效。
+Q: 支持删除加密 PDF 的页面吗？
+A: 如果文件只有编辑权限密码（没有打开密码），pdf-lib 支持处理。如果有打开密码，需要先解密。
 
-本工具在浏览器本地运行，基于 pdf-lib 移除页面，生成新的 PDF 文件。原文件保持不变，删除操作不可撤销（生成新文件后原文件仍在），请操作前确认。
-
-适用场景：移除扫描空白页、删除合同附件页、去除报告无关章节、剔除重复页面、精简文档体积。
-
- 如何使用 删除 PDF 页面
- 1
- 上传 PDF 文件
- 上传需要删页的 PDF，工具自动生成所有页面缩略图并显示总页数。
-
- 2
- 选择要删除的页面
- 点击页面缩略图选择（红色高亮表示选中），支持全选/取消全选/反选，键盘方向键导航。
-
- 3
- 删除并下载
- 确认选中页面无误后点击「删除选中页面」，生成删除后的新 PDF 文件下载。
-
- 
- 常见问题 
- 相关工具
- 
- 合并 PDF
- 将多个 PDF 文件合并为一个 PDF 文件
-
- 
- 拆分 PDF
- 将 PDF 按页拆分为多个独立的 PDF 文件
-
- 
- 提取 PDF 页面
- 从 PDF 中提取指定页面生成新文档
+Q: 最多可以处理多少页的文件？
+A: 没有严格的页数限制，但文件大小不能超过 50MB。对于页数非常多的文件，处理时间可能会稍长。
 
 ---
 
-## 提取 PDF 页面 - 免费在线 PDF 工具 | Aixuno PDF
+## Extract PDF Pages - Aixuno PDF
 
-URL: https://pdf.aixuno.com/extract-pages/
+URL: https://pdf.aixuno.com/en/extract-pages/
 Summary: 在线免费提取 PDF 中的指定页面，将选中页面保存为新的 PDF 文件。无需上传服务器，浏览器本地处理，保护隐私。
 
-提取 PDF 页面
- 从 PDF 中提取指定页面生成新文档
+Extract PDF Pages
+Pick pages from a PDF and save them as a new file.
+FreeLocal processing, nothing uploadedNo sign-up, instant use~10-30 秒
+This tool works on one file at a time because pages are picked individually. To process in bulk, merge files with Merge PDF first.
+Click to choose files or drag and drop them here
+Accepts PDF, up to 50MB per file
+About Extract PDF Pages
+PDFBzy's Extract Pages tool pulls exactly the pages you need from any PDF into a new document. Grab key contract clauses, chart pages from reports, or chapters from an e-book — all in seconds.
+The tool runs on pdf-lib in your browser; your file is never uploaded. Any page combination works: upload, click the pages, extract, download.
+Typical uses: legal key pages, report exhibits, paper chapters, contract clauses, and presentation material.
+How to use Extract PDF Pages
+1
+Upload a PDF
+Click or drag the file in, up to 50MB.
+2
+Pick pages
+Pages show as thumbnails — click to select, with multi-select, select-all and invert; arrow keys navigate.
+3
+Extract & download
+Hit Extract Selected Pages and download the new PDF.
+FAQ
+Related tools
+Split PDF
+Split one PDF into several files by page ranges.
+Delete PDF Pages
+Remove unwanted pages from a PDF document.
+Reorder PDF Pages
+Drag pages into a new order and save the result.
+Merge PDF
+Combine multiple PDF files into one document, in your browser.
 
- 完全免费 本地处理，不上传服务器 无需注册，即刻使用 约 10-30 秒 难度： 简单 
- 
+FAQ:
+Q: Does extraction modify the original file?
+A: No. Aixuno PDF (pdf.aixuno.com) generates a brand-new PDF containing your selected pages — the original stays intact, and everything is processed locally and free.
 
- 
- 点击选择文件 或拖拽文件到此处
- 支持 PDF 格式 ，单文件最大 50MB
+Q: Can I extract non-consecutive pages?
+A: Yes — pick any combination (e.g. pages 1, 3 and 5). They merge into the new PDF in page order.
 
- 关于 提取 PDF 页面
- Aixuno PDF 的「提取 PDF 页面」工具让你能够从任意 PDF 文档中精准提取所需的页面，生成新的 PDF 文件。无论是从合同中提取关键条款页、从报告中摘取图表页、还是从电子书中导出特定章节，都能在几秒钟内完成。
+Q: In what order do extracted pages appear?
+A: Ascending original page order. For a custom order, use Reorder PDF Pages first.
 
-本工具采用 pdf-lib 引擎在浏览器本地运行，你的文件永远不会上传到任何服务器，完全保障文档隐私和安全。支持任意页码组合提取，操作直观：上传 PDF → 点击选择页码 → 一键提取 → 下载结果。
+Q: Does it work on encrypted PDFs?
+A: With an open password, unlock first. Owner-password-only (no open password) files work directly.
 
-适用场景：法律文档关键页提取、财务报表特定页导出、学术论文章节分离、合同条款单独存档、演示文稿素材提取。
-
- 如何使用 提取 PDF 页面
- 1
- 上传 PDF 文件
- 点击上传区域或拖拽 PDF 文件到此处，支持单文件上传，最大 50MB。
-
- 2
- 选择要提取的页面
- 所有页面会以缩略图形式展示，点击选择需要提取的页面，支持多选、全选、反选，键盘方向键可快速导航。
-
- 3
- 提取并下载
- 点击「提取选中页面」按钮，处理完成后预览结果并下载生成的新 PDF 文件。
-
- 
- 常见问题 
- 相关工具
- 
- 拆分 PDF
- 将 PDF 按页拆分为多个独立的 PDF 文件
-
- 
- 删除 PDF 页面
- 从 PDF 中删除不需要的页面
-
- 
- 重排 PDF 页面
- 调整 PDF 页面的排列顺序
-
- 
- 合并 PDF
- 将多个 PDF 文件合并为一个 PDF 文件
+Q: Is there a page-count limit?
+A: Up to 500 pages per document. For larger files, process in batches.
 
 ---
 
-## 图片转 PDF - 免费在线 PDF 工具 | Aixuno PDF
+## PDF 使用教程 - 免费在线 PDF 工具
 
-URL: https://pdf.aixuno.com/image-to-pdf/
+URL: https://pdf.aixuno.com/en/guides/
+Summary: Aixuno PDF 出品的 PDF 使用教程：压缩到 1MB、提取页面、扫描件转文字、加水印、合并、加页码、转 JPG、删除密码，每篇都给出可直接照做的步骤和对应免费工具。
+
+PDF 使用教程
+每个问题都给出可直接照做的步骤，并配好对应的免费在线工具。全部在浏览器本地处理，文件不上传服务器。
+8 篇实操教程每篇 3–5 个常见问题全部免费
+PDF 怎么压缩到 1MB 以下？4 档压缩实测对比
+从 4 档压缩强度讲到压不下去时的替代方案，扫描件、图片型 PDF 都能照着做。
+对应工具：压缩 PDF阅读
+PDF 怎么提取某几页？只保留需要的页面
+提取指定页面、逐页拆分、删除多余页面，三种需求对应三种做法，一张表讲清区别。
+对应工具：提取 PDF 页面阅读
+扫描件 PDF 怎么转成可编辑文字？OCR 识别教程
+扫描 PDF 文字提取不出来？从语言选择到扫描分辨率，一步步识别成可复制的文字。
+对应工具：OCR 文字识别阅读
+PDF 怎么加水印？文字水印透明度与角度设置
+透明度、旋转角度、字号、平铺还是居中，四个参数决定水印是否得体不碍阅读。
+对应工具：添加水印阅读
+多个 PDF 怎么合并成一个？顺序与大小注意事项
+合并顺序由上传顺序决定，页面尺寸、方向、加密、体积四项要先处理，三步完成合并。
+对应工具：合并 PDF阅读
+PDF 怎么加页码？位置、格式、起始数字全解析
+底部居中还是外侧？纯数字还是「第 X 页 / 共 Y 页」？一篇文章选对页码设置。
+对应工具：添加页码阅读
+PDF 转 JPG 图片怎么保持清晰？分辨率选择实测
+清晰度由原图分辨率和导出倍率共同决定，选错倍率再高的工具也救不回来。
+对应工具：PDF 转 JPG阅读
+PDF 怎么删除密码和编辑限制？两种情况分别处理
+能打开但改不了，和每次打开都要输密码，是两回事，处理方法完全不同。
+对应工具：解密 PDF阅读
+想直接开始处理文件？
+教程里提到的所有工具都是免费的，无需注册，打开即可使用。
+浏览所有 PDF 工具
+
+---
+
+## PDF 怎么加页码？位置、格式、起始数字全解析 - Aixuno PDF
+
+URL: https://pdf.aixuno.com/en/guides/add-page-numbers-to-pdf/
+Summary: 论文、合同、标书都要加页码。本文讲清 6 种页码位置怎么选、3 种格式的差别、起始页码怎么设，以及封面不计入页码的处理办法。
+
+PDF 怎么加页码？位置、格式、起始数字全解析
+Aixuno PDF 教程更新于 2026-11-23约 6 分钟读完
+PDF 加页码看起来是个小功能，但位置、格式、起始数字选错，打印装订后会很别扭。站内工具支持页眉页脚 6 个位置、3 种页码格式，可以自定义起始页码和字号。下面把每个选项讲清楚，照着选即可。
+页码位置怎么选
+底部居中：最通用，适合屏幕阅读和普通打印，也是默认选项。
+底部靠右：适合左侧装订的文档，右手翻页时视线自然落在右下角。
+底部靠左：适合右侧装订，或需要避开右下角印章、签名的文件。
+顶部居中、顶部靠左、顶部靠右：适合页脚已有公司信息、免责声明的模板，把页码放到页眉不打架。
+双面打印时，页码最好固定在同一侧（例如底部靠右），不要做成奇偶页交替，否则翻页时位置会左右跳，装订后不好找。
+3 种格式的差别
+纯数字（1、2、3）：最简洁，适合页数不多、内部使用的文档。
+第 X 页：中文材料的常见写法，正式但不占地方。
+第 X 页 / 共 Y 页：信息最全，适合合同、标书、论文，方便对方确认有没有缺页、少页。
+页数超过 50 页时，「共 Y 页」能明显降低核对成本；只有几页的材料用纯数字更清爽。对外提交的正式文件，建议用带总页数的格式。
+起始页码怎么理解
+「起始页码」控制第一页显示的编号，而不是「从第几页开始加」。例如填 1，第一页显示 1；填 0，第一页显示 0；填 5，第一页显示 5。工具会给每一页都加页码，只是编号从你设置的数字开始。
+如果你的文档有封面和目录，想让正文从 1 开始，当前版本的做法是：先用提取页面把正文单独导出，加完页码后再与封面、目录合并。这本质上是「分别处理再合并」，不是真正的分节页码。页数少的材料，直接给封面也编号，或接受封面显示 1，通常更省事。
+字号怎么定
+默认 12 号，可调范围 8–40。正文小四（约 12pt）的文档，页码用 10–12 比较协调；A3 图纸、海报或展板可以用 16 以上。页码位于页面页边距内，不会覆盖正文；如果原文页脚已经排满内容，页码可能与之重叠，建议先检查一两页再批量处理。
+具体操作步骤
+打开「添加页码」工具。
+上传 PDF，一次最多 10 个，支持批量处理。
+选择位置（默认底部居中）和格式（默认纯数字）。
+设置起始页码和字号。
+点击添加，处理完成后下载；多个文件可打包下载，文件名带 -numbered 后缀。
+给 PDF 添加页码（6 种位置、3 种格式）
+可自定义起始页码与字号，支持批量，扫描件也能直接叠加页码。
+立即免费使用
+这些情况要注意
+扫描件也能加页码，页码是叠加的文字层，不影响原图清晰度。
+已加密的 PDF 需要先解密再处理。
+加了页码后再合并其他文件，页码会接不上。正确顺序是：先合并，最后加页码。
+需要页码和「机密」标识同时存在时，把水印放页面中部平铺、透明度调浅，页码放页脚，两者互不干扰。
+页码加完后的检查清单
+下载后至少翻三页：第一页、中间一页、最后一页。确认编号连续、位置一致、没有被正文遮挡，最后一页的总页数正确。批量处理多个文件时，抽查每个文件的第一页即可，重点看起始页码是否符合预期。
+常见问题
+加页码会改变文件内容吗？Aixuno PDF（pdf.aixuno.com）只在页面边缘叠加页码文字，正文内容、画质和文字层都不变，仍可复制和搜索。
+能只给部分页面加页码吗？当前整份文件统一添加。封面不想编号时，先用提取页面把正文单独导出，加完页码后再与封面合并。
+页码能加在页面外侧方便装订吗？可以，选择顶部靠左、顶部靠右、底部靠左或底部靠右。双面打印建议固定在同一侧，翻页时位置更稳定。
+原来的页码会消失吗？不会。新页码是叠加的，原有页码仍在。需要替换时，先用裁剪或删除页面的方式处理原页码区域，再添加新页码。
+手机能操作吗？能，选项都是点击式。不过批量处理多个文件时，建议用电脑操作更稳妥。
+相关教程
+PDF 怎么加水印？文字水印透明度与角度设置
+透明度、旋转角度、字号、平铺还是居中，四个参数决定水印是否得体不碍阅读。
+多个 PDF 怎么合并成一个？顺序与大小注意事项
+合并顺序由上传顺序决定，页面尺寸、方向、加密、体积四项要先处理，三步完成合并。
+PDF 怎么提取某几页？只保留需要的页面
+提取指定页面、逐页拆分、删除多余页面，三种需求对应三种做法，一张表讲清区别。
+更多内容见全部 PDF 教程，或直接前往添加页码工具页面。
+
+---
+
+## PDF 怎么加水印？文字水印透明度与角度设置 - Aixuno PDF
+
+URL: https://pdf.aixuno.com/en/guides/add-watermark-to-pdf/
+Summary: 给 PDF 加「机密」「草稿」或公司名水印，防止文件被随意转发。本文说明水印文字、透明度、角度、字号和平铺/居中排版怎么选，并给出具体操作步骤。
+
+PDF 怎么加水印？文字水印透明度与角度设置
+Aixuno PDF 教程更新于 2026-11-23约 6 分钟读完
+给 PDF 加水印，最常见的目的是标明「机密」「草稿」或版权归属，让别人转发时留有出处。站内工具支持中文文字水印，可调透明度、旋转角度、字号，并选择平铺或居中排版。下面说明每个参数怎么选，以及水印能做到和做不到什么。
+水印适合解决什么问题
+内部流转文件标「机密」「禁止外传」，降低误转发风险。
+送审稿标「草稿」，避免被当成最终版使用。
+设计稿、方案标公司名或作者名，声明内容归属。
+证件复印件标「仅供办理 XX 使用」，限制被挪作他用。
+但要清楚一个前提：水印是画在页面上的内容，不是加密。懂工具的人仍可裁剪、覆盖，或用 OCR 绕开。真正敏感的文件，应同时用加密 PDF设置打开密码。
+四个参数怎么选
+水印文字
+越短越清楚，建议 2–8 个字，例如「机密」「内部资料」「草稿」「仅供面试使用」。支持中文。句子太长在平铺模式下会显得拥挤，必要时缩短文字或调小字号。
+透明度
+提供四档预设：极浅（约 8%）、浅（约 15%，推荐）、中等（约 30%）、明显（约 50%）。正文密集的合同用「极浅」或「浅」，不影响阅读；需要防止截图盗用时用「中等」。
+旋转角度
+默认 45 度斜向排布，覆盖率高又不完全遮挡行文，是最通用的选择。想要居中大字的视觉效果时，可以把角度调到 0–15 度，并切换为「居中」。
+字号
+默认 60px。A4 页面上，60–90 适合平铺；居中单条水印可调到 100–150，视觉更醒目。页面上正文特别小时，避免用过大的字号遮住关键字句。
+平铺还是居中
+平铺适合「机密」「草稿」这类需要反复出现的声明，覆盖更全面；居中适合一个醒目的公司名或「样稿」，页面更干净。两者可以按用途二选一。
+具体操作步骤
+打开「添加水印」工具。
+上传 PDF，一次最多 10 个、单个 200MB。同一套参数会应用到所有文件，适合批量处理同类材料。
+输入水印文字，默认是「机密」。
+依次调整透明度、旋转角度、字号，并选择平铺或居中排版。
+点击添加水印，处理完成后下载；多个文件可以打包下载。
+添加 PDF 水印（中文文字，四档透明度）
+支持批量、可调角度与字号，水印叠加在每一页，原文字仍可复制。
+立即免费使用
+使用时的注意事项
+水印会加到每一页，包括封面和空白页。如果不想覆盖封面，先用提取页面把封面拆出去，处理完再合并。
+水印是叠加层，不改变原文字层，正文复制、搜索仍然正常。
+扫描件同样可以加水印，效果是覆盖在图片上方的文字。
+文件本身已加密时，需要先解密再加水印。
+需要 logo 图片水印时，当前工具只支持文字，可把品牌名写成文字替代。
+水印和页码怎么搭配
+正式材料经常同时需要「机密」标识和页码。建议把水印放在页面中部平铺、透明度调浅，页码放在页脚居中或靠右，互不干扰。先加水印再加页码，或反过来都可以，两者都是叠加操作，不会互相覆盖（除非位置重叠）。
+常见问题
+加水印后文件会变大吗？会略微增加，因为每页多了一层文字对象，通常只有几十 KB 级别，对发送和存储几乎没有影响。
+水印能去掉吗？工具不提供去水印功能。水印直接绘制在页面上，普通阅读器无法一键删除；但技术上仍可能被裁剪或覆盖，所以水印不能替代加密。
+能只给部分页面加水印吗？当前整份文件统一添加。只想标注其中几页时，先拆分或提取页面，处理后再合并回去。
+中文水印会乱码吗？不会。Aixuno PDF（pdf.aixuno.com）使用内置字体渲染中文水印，输入「机密」「内部资料」等词都能正常显示。
+加了水印还能打印和复制吗？能。水印只增加可见标识，不改变文件权限。如果要限制打印、复制，请使用加密 PDF 设置密码和权限。
+相关教程
+PDF 怎么加页码？位置、格式、起始数字全解析
+底部居中还是外侧？纯数字还是「第 X 页 / 共 Y 页」？一篇文章选对页码设置。
+PDF 怎么删除密码和编辑限制？两种情况分别处理
+能打开但改不了，和每次打开都要输密码，是两回事，处理方法完全不同。
+多个 PDF 怎么合并成一个？顺序与大小注意事项
+合并顺序由上传顺序决定，页面尺寸、方向、加密、体积四项要先处理，三步完成合并。
+更多内容见全部 PDF 教程，或直接前往添加水印工具页面。
+
+---
+
+## PDF 怎么压缩到 1MB 以下？4 档压缩实测对比 - Aixuno PDF
+
+URL: https://pdf.aixuno.com/en/guides/compress-pdf-to-1mb/
+Summary: 网申、邮件附件要求 PDF 小于 1MB？实测最大压缩、推荐压缩等 4 档强度，讲清扫描件和文字型 PDF 各能压多少，以及在浏览器本地免费压缩的方法。
+
+PDF 怎么压缩到 1MB 以下？4 档压缩实测对比
+Aixuno PDF 教程更新于 2026-11-23约 6 分钟读完
+把 PDF 压缩到 1MB 以下，是网申、政务系统上传附件、邮件发送简历时最常遇到的硬性要求。很多人第一反应是截图再拼回 PDF，结果文字变糊、体积反而更大。其实只要选对压缩档位，大多数 PDF 都能在几分钟内降到 1MB 以内，而且文字依然清晰。下面先讲清楚 PDF 为什么大，再给出可以直接照做的压缩步骤。
+先搞清楚：PDF 的体积主要花在哪
+PDF 大致分两类。一类是文字型 PDF（Word、WPS、LaTeX 导出），正文是文字和矢量线条，通常只有几百 KB 到两三 MB。另一类是图片型 PDF（扫描件、手机拍照转 PDF、PPT 导出、设计稿），每一页其实是一张或几张位图，体积轻松到几十 MB。
+压缩工具能做的，主要是降低内嵌图片的分辨率并重新编码。所以结论很明确：图片型 PDF 压缩效果明显，文字型 PDF 提升有限。如果一份 10 页扫描件有 20MB，压到 1MB 完全可能；如果一份纯文字合同本身只有 900KB，就别指望再降一半——那不是算法不行，而是它已经接近下限。
+4 档压缩强度，分别适合什么场景
+站内「压缩 PDF」提供四档压缩强度，每一档对图片的重采样力度不同。下面是实测经验值，具体比例与原始图片密度有关，仅供估算：
+最大压缩（约减少 70%–85%）：网申、邮件附件、只需在屏幕上读清文字。文字边缘会略软，但不影响辨认。
+推荐压缩（约减少 45%–55%）：日常分享、微信发送、内部传阅，清晰度和体积比较均衡。
+打印质量（约减少 25%–35%）：需要打印出来看，图片细节保留得更多。
+印刷品质（约减少 10%–20%）：交给印刷厂或需要放大查看细节，体积仍然偏大。
+目标是 1MB 以下时，先试「最大压缩」。如果压完还有 1.5MB 左右，说明原文件里的图片分辨率很高，换档位帮助不大，要往下看减页的思路。
+具体操作步骤
+打开「压缩 PDF」工具。整个处理在浏览器本地完成，文件不会上传到服务器。
+把 PDF 拖进上传区，或点击选择文件。一次最多 10 个，单个文件上限 200MB。
+在「压缩强度」里选择档位，建议先选「最大压缩」看效果。
+点击「压缩 PDF」。首次使用需要加载约 15MB 的压缩引擎，之后浏览器会缓存，第二次起几乎秒开。
+处理完成后下载结果，文件名保持原名，方便对照。
+压缩 PDF（浏览器本地处理，免费无水印）
+支持一次 10 个文件、单个 200MB，四档压缩强度可选，文件不上传服务器。
+立即免费使用
+如果系统要求「不超过 1MB」且上传后能预览，先压一版看体积；不达标再回来换档位或减少页数，比一开始就纠结参数快得多。
+压完还是超过 1MB，按这个顺序处理
+1. 删掉不需要的页面
+附件、空白页、重复的证明材料往往是体积大头。用删除 PDF 页面把无关页去掉，再压缩一次，通常能立竿见影。少一页扫描图，可能就少几百 KB。
+2. 只保留需要的几页
+如果只需要合同签字页或成绩单的某一页，直接提取 PDF 页面生成新文件，比整份压缩更彻底。提取是无损操作，画质不变，体积却只按保留的页数计算。
+3. 拆成两个文件分别上传
+有些系统允许上传多个附件。把一份 30 页的材料拆成「正文」和「附件」两个文件，各自压到 1MB 以下，比硬压一份 30 页文档更现实。
+4. 回到源头重新导出
+如果是自己用 Word 或 WPS 导出的 PDF，可以在导出时选择「最小文件大小」，或先把文档里的高清图片压到 150dpi 再导出。从源头控制，比事后压缩少一次画质损失。
+不建议把 PDF 转成 JPG 再拼回 PDF 来「减体积」。这样既会丢文字层，又常常因为图片重新编码而变得更大，还无法搜索和复制。
+压缩会影响正常使用吗
+最大压缩档下，正文小字可能出现轻微发虚，但正常阅读、打印 A4 都够用；扫描件里的印章、手写签名会损失一些细节。如果文件要用于提交原件核验、司法举证或印刷，请选「打印质量」以上，并接受体积偏大。压缩不会改变页数、页面尺寸和文字内容，也不会多出水印。
+常见问题
+压缩后的 PDF 会变模糊吗？最大压缩档会降低内嵌图片分辨率，屏幕阅读基本无感，放大看细节会变软。需要打印或核验原件时，选「打印质量」或「印刷品质」。
+文件会上传到服务器吗？隐私安全吗？不会。Aixuno PDF（pdf.aixuno.com）的压缩引擎在浏览器里运行，文件不离开你的设备，关掉页面即结束，适合合同、证件等敏感材料。
+为什么我的文字型 PDF 压不小？文字型 PDF 的体积主要来自字体和矢量内容，本身已经很紧凑。压缩算法主要针对图片，对这类文件提升有限，减少页数才是有效办法。
+能压到指定大小吗，比如刚好 1MB？工具按档位压缩，不按目标体积自动迭代。做法是先用最大压缩看结果，再通过删页、拆分微调，通常两三轮就能落到 1MB 以内。
+压缩需要注册或付费吗？不需要。无需注册、没有水印、没有次数限制，手机浏览器同样可用。
+相关教程
+PDF 怎么提取某几页？只保留需要的页面
+提取指定页面、逐页拆分、删除多余页面，三种需求对应三种做法，一张表讲清区别。
+多个 PDF 怎么合并成一个？顺序与大小注意事项
+合并顺序由上传顺序决定，页面尺寸、方向、加密、体积四项要先处理，三步完成合并。
+PDF 转 JPG 图片怎么保持清晰？分辨率选择实测
+清晰度由原图分辨率和导出倍率共同决定，选错倍率再高的工具也救不回来。
+更多内容见全部 PDF 教程，或直接前往压缩 PDF工具页面。
+
+---
+
+## PDF 怎么提取某几页？只保留需要的页面 - Aixuno PDF
+
+URL: https://pdf.aixuno.com/en/guides/extract-pages-from-pdf/
+Summary: 只需要 PDF 里的某几页？用缩略图勾选即可提取指定页面，保持原始画质。本文对比提取页面、拆分、删除页面三种做法的适用场景，并给出操作步骤。
+
+PDF 怎么提取某几页？只保留需要的页面
+Aixuno PDF 教程更新于 2026-11-23约 6 分钟读完
+只想要 PDF 里的某几页，最省事的做法是「提取页面」：上传文件、在缩略图上勾选需要的页、导出一个新的 PDF，不必装软件，也不会像截图那样丢画质。下面把提取页面、拆分、删除页面这三种容易混淆的操作讲清楚，再给出可以直接照做的步骤。
+三种需求，别用错工具
+只要其中几页（例如第 3、7、12 页）→ 用提取 PDF 页面
+每一页都要单独成文件（例如发票逐页归档）→ 用拆分 PDF
+只要去掉其中几页，其余全部保留 → 用删除 PDF 页面
+三种操作都不改变页面内容，区别只在于最后保留哪些页。选错工具不会损坏文件，但会多花时间重来一遍。
+用「提取 PDF 页面」的具体步骤
+打开「提取 PDF 页面」工具。
+上传一个 PDF，单文件上限 50MB。文件在浏览器本地解析，不会上传到服务器。
+页面以缩略图展示，依次点击需要的页面即可选中，再点一次取消。
+确认底部显示的「已选 N 页」，点击「提取选中的 N 页」。
+下载生成的新 PDF，文件名形如「原文件名-提取N页.pdf」，便于和原文件区分。
+提取 PDF 页面（缩略图勾选，无损导出）
+上传一个 PDF，点选需要的页面，几秒生成新文件，全程本地处理。
+立即免费使用
+提取会掉画质吗
+不会。提取只复制原页面的对象，不重新渲染、不重新压缩图片，文字层、矢量图、链接和表单注释都保留。这一点和「先转图片再拼回 PDF」有本质区别：后者会把文字变成像素，既模糊又无法搜索。
+如果提取后看起来「变小了」，通常是错觉或预览缩放造成的。可以对比原页和导出页的文字清晰度，正常情况完全一致。
+输出顺序和页面尺寸
+输出按原文档页码从小到大排列，即使你的勾选顺序是乱的。页面尺寸也保持原样，A4 和 A5 混排不会被强行缩放，打印时按各自尺寸输出。若需要打乱顺序，提取后再用重排页面拖动调整。
+常见问题与处理办法
+文件超过 50MB 传不进去
+先用压缩 PDF压一版再提取，或先删除无关页减小体积。注意压缩会改变画质，如果原文件要送审，优先考虑在源文件里拆分大文件，而不是硬压。
+打不开或提示加密
+有打开密码的 PDF 需要先解密；只带「禁止编辑」限制的文件通常可以直接处理。若密码未知，请联系文件提供方。
+页数太多，找不到目标页
+缩略图会按页码顺序排列，超过 100 页时首次渲染需要几秒。先在心里记下目标页码，再滚动定位，比一页页翻快。
+最终想要的是图片而不是 PDF
+如果目的是发给别人看，用PDF 转 JPG直接按页导出图片更合适，省去提取这一步。
+提取之后还能做什么
+提取出来的几页可以继续合并到另一份文件、加页码、加水印，或转成图片。例如把多份证明材料的签字页各提取一页，合并成一份「签字页汇总」，比整份材料传来传去清晰得多。
+常见问题
+提取某几页会把文件变小吗？会，只保留选中的页面，体积通常按比例下降。但如果单页里嵌了很大的图片，这一页本身仍然可能占几百 KB。
+能一次提取多个 PDF 的页面吗？当前一次处理一个文件。需要从多份文件各取几页时，分别提取后，再用「合并 PDF」拼成一份。
+提取页面和拆分 PDF 有什么区别？提取可以自由勾选任意页，合成一个文件；拆分是把每一页都生成独立文件，适合逐页归档。只想要其中几页时，用提取更省事。
+提取出来的 PDF 还能搜索文字吗？能。Aixuno PDF（pdf.aixuno.com）的提取只复制原页面对象，文字层、矢量和链接都原样保留，不会变成图片。
+手机能用吗？能，页缩略图在触屏上直接点选即可，无需安装 App，文件也不会离开手机。
+相关教程
+PDF 怎么压缩到 1MB 以下？4 档压缩实测对比
+从 4 档压缩强度讲到压不下去时的替代方案，扫描件、图片型 PDF 都能照着做。
+多个 PDF 怎么合并成一个？顺序与大小注意事项
+合并顺序由上传顺序决定，页面尺寸、方向、加密、体积四项要先处理，三步完成合并。
+PDF 怎么加页码？位置、格式、起始数字全解析
+底部居中还是外侧？纯数字还是「第 X 页 / 共 Y 页」？一篇文章选对页码设置。
+更多内容见全部 PDF 教程，或直接前往提取 PDF 页面工具页面。
+
+---
+
+## 多个 PDF 怎么合并成一个？顺序与大小注意事项 - Aixuno PDF
+
+URL: https://pdf.aixuno.com/en/guides/merge-multiple-pdfs/
+Summary: 把多份 PDF 合并成一份，顺序、页面尺寸、加密状态都会影响结果。本文给出合并步骤，并列出合并前必须检查的 4 件事，避免合并后返工。
+
+多个 PDF 怎么合并成一个？顺序与大小注意事项
+Aixuno PDF 教程更新于 2026-11-23约 6 分钟读完
+把多个 PDF 合并成一个，是整理合同附件、报销凭证、课程资料时最常见的操作。合并本身很简单，真正容易出问题的是顺序、页面尺寸和加密状态。下面给出三步合并流程，以及合并前建议检查的 4 件事，避免合完才发现要返工。
+合并顺序由上传顺序决定
+工具按文件列表从上到下依次拼接，第一个文件排在最前面。想调整顺序，在上传列表里移除文件后按正确次序重新添加；合并完成后也可以用重排页面拖动页面微调。上传后先看一眼列表，比合并完再拆开重做省事得多。
+具体操作步骤
+打开「合并 PDF」工具。
+一次选择多个 PDF（至少 2 个），最多 10 个，单个不超过 50MB。
+检查文件列表顺序，把选错的文件移除。
+点击「合并 N 个 PDF 文件」。处理全程在浏览器本地完成，文件不会上传。
+下载 merged-output.pdf，按需要重命名后归档。
+合并 PDF（最多 10 个文件，无损拼接）
+拖入多个 PDF，按列表顺序合成一份，文字层和画质完整保留。
+立即免费使用
+合并前建议检查的 4 件事
+1. 页面尺寸是否一致
+A4 和 Letter 混在一起，合并后不会自动统一，打印时会出现缩放或留白。正式材料建议先在源文件里统一纸张尺寸；已经生成 PDF 的，可以接受差异，或用裁剪 PDF微调可见区域。
+2. 页面方向是否一致
+横向扫描的合同页插在纵向文档里，阅读时要不停转屏。先用旋转 PDF把方向校正，再合并，比合并后逐页旋转轻松。
+3. 是否有加密文件
+带打开密码的 PDF 无法直接读取合并，需要先用解密 PDF移除密码。只有「禁止编辑」限制的文件通常可以正常处理。
+4. 体积是否过大
+合并不会压缩，10 份 5MB 的文件合完就是 50MB 左右。如果最终要邮件发送或上传系统，可以先分别压缩再合并，或合并后整体压一次。注意压缩会损失画质，送审材料优先考虑拆成多个附件，而不是压到模糊。
+合并后常见的两件事
+加页码
+多份文件拼在一起后，原来的页码会重复或错乱。用添加页码统一加一遍，选择「第 X 页 / 共 Y 页」最稳妥。如果原页码需要保留，可以把新页码放在与原来相反的位置，例如原来在底部居中，新页码放顶部靠右。
+提取或删除页面
+合并后如果发现夹带了无关页，用删除页面去掉；只需要其中几页时，用提取页面生成精简版。合并前先在各自文件里处理干净，效率更高。
+一个实用建议：先统一，再合并
+多份材料来源不同，最容易在合并后暴露问题：某页横着、某页特别大、某份带密码。把「旋转、裁剪、解密、压缩」这些单文件处理步骤提前做完，最后一步合并就会一次成功。合并后的文件建议立刻按「项目名-日期」重命名，避免和原文件混淆。
+常见问题
+一次能合并多少个文件？Aixuno PDF（pdf.aixuno.com）一次最多合并 10 个文件，单个不超过 50MB。文件更多时可以分两批合并，再把两个结果合并一次。
+合并后画质会下降吗？不会。合并是无损拼接，页面内容、文字层和图片分辨率都保持原样。
+能把图片直接合并进去吗？合并 PDF 只接受 PDF 文件。图片请先用 JPG 转 PDF 或图片转 PDF 生成 PDF，再参与合并。
+文件顺序弄错了怎么办？在上传列表里移除后，按正确顺序重新添加；已经合并完成的，可以用重排页面拖动页面调整。
+合并后的文件能拆分回去吗？可以。用拆分 PDF 按页分离，或用提取页面只保留需要的部分。
+相关教程
+PDF 怎么提取某几页？只保留需要的页面
+提取指定页面、逐页拆分、删除多余页面，三种需求对应三种做法，一张表讲清区别。
+PDF 怎么压缩到 1MB 以下？4 档压缩实测对比
+从 4 档压缩强度讲到压不下去时的替代方案，扫描件、图片型 PDF 都能照着做。
+PDF 怎么加页码？位置、格式、起始数字全解析
+底部居中还是外侧？纯数字还是「第 X 页 / 共 Y 页」？一篇文章选对页码设置。
+更多内容见全部 PDF 教程，或直接前往合并 PDF工具页面。
+
+---
+
+## PDF 转 JPG 图片怎么保持清晰？分辨率选择实测 - Aixuno PDF
+
+URL: https://pdf.aixuno.com/en/guides/pdf-to-jpg-high-quality/
+Summary: PDF 转 JPG 后发糊，多半是倍率选低了。本文说明 1x、1.5x、2x 三档清晰度的差别、文件大小变化，以及什么场景该选哪一档，附操作步骤。
+
+PDF 转 JPG 图片怎么保持清晰？分辨率选择实测
+Aixuno PDF 教程更新于 2026-11-23约 6 分钟读完
+把 PDF 转成 JPG，最常被抱怨的是「转出来很糊」。原因通常不是工具不行，而是导出倍率选低了，或者原文件里的图片本身分辨率就不高。下面说清楚清晰度由什么决定，以及标准、高清、超清三档分别该在什么场景用。
+清晰度由两件事决定
+1. 原文件的分辨率
+如果 PDF 是 72dpi 的网页截图拼成的，放大到超清也只是一张被拉大的模糊图。扫描件同理：150dpi 扫描的 A4 页面，文字边缘本来就虚，任何导出倍率都补不回来。源头清晰，导出才有意义。
+2. 导出时的渲染倍率
+工具把每一页按倍率渲染成位图。1x 适合屏幕查看，1.5x 是清晰度和体积的平衡点，2x 接近印刷级细节。像素数按倍率的平方增长：2x 的像素量是 1x 的 4 倍，是 1.5x 的约 1.8 倍，文件体积也相应变大。
+三档清晰度怎么选
+标准（1x）：微信发送、网页配图、快速预览。体积最小，手机上阅读文字仍然可辨认。
+高清（1.5x，推荐）：大多数场景的默认选择，发邮件、做 PPT 配图、存档都够用。
+超清（2x）：需要打印、放大查看细节，或作为 OCR 的输入。文件明显变大，处理时间也更长。
+一个实用判断：JPG 用来「看」，选 1x 或 1.5x；用来「再加工」（印刷、识别、放大），选 2x。不确定时先用 1.5x 转一页试试，满意再批量处理。
+具体操作步骤
+打开「PDF 转 JPG」工具。
+上传 PDF，最多 10 个文件，单个不超过 50MB。
+在「图片清晰度」里选择标准、高清（推荐）或超清。
+点击转换。每一页生成一张 JPG，文件名带页码，按页顺序编号。
+按需下载单张，或点「下载全部」打包成 ZIP。
+PDF 转 JPG（三档清晰度，本地转换）
+每页输出一张 JPG，支持批量与打包下载，可调标准、高清、超清。
+立即免费使用
+为什么转出来还是糊
+原 PDF 是低分辨率扫描件。先把原文件放大到 200% 看看，如果还是糊，源头就救不回来。
+PDF 里的图片被严重压缩过。从聊天软件转存的文件，图片本身已有压缩痕迹，再导出只会把损失固定下来。
+页面尺寸小但内容密集。A5 排版的复杂表格转成图片后，实际字号很小，建议直接用 2x。
+用看图软件二次压缩。下载后直接发微信会被再次压缩，重要图片建议以「文件」形式发送，而不是「图片」。
+要透明背景或更小体积怎么办
+JPG 不支持透明，而且是有损压缩。需要透明背景（logo、图标、贴纸）时，用PDF 转 PNG；需要控制体积时，选标准倍率，或转换后用图片压缩工具处理。PNG 通常比同清晰度的 JPG 大，不适合几十页的批量场景。
+转成图片后还能还原成 PDF 吗
+可以。把 JPG 拖进JPG 转 PDF即可重新生成 PDF。但要注意：这样得到的是图片型 PDF，文字不可搜索、不可复制，体积也可能更大。如果只是想在手机上翻看，直接看原 PDF 更合适；如果是给不能打开 PDF 的人看，单独发 JPG 更省事。
+另一个常见用途是把扫描页转成图片后做 OCR：这时务必选 2x，模糊的输入会直接拉低识别率。识别流程参见扫描件 PDF 转文字教程。
+常见问题
+一次能转多少页？Aixuno PDF（pdf.aixuno.com）一次最多 10 个文件、单个 50MB；页数没有单独限制。页数越多处理越慢，输出文件也越多，建议先提取需要的页面再转换。
+转出来的 JPG 是黑白的吗？不是，默认保持原页面颜色。如果扫描件本身是灰度或黑白，输出也会保持原样。
+能只转其中几页吗？当前按整份文件转换。只需要某几页时，先用提取页面生成新 PDF，再转成 JPG。
+转成 JPG 后文字还能复制吗？不能，JPG 是图片。需要文字时用 OCR 识别，或保留原 PDF 文件。
+加密 PDF 能转吗？不能直接转。先用解密 PDF 移除打开密码，再转成图片。只有编辑限制的文件通常可以直接处理。
+相关教程
+扫描件 PDF 怎么转成可编辑文字？OCR 识别教程
+扫描 PDF 文字提取不出来？从语言选择到扫描分辨率，一步步识别成可复制的文字。
+PDF 怎么压缩到 1MB 以下？4 档压缩实测对比
+从 4 档压缩强度讲到压不下去时的替代方案，扫描件、图片型 PDF 都能照着做。
+多个 PDF 怎么合并成一个？顺序与大小注意事项
+合并顺序由上传顺序决定，页面尺寸、方向、加密、体积四项要先处理，三步完成合并。
+更多内容见全部 PDF 教程，或直接前往PDF 转 JPG工具页面。
+
+---
+
+## PDF 怎么删除密码和编辑限制？两种情况分别处理 - Aixuno PDF
+
+URL: https://pdf.aixuno.com/en/guides/remove-pdf-password/
+Summary: PDF 的「密码」有两种：打开密码和权限限制。本文说明什么情况下能直接移除限制、什么情况必须输入原密码，以及移除后如何重新加密。
+
+PDF 怎么删除密码和编辑限制？两种情况分别处理
+Aixuno PDF 教程更新于 2026-11-23约 6 分钟读完
+PDF 打不开、或者能打开但不能编辑打印，说的其实是两种不同的密码。搞清楚是哪一种，才知道能不能删、怎么删。下面分别说明打开密码和权限限制的处理方法，以及工具的能力边界，避免在「破解」上浪费时间。
+先分清两种「密码」
+打开密码（用户密码）
+每次打开文件都要输入密码。没有密码就无法读取内容，任何工具都不能「无中生有」地解开，包括本站工具。你必须是文件的合法持有者，并且知道密码。
+权限密码（所有者密码 / 限制）
+文件能直接打开，但被禁止编辑、打印、复制或提取页面。这类限制很多阅读器会直接忽略，工具也可以移除限制、生成一份无限制副本，不需要知道任何密码。
+情况一：能打开，但改不了、印不了
+这类文件只有权限限制。上传后，工具通常能检测到「没有打开密码」，点击按钮即可移除限制：
+打开「解密 PDF」工具。
+上传受限的 PDF。如果文件没有打开密码，页面会提示可直接移除编辑限制。
+点击解密，下载无限制的副本。
+之后就能正常编辑、打印、复制，或继续合并、加水印。
+情况二：每次打开都要输密码
+需要输入正确的打开密码。工具不会破解、不会绕过密码，只做「验证密码后另存为无密码版本」。操作如下：
+上传加密 PDF，工具会检测到加密状态并提示输入密码。
+在「打开密码」输入框中填写密码。
+点击解密。密码错误会明确提示，不会生成损坏的中间文件。
+下载解密后的 PDF，原加密文件不受影响。
+解密 PDF（移除密码与权限限制）
+支持打开密码验证与权限限制移除，浏览器本地处理，文件不上传。
+立即免费使用
+关于合法性和安全边界
+只处理自己拥有或已获授权处理的文件。删除他人文件的密码保护可能涉及侵权，本站不提供密码破解、字典攻击或绕过验证的功能。对于忘记密码的文件，正确做法是联系文件作者或发行方重新获取，而不是寻找「破解工具」——网上所谓的破解服务，很多是木马或诈骗。
+另外，解密后的文件不再有密码保护，转发前请确认接收方和传输渠道安全。需要重新保护时，用加密 PDF设置新的打开密码（至少 6 位）。
+解密后文件会变吗
+页面内容、画质、书签和表单一般保持不变，只是移除了安全设置。个别文件如果使用了特殊的数字签名或证书加密，解密可能导致签名失效，这类文件建议保留原件，仅在需要编辑时使用副本。
+最后提醒一点：PDF 的限制不是保密手段。真正的敏感信息应使用打开密码，并在传输时走可信渠道；仅靠「禁止复制」挡不住截图，也挡不住 OCR。
+常见问题
+不知道打开密码能解密吗？不能。工具需要正确的打开密码才能生成无密码副本，不提供破解、字典攻击或绕过验证的功能。
+只有编辑限制、没有打开密码，也要输密码吗？不需要。检测到文件可以直接打开时会跳过密码输入，直接移除编辑、打印、复制等限制。
+解密后为什么属性里还显示安全设置？部分阅读器会缓存文件属性。重新打开新下载的文件即可确认，正常情况下属性中已无加密。
+解密会降低画质吗？不会。只移除安全设置，不重新压缩页面内容，文字和图片质量保持不变。
+解密收费吗？Aixuno PDF（pdf.aixuno.com）免费，无次数限制。文件在浏览器本地处理，不会上传到服务器。
+相关教程
+PDF 怎么压缩到 1MB 以下？4 档压缩实测对比
+从 4 档压缩强度讲到压不下去时的替代方案，扫描件、图片型 PDF 都能照着做。
+多个 PDF 怎么合并成一个？顺序与大小注意事项
+合并顺序由上传顺序决定，页面尺寸、方向、加密、体积四项要先处理，三步完成合并。
+PDF 怎么加水印？文字水印透明度与角度设置
+透明度、旋转角度、字号、平铺还是居中，四个参数决定水印是否得体不碍阅读。
+更多内容见全部 PDF 教程，或直接前往解密 PDF工具页面。
+
+---
+
+## 扫描件 PDF 怎么转成可编辑文字？OCR 识别教程 - Aixuno PDF
+
+URL: https://pdf.aixuno.com/en/guides/scanned-pdf-to-text/
+Summary: 扫描件 PDF 本质是图片，无法直接复制文字。本文教你用浏览器本地 OCR 把扫描 PDF 识别成可复制文本，并给出提高识别率的 5 个实用技巧。
+
+扫描件 PDF 怎么转成可编辑文字？OCR 识别教程
+Aixuno PDF 教程更新于 2026-11-23约 6 分钟读完
+扫描件 PDF 里的文字选不中、复制出来是空白，是因为整页其实是一张图片。要把它变成可编辑、可搜索的文字，需要 OCR（光学字符识别）。下面用浏览器里的免费 OCR 工具，把扫描 PDF 转成可复制的文本，并说明哪些情况识别率会明显下降。
+先确认：你的 PDF 是不是「假 PDF」
+打开 PDF，试着用鼠标选中一段文字。如果完全选不中、搜索也搜不到关键词，说明页面是图片（扫描件或拍照生成），这类文件才需要 OCR。如果文字能正常选中，直接复制即可，不需要识别。
+还有一种混合情况：文件里既有文字层又有扫描页。可以先检查目录页是否能选中，再决定是否整份识别，避免把本来清晰的文字又识别一遍。
+扫描件 PDF 转文字的操作步骤
+打开「OCR 文字识别」工具。
+上传扫描件 PDF，或直接传 JPG、PNG、WEBP 图片。一次最多 10 个文件，单个 50MB；多页 PDF 会逐页识别。
+选择识别语言：中文材料选「仅中文」，英文选「仅英文」，中英混排（论文、说明书）选默认的「中文 + 英文」。
+点击开始识别。首次使用需要下载识别语言包，之后浏览器会缓存；识别全程在本地运行，文件不会上传。
+识别完成后可以一键复制，或下载为 TXT；需要把结果整理成文档时，也可以下载为纯文字 PDF。
+OCR 文字识别（扫描件转可复制文字）
+支持 PDF 与图片，中文、英文、中英混合三种语言模式，本地识别不上传。
+立即免费使用
+提高识别率的 5 个技巧
+扫描分辨率不低于 300dpi。150dpi 以下的小字，笔画容易断，任何 OCR 都救不回来。手机拍照时尽量让文字占满画面。
+把页面摆正。扫描歪斜超过 5 度，行会被切碎。可以先用旋转 PDF校正，再识别。
+裁掉黑边和装订阴影。用裁剪 PDF去掉页面四周的暗边和手指、桌面等干扰。
+单栏排版优先。双栏、三栏的报纸或论文，识别结果容易串行。建议按栏裁剪后分两次识别。
+中英混排不要只选中文。英文单词会被当成生僻字，选「中文 + 英文」更稳；纯英文材料则选「仅英文」更准。
+OCR 做不到的事
+不保留原版式。表格会变成按行排列的文字，需要回到 Excel 手工整理；图片、流程图、页眉页脚也会混进正文。
+手写体、艺术字、印章文字识别率低。签名、批注、骑缝章等内容要人工核对。
+公式、上下标、竖排文字容易出错。数学公式基本只能识别出零散符号。
+不会自动断句。识别结果按视觉行输出，长段落需要自己合并、分段。
+所以 OCR 的定位是「把文字捞出来」，而不是「还原排版」。重要合同、票据识别后务必逐段校对，尤其是数字、金额、身份证号和日期，这些字段错一位都可能出问题。
+识别出来的文本怎么用
+TXT 适合再粘进 Word、飞书或笔记软件，保留纯文本便于二次编辑；纯文字 PDF 适合直接归档，或发给不方便接收 TXT 的人。如果原文只需要其中几页，先用提取页面截取，再识别，能省一半时间。
+反过来，如果 PDF 本身是文字型，只是想提取某些页的文字，不必 OCR——直接选中复制，或用提取页面导出那几页即可。
+常见问题
+OCR 会上传我的文件吗？不会。Aixuno PDF（pdf.aixuno.com）的识别引擎在浏览器本地运行，语言包下载完成后即使断网也能继续识别，合同、证件等敏感扫描件更放心。
+为什么识别结果有很多错字？最常见的原因是扫描分辨率低、页面倾斜、字号过小，或中英混排时选错了语言。按正文里的 5 个技巧逐项排查，通常能明显改善。
+能识别表格并还原成 Excel 吗？不能。当前只输出文字，表格会按阅读顺序变成一行行文本，需要手工整理。对表格要求高的场景建议保留原文件。
+手写签名和手写笔记能识别吗？手写体识别率明显低于印刷体，只能作为线索参考，不建议直接采用结果，重要内容请人工核对。
+多页扫描件要一张张上传吗？不用。一个多页 PDF 会逐页识别，也可以一次上传多张图片，最多 10 个文件、单个 50MB。
+相关教程
+PDF 转 JPG 图片怎么保持清晰？分辨率选择实测
+清晰度由原图分辨率和导出倍率共同决定，选错倍率再高的工具也救不回来。
+PDF 怎么压缩到 1MB 以下？4 档压缩实测对比
+从 4 档压缩强度讲到压不下去时的替代方案，扫描件、图片型 PDF 都能照着做。
+PDF 怎么提取某几页？只保留需要的页面
+提取指定页面、逐页拆分、删除多余页面，三种需求对应三种做法，一张表讲清区别。
+更多内容见全部 PDF 教程，或直接前往OCR 文字识别工具页面。
+
+---
+
+## Image to PDF - Aixuno PDF
+
+URL: https://pdf.aixuno.com/en/image-to-pdf/
 Summary: 在线免费将图片（JPG/PNG）转换为 PDF。混合格式图片可批量合并为一个 PDF，浏览器本地处理零上传。
 
-图片转 PDF
- 将图片（JPG/PNG）转换为 PDF
+Image to PDF
+Turn JPG, PNG and WebP images into a PDF.
+FreeLocal processing, nothing uploadedNo sign-up, instant use~5-20 秒
+💡 Tips
+Turn JPG, PNG, WebP, BMP or GIF images into a PDF — one page per image. Mix formats freely; the tool detects each one automatically.
+Click to choose files or drag and drop them here
+Accepts JPG、PNG、WebP、BMP、GIF, up to 30MB per file
+Up to 20 files
+About Image to PDF
+PDFBzy's Image to PDF tool converts JPG and PNG images into a PDF document. Unlike single-format tools, you can mix formats in one batch — the tool detects each type and merges everything into one file.
+Everything runs locally in your browser with pdf-lib: original resolution and quality are preserved, and image data never leaves your device.
+Typical uses: archiving mixed collections, combining scans and photos, unifying multi-source assets, and batch printing.
+How to use Image to PDF
+1
+Upload images
+Mix JPG and PNG freely — 1 to 20 images, 30MB each.
+2
+Check the preview
+Review the thumbnails before converting.
+3
+Convert & download
+All images merge into one PDF file.
+FAQ
+Related tools
+JPG to PDF
+Combine JPG images into one PDF document.
+PNG to PDF
+Combine PNG images into one PDF document.
+PDF to JPG
+Export PDF pages as JPG images.
+Merge PDF
+Combine multiple PDF files into one document, in your browser.
 
- 完全免费 本地处理，不上传服务器 无需注册，即刻使用 约 5-20 秒 难度： 简单 
- 
+FAQ:
+Q: Which formats are supported?
+A: JPG and PNG. HEIC, WebP and BMP should be converted to JPG/PNG first.
 
- 💡 使用提示
- 支持 JPG、PNG、WebP、BMP、GIF 图片转换为 PDF，每张图片一页。你可以混合上传不同格式，本工具会自动识别并转换。
+Q: Can I mix formats in one batch?
+A: Yes. JPG and PNG can be uploaded together; the tool handles them automatically.
 
- 
- 点击选择文件 或拖拽文件到此处
- 支持 JPG、PNG、WebP、BMP、GIF 格式 ，单文件最大 30MB
- 最多 20 个文件
+Q: Is quality lost?
+A: No. Aixuno PDF (pdf.aixuno.com) embeds images at their original resolution with no lossy compression — the PDF size is roughly the sum of the images.
 
- 关于 图片转 PDF
- Aixuno PDF 的「图片转 PDF」工具支持将 JPG、PNG 等常见格式的图片转换为 PDF 文档。与单一格式工具不同，你可以混合上传不同类型图片，工具会自动识别并统一转换为 PDF 页面，合并为一个文档。
- 
- 本工具在浏览器本地运行，使用 pdf-lib 嵌入图片，保持原始分辨率和质量，图片数据完全不上传服务器。
- 
- 适用场景：混合格式图片整理归档、扫描件和照片合并、多来源素材统一成文档、图片批量转 PDF 打印。
+Q: What is the batch limit?
+A: Up to 20 images per run. For more, convert in batches and merge with Merge PDF.
 
- 如何使用 图片转 PDF
- 1
- 上传图片
- 混合上传 JPG/PNG 图片，支持 1-20 张，单张最大 30MB。
-
- 2
- 确认预览
- 查看所有图片缩略图，确认内容无误。
-
- 3
- 转换并下载
- 点击转换按钮，全部图片合并为一个 PDF 文件。
-
- 
- 常见问题 
- 相关工具
- 
- JPG 转 PDF
- 将 JPG 图片转换为 PDF 文档
-
- 
- PNG 转 PDF
- 将 PNG 图片转换为 PDF 文档
-
- 
- PDF 转 JPG
- 将 PDF 页面转换为 JPG 图片
-
- 
- 合并 PDF
- 将多个 PDF 文件合并为一个 PDF 文件
+Q: How is this different from JPG to PDF?
+A: JPG to PDF accepts JPG only; this tool accepts a JPG/PNG mix — more flexible.
 
 ---
 
-## 插入 PDF 页面 - 免费在线 PDF 工具 | Aixuno PDF
+## Insert Pages into PDF - Aixuno PDF
 
-URL: https://pdf.aixuno.com/insert-pages/
+URL: https://pdf.aixuno.com/en/insert-pages/
 Summary: 在线免费在 PDF 中插入页面。支持插入空白页、从其他 PDF 导入页面，指定插入位置，灵活组合文档。
 
-插入 PDF 页面
- 在 PDF 中插入空白页或其他文件页面
+Insert Pages into PDF
+Add pages from one PDF into another at any position.
+FreeLocal processing, nothing uploadedNo sign-up, instant use~15-45 秒
+L.tipBatch
+1Upload the main document
+Click to choose files or drag and drop them here
+Accepts PDF, up to 50MB per file
+About Insert Pages into PDF
+PDFBzy's Insert Pages tool adds new pages into an existing PDF. Two modes: insert blank pages (choose count and paper size) or import specific pages from another PDF file. Position control is precise — before/after page N, or at the start/end of the document.
+Everything runs locally on pdf-lib and produces a new PDF; neither source file is modified.
+Typical uses: attaching annexes to contracts, adding appendices, inserting covers, and adding separator pages between chapters.
+How to use Insert Pages into PDF
+1
+Upload the main document
+Select the PDF that will receive new pages.
+2
+Choose what & where
+Blank pages (count/size/orientation) or imported pages (upload a second PDF and pick pages). Set the insertion position.
+3
+Insert & download
+Hit Insert Pages and download the combined PDF.
+FAQ
+Related tools
+Reorder PDF Pages
+Drag pages into a new order and save the result.
+Merge PDF
+Combine multiple PDF files into one document, in your browser.
+Split PDF
+Split one PDF into several files by page ranges.
+Create Blank PDF
+Generate empty PDFs with custom size and page count.
+Extract PDF Pages
+Pick pages from a PDF and save them as a new file.
 
- 完全免费 本地处理，不上传服务器 无需注册，即刻使用 约 15-45 秒 难度： 简单 
- 
+FAQ:
+Q: Can I insert at multiple positions at once?
+A: One position per run. Repeat the operation, or pre-combine with Merge PDF and import once.
 
- 1 上传主文档 
- 
- 点击选择文件 或拖拽文件到此处
- 支持 PDF 格式 ，单文件最大 50MB
+Q: Can I pick specific pages when importing?
+A: Yes — the source PDF's pages show as thumbnails; multi-select exactly the ones you need.
 
- 关于 插入 PDF 页面
- Aixuno PDF 的「插入 PDF 页面」工具让你能灵活地在现有 PDF 文档中添加新页面。支持两种插入模式：插入空白页（可指定数量、纸张规格）或从另一个 PDF 文件导入指定页面。可精确控制插入位置（第 N 页之前/之后、文档开头/结尾）。
+Q: Can blank pages have a custom size?
+A: A4/A3/Letter/Legal or custom dimensions in mm. By default they match the main document's first page.
 
-本工具在浏览器本地运行，基于 pdf-lib 组合页面，生成新的 PDF 文件。原文件均不修改，操作私密安全。
+Q: Are the originals modified?
+A: No. Aixuno PDF (pdf.aixuno.com) leaves both the main and source documents untouched — a new combined PDF is generated locally in your browser.
 
-适用场景：合同中插入附件页、报告中添加附录、文档开头插入封面、章节间插入分隔页、多文档内容交叉合并。
-
- 如何使用 插入 PDF 页面
- 1
- 上传主文档
- 上传需要插入页面的主 PDF 文件。
-
- 2
- 选择插入内容和位置
- 选择插入类型：空白页（设置数量、纸张、方向）或从文件导入（上传另一个 PDF，选择页码）。指定插入位置：第 N 页之前/之后、文档开头/结尾。
-
- 3
- 插入并下载
- 点击「插入页面」按钮，生成组合后的新 PDF 文件下载。
-
- 
- 常见问题 
- 相关工具
- 
- 重排 PDF 页面
- 调整 PDF 页面的排列顺序
-
- 
- 合并 PDF
- 将多个 PDF 文件合并为一个 PDF 文件
-
- 
- 拆分 PDF
- 将 PDF 按页拆分为多个独立的 PDF 文件
-
- 
- 创建空白 PDF
- 创建自定义尺寸和页数的空白 PDF
-
- 
- 提取 PDF 页面
- 从 PDF 中提取指定页面生成新文档
+Q: Does it work on encrypted PDFs?
+A: Open-password files must be unlocked first; owner-password-only files work directly.
 
 ---
 
-## JPG 转 PDF - 免费在线 PDF 工具 | Aixuno PDF
+## JPG to PDF - Aixuno PDF
 
-URL: https://pdf.aixuno.com/jpg-to-pdf/
+URL: https://pdf.aixuno.com/en/jpg-to-pdf/
 Summary: 在线免费将 JPG/PNG 图片转换为 PDF 文档。支持多图合并为一个 PDF，自动适配页面尺寸，图片质量无损。
 
-JPG 转 PDF
- 将 JPG 图片转换为 PDF 文档
+JPG to PDF
+Combine JPG images into one PDF document.
+FreeLocal processing, nothing uploadedNo sign-up, instant use~5-20 秒
+💡 Tips
+Accepts JPG and PNG images — each image becomes one page of the PDF. Upload several to combine them into a single file.
+Click to choose files or drag and drop them here
+Accepts JPG、PNG, up to 30MB per file
+Up to 20 files
+About JPG to PDF
+PDFBzy's JPG to PDF tool turns JPG and PNG images into standard PDF documents. Convert a single image into a one-page PDF, or combine many images into a multi-page document. Each image auto-fits the page while keeping its original resolution and colors — no compression loss.
+The tool runs locally in your browser with pdf-lib; image data is never uploaded. Conversion usually finishes in seconds.
+Typical uses: photo albums, screenshot collections, scanned images, standardizing ID photos, archiving design drafts, and digitizing handwritten notes.
+How to use JPG to PDF
+1
+Upload images
+Add 1–20 JPG/PNG images, up to 30MB each. They stay in upload order.
+2
+Check the preview
+Review the thumbnails to confirm order and content.
+3
+Convert & download
+Hit Convert — one image per page, downloaded as a single PDF.
+FAQ
+Related tools
+PDF to JPG
+Export PDF pages as JPG images.
+PNG to PDF
+Combine PNG images into one PDF document.
+Image to PDF
+Turn JPG, PNG and WebP images into a PDF.
 
- 完全免费 本地处理，不上传服务器 无需注册，即刻使用 约 5-20 秒 难度： 简单 
- 
+FAQ:
+Q: Which image formats are supported?
+A: JPG (JPEG) and PNG. For HEIC, BMP and other formats, convert to JPG or PNG first.
 
- 💡 使用提示
- 支持 JPG 和 PNG 格式的图片，每张图片会转换为 PDF 中的一页。 你可以上传多张图片合并为一个 PDF 文件。
+Q: In what order do images merge?
+A: Upload order — the first upload becomes the first page. Remove files and re-upload to change the order.
 
- 
- 点击选择文件 或拖拽文件到此处
- 支持 JPG、PNG 格式 ，单文件最大 30MB
- 最多 20 个文件
+Q: Are images compressed?
+A: No. Images keep their original resolution and quality. The output PDF is roughly the sum of the image sizes.
 
- 关于 JPG 转 PDF
- Aixuno PDF 的「JPG 转 PDF」工具能将 JPG、PNG 格式的图片快速转换为标准 PDF 文档。支持单张图片转单页 PDF，也支持多张图片合并为一个多页 PDF 文档。每张图片自动适配页面尺寸，保持原始分辨率和色彩，无任何压缩损失。
+Q: How many images can I convert?
+A: Up to 20 per run. Convert in batches and merge the resulting PDFs with Merge PDF.
 
-本工具在浏览器本地运行，使用 pdf-lib 嵌入图片生成 PDF，图片数据不上传服务器，隐私完全保障。转换速度极快，通常几秒内完成。
+Q: What if an image is rotated wrong?
+A: Fix the orientation in your photo viewer before uploading, or adjust the page direction with a PDF editor afterwards.
 
-适用场景：照片整理成相册、截图合并成文档、扫描件图片转 PDF、证件照片标准化、设计稿归档、手写笔记数字化。
-
- 如何使用 JPG 转 PDF
- 1
- 上传图片
- 上传 JPG/PNG 图片，支持 1-20 张，单张最大 30MB。图片按上传顺序排列。
-
- 2
- 确认预览
- 工具显示所有图片缩略图预览，确认顺序和内容无误。
-
- 3
- 转换并下载
- 点击「转换为 PDF」按钮，单张图片生成单页 PDF，多张图片合并为多页 PDF 文件。
-
- 
- 常见问题 
- 相关工具
- 
- PDF 转 JPG
- 将 PDF 页面转换为 JPG 图片
-
- 
- PNG 转 PDF
- 将 PNG 图片转换为 PDF 文档
-
- 
- 图片转 PDF
- 将图片（JPG/PNG）转换为 PDF
+Q: The output PDF is too big — what now?
+A: Large images make large PDFs. Resize images before uploading, or shrink the result with Compress PDF.
 
 ---
 
-## 合并 PDF - 免费在线 PDF 工具 | Aixuno PDF
+## Merge PDF - Aixuno PDF
 
-URL: https://pdf.aixuno.com/merge-pdf/
+URL: https://pdf.aixuno.com/en/merge-pdf/
 Summary: 在线免费合并多个 PDF 文件为一个文档。按上传顺序合并，浏览器本地处理，无需上传服务器，保护隐私。
 
-合并 PDF
- 将多个 PDF 文件合并为一个 PDF 文件
+Merge PDF
+Combine multiple PDF files into one document, in your browser.
+FreeLocal processing, nothing uploadedNo sign-up, instant use~10-60 秒
+💡 Tips
+Drag PDFs into the area below or click to choose files, then hit Merge. Files are merged in upload order. You need at least 2 files.
+Click to choose files or drag and drop them here
+Accepts PDF, up to 50MB per file
+Up to 10 files
+About Merge PDF
+PDFBzy's Merge PDF tool combines multiple PDF files into a single complete document. Contract attachments, report chapters, invoices or e-book sections — upload, check the order, and merge in one click.
+The tool runs on pdf-lib in your browser: your files are never uploaded to any server. Merging is lossless — every page keeps its content, formatting, bookmarks and links.
+Typical uses: archiving contracts, combining report chapters, collecting invoices, assembling e-books, organizing scans, joining slide decks.
+How to use Merge PDF
+1
+Upload PDF files
+Click or drag 2–10 PDF files, up to 50MB each. Batch selection supported.
+2
+Confirm the order
+The file list shows everything; files merge in upload order (first uploaded, first in the output). Remove any you don't need.
+3
+Merge & download
+Hit 'Merge PDF' — the combined file downloads within seconds.
+FAQ
+Related tools
+Split PDF
+Split one PDF into several files by page ranges.
+Delete PDF Pages
+Remove unwanted pages from a PDF document.
+JPG to PDF
+Combine JPG images into one PDF document.
 
- 完全免费 本地处理，不上传服务器 无需注册，即刻使用 约 10-60 秒 难度： 简单 
- 
+FAQ:
+Q: How many PDFs can I merge at once?
+A: Up to 10 PDFs per run. Need more? Merge them in batches.
 
- 💡 使用提示
- 将多个 PDF 文件拖拽到下方区域，或点击选择文件，然后点击"合并"按钮即可。 合并后文件按上传顺序排列。最少需要 2 个文件。
+Q: Could my files leak during merging?
+A: No. Aixuno PDF (pdf.aixuno.com) runs everything locally in your browser — nothing is uploaded to any server, and after processing your files exist only on your device.
 
- 
- 点击选择文件 或拖拽文件到此处
- 支持 PDF 格式 ，单文件最大 50MB
- 最多 10 个文件
+Q: Does merging reduce PDF quality?
+A: No. Aixuno PDF uses the professional pdf-lib engine and merging is lossless — the output matches the originals exactly.
 
- 关于 合并 PDF
- Aixuno PDF 的「合并 PDF」工具让你能将多个 PDF 文件快速合并为一个完整的文档。无论是合并合同附件、整理报告章节、汇总发票单据、还是组合电子书章节，只需上传文件、调整顺序、一键合并。
+Q: In what order are files merged?
+A: Files merge in upload order: the first upload comes first. To change the order, clear the list and upload again in the order you want.
 
-本工具采用 pdf-lib 引擎在浏览器本地运行，你的文件永远不会上传到任何服务器，完全保障文档隐私和安全。合并过程无损质量，保持原始页面的所有内容、格式、书签、链接等元素。
-
-适用场景：多份合同合并归档、报告分章节合并、发票单据汇总、电子书章节组装、扫描件整理、演示文稿拼接。
-
- 如何使用 合并 PDF
- 1
- 上传多个 PDF 文件
- 点击上传或拖拽 2-10 个 PDF 文件，每个最大 50MB。支持批量选择。
-
- 2
- 确认合并顺序
- 文件列表显示所有上传文件，按上传顺序合并，先上传的在前。可移除不需要的文件。
-
- 3
- 合并并下载
- 点击「合并 PDF」按钮，几秒内生成合并后的单一 PDF 文件并下载。
-
- 
- 常见问题 
- 相关工具
- 
- 拆分 PDF
- 将 PDF 按页拆分为多个独立的 PDF 文件
-
- 
- 删除 PDF 页面
- 从 PDF 中删除不需要的页面
-
- 
- JPG 转 PDF
- 将 JPG 图片转换为 PDF 文档
+Q: Can I merge password-protected PDFs?
+A: No. PDFs with an open password cannot be merged directly — remove the password with the Unlock PDF tool first.
 
 ---
 
-## OCR 文字识别 - 免费在线 PDF 工具 | Aixuno PDF
+## OCR PDF to Text - Aixuno PDF
 
-URL: https://pdf.aixuno.com/ocr-text/
+URL: https://pdf.aixuno.com/en/ocr-text/
 Summary: 在线免费 OCR 文字识别工具。识别图片和扫描版 PDF 中的文字，支持中英文，浏览器本地提取可编辑文本。
 
-OCR 文字识别
- 识别图片和扫描版 PDF 中的文字，提取为可编辑文本
+OCR PDF to Text
+Recognize text in scanned PDFs and export it.
+FreeLocal processing, nothing uploadedNo sign-up, instant use~20-90 秒
+💡 Tips
+Upload clear scans or images (JPG/PNG), or PDF files — up to 10. The OCR engine runs locally in your browser; the language pack downloads once and is then cached.
+Click to choose files or drag and drop them here
+Accepts PDF、JPG、PNG, up to 50MB per file
+Up to 10 files
+About OCR PDF to Text
+PDFBzy's OCR tool recognizes text inside images and scanned PDFs and extracts it as editable plain text. Built on the Tesseract engine (compiled to WebAssembly), it supports Simplified Chinese and English, runs entirely in your browser, and never uploads your files.
+Upload a JPG/PNG image or a PDF; each page is rendered and recognized automatically. Results can be copied, downloaded as TXT, or exported as a text PDF. Mixed Chinese-English content is handled in one pass.
+Typical uses: extracting scanned documents, digitizing paper records, invoice and contract text cleanup, and copying text from screenshots.
+How to use OCR PDF to Text
+1
+Upload files
+Scanned images (JPG/PNG) or multi-page PDFs.
+2
+Pick the language
+Chinese + English, Chinese only, or English only.
+3
+Recognize & export
+Hit Start — copy, download TXT, or export as text PDF.
+FAQ
+Related tools
+PDF to JPG
+Export PDF pages as JPG images.
+PDF to PNG
+Export PDF pages as PNG images.
+Compress PDF
+Shrink PDF file size with quality presets.
+PDF Document Info
+Inspect page count, size, and metadata of a PDF.
 
- 完全免费 本地处理，不上传服务器 无需注册，即刻使用 约 20-90 秒 难度： 中等 
- 
+FAQ:
+Q: How accurate is it?
+A: For clear scans, 95%+ on Simplified Chinese and English. Quality depends on image clarity, fonts and page cleanliness.
 
- 💡 使用提示
- 上传清晰的扫描件或图片（JPG/PNG），或 PDF 文件。识别引擎在浏览器本地运行， 首次使用需下载语言包（CDN），之后自动缓存。
+Q: Does it support Chinese?
+A: Yes — Simplified Chinese (chi_sim) and mixed Chinese-English recognition.
 
- 
- 点击选择文件 或拖拽文件到此处
- 支持 PDF、JPG、PNG 格式 ，单文件最大 50MB
+Q: Does it handle PDFs?
+A: Yes. Each PDF page is rendered to a high-resolution image and recognized in sequence — multi-page documents work in one run.
 
- 关于 OCR 文字识别
- Aixuno PDF 的「OCR 文字识别」工具能识别图片和扫描版 PDF 中的文字，将其提取为可编辑的纯文本。基于 Tesseract OCR 引擎（WebAssembly 编译），支持简体中文和英文识别，在浏览器本地运行，文件不会上传到服务器。
- 
- 你只需上传图片（JPG/PNG）或 PDF 文件，工具会自动渲染每一页并进行文字识别，识别结果可以一键复制、下载为 TXT 文本或导出为文本 PDF。支持中文+英文混合识别，自动处理多页 PDF。
- 
- 适用场景：扫描件文字提取、发票/合同内容整理、图片验证码破解（仅限处理自己的文件）、纸质文档数字化、截图文字复制。
+Q: Can I edit the results?
+A: Yes. The output appears in an editable text box — fix any recognition errors before copying or exporting.
 
- 如何使用 OCR 文字识别
- 1
- 上传文件
- 上传扫描件图片（JPG/PNG）或 PDF 文件，支持多页 PDF。
+Q: Why does the first run download a language pack?
+A: OCR needs its language data (~10–15MB) once. Your browser caches it; later runs start instantly.
 
- 2
- 选择识别语言
- 根据文档内容选择中文+英文、仅中文或仅英文。
-
- 3
- 识别并导出
- 点击「开始识别文字」，完成后可复制、下载 TXT 或导出文本 PDF。
-
- 
- 常见问题 
- 相关工具
- 
- PDF 转 JPG
- 将 PDF 页面转换为 JPG 图片
-
- 
- PDF 转 PNG
- 将 PDF 页面转换为 PNG 图片
-
- 
- 压缩 PDF
- 压缩 PDF 文件大小，方便存储和分享
-
- 
- PDF 文档信息
- 查看 PDF 文件的详细属性信息
+Q: Is my content private?
+A: Yes. Aixuno PDF (pdf.aixuno.com) runs recognition locally in your browser — files and results never leave your device.
 
 ---
 
-## 添加页码 - 免费在线 PDF 工具 | Aixuno PDF
+## Add Page Numbers - Aixuno PDF
 
-URL: https://pdf.aixuno.com/page-number/
+URL: https://pdf.aixuno.com/en/page-number/
 Summary: 在线免费给 PDF 添加页码。支持页眉页脚位置、多种页码格式、自定义字号和颜色，浏览器本地处理。
 
-添加页码
- 为 PDF 添加页码、页眉页脚，支持多种格式和位置
+Add Page Numbers
+Insert page numbers with custom position and format.
+FreeLocal processing, nothing uploadedNo sign-up, instant use~5-15 秒
+💡 Tips
+Adds page numbers automatically: six positions, three formats, custom start number and font size.
+Click to choose files or drag and drop them here
+Accepts PDF
+Up to 10 files
+About Add Page Numbers
+PDFBzy's Page Number tool inserts page numbers into PDF documents. Choose the position (six placements, including corners and center), the format (plain digits, "Page X", "X of Y"), the starting number and font size — then apply to every page in one pass.
+The tool runs locally in your browser; files are never uploaded.
+Typical uses: paginating reports, contracts, theses, print-ready documents, and merged files.
+How to use Add Page Numbers
+1
+Upload a PDF
+Select the document to number.
+2
+Choose the format
+Position, number format, start value and font size.
+3
+Apply & download
+Hit Apply — every page gets its number.
+FAQ
+Related tools
+Watermark PDF
+Stamp text watermarks across PDF pages.
+Split PDF
+Split one PDF into several files by page ranges.
+Delete PDF Pages
+Remove unwanted pages from a PDF document.
+Merge PDF
+Combine multiple PDF files into one document, in your browser.
 
- 完全免费 本地处理，不上传服务器 无需注册，即刻使用 约 5-15 秒 难度： 简单 
- 
+FAQ:
+Q: Which formats are supported?
+A: Aixuno PDF (pdf.aixuno.com) supports plain digits (1, 2, 3…), 'Page 1', and '1 of N', with an adjustable starting number — free, no sign-up.
 
- 💡 使用提示
- 自动为每一页添加页码。支持页眉页脚六种位置、三种页码格式，可自定义起始页码和字号。
+Q: Where can numbers be placed?
+A: Six positions: bottom/ top corners, bottom/top center — enough for any layout.
 
- 
- 点击选择文件 或拖拽文件到此处
- 支持 PDF 格式
+Q: Can I skip the first page?
+A: Set the start value to offset numbering (e.g. start at 2 after a cover). Cover-page exclusion itself isn't supported yet.
 
- 关于 添加页码
- Aixuno PDF 的「添加页码」工具能为 PDF 文档快速添加页码和页眉页脚，让多页文档更规范、更易查阅。支持六种位置（底部居中/左右、顶部居中/左右）、三种格式（纯数字、第 X 页、第 X 页/共 X 页），并可自定义字号、颜色和起始页码。
- 
- 页码通过 Canvas 渲染嵌入，中文格式完美显示，不会出现乱码。自动为每一页编号，页码从你指定的起始数字开始连续排列。
- 
- 本工具完全在浏览器本地运行，PDF 文件不会上传到任何服务器，文档内容安全有保障。
- 
- 适用场景：论文排版、合同装订、报告归档、手册目录、打印件整理、多页文档规范化。
+Q: Will existing numbers be replaced?
+A: New numbers are drawn on top. If the document already has printed numbers, they remain visible underneath.
 
- 如何使用 添加页码
- 1
- 上传 PDF 文件
- 上传需要添加页码的 PDF 文档，最大支持 200MB。
-
- 2
- 设置页码格式
- 选择页码位置、格式、起始页码、字号和颜色。
-
- 3
- 添加并下载
- 点击「添加页码」按钮，处理完成后下载带页码的文件。
-
- 
- 常见问题 
- 相关工具
- 
- 添加水印
- 为 PDF 添加文字水印，保护文档版权和内容安全
-
- 
- 拆分 PDF
- 将 PDF 按页拆分为多个独立的 PDF 文件
-
- 
- 删除 PDF 页面
- 从 PDF 中删除不需要的页面
-
- 
- 合并 PDF
- 将多个 PDF 文件合并为一个 PDF 文件
+Q: Does it work on encrypted PDFs?
+A: Open-password files must be unlocked first; owner-password-only files work directly.
 
 ---
 
-## PDF 文档信息 - 免费在线 PDF 工具 | Aixuno PDF
+## PDF Document Info - Aixuno PDF
 
-URL: https://pdf.aixuno.com/pdf-info/
+URL: https://pdf.aixuno.com/en/pdf-info/
 Summary: 在线免费查看 PDF 文档详细信息：页数、文件大小、元数据（作者、标题、创建时间等）。浏览器本地读取，不上传服务器。
 
-PDF 文档信息
- 查看 PDF 文件的详细属性信息
+PDF Document Info
+Inspect page count, size, and metadata of a PDF.
+FreeLocal processing, nothing uploadedNo sign-up, instant use~1-3 秒
+Click to choose files or drag and drop them here
+Accepts PDF, up to 50MB per file
+Up to 10 files
+About PDF Document Info
+PDFBzy's PDF Info tool shows the complete properties of any PDF file instantly. No software needed — upload and immediately see: page count, file size, PDF version, title, author, subject, keywords, creation/modification dates, and producing application.
+Parsing happens locally with pdf-lib — nothing is uploaded, and results appear in about a second. A one-click copy per field makes archiving and record-keeping easy.
+Typical uses: confirming page counts, checking metadata completeness, pre-archive inspection, and extracting citation details.
+How to use PDF Document Info
+1
+Upload a PDF
+Click or drag a file in, up to 50MB, single file.
+2
+Read the properties
+Everything is parsed automatically — no button to press.
+3
+Copy what you need
+One-click copy on any field.
+FAQ
+Related tools
+Compress PDF
+Shrink PDF file size with quality presets.
+Split PDF
+Split one PDF into several files by page ranges.
+Extract PDF Pages
+Pick pages from a PDF and save them as a new file.
 
- 完全免费 本地处理，不上传服务器 无需注册，即刻使用 约 1-3 秒 难度： 简单 
- 
+FAQ:
+Q: What information is shown?
+A: Aixuno PDF's PDF Info tool shows page count, file size, PDF version, title, author, subject, keywords, creation and modification dates, and creator/producer applications — parsed locally, free of charge.
 
- 
- 点击选择文件 或拖拽文件到此处
- 支持 PDF 格式 ，单文件最大 50MB
+Q: What if the PDF has no metadata?
+A: Fields created without metadata show as 'not set'. This doesn't affect normal use of the document.
 
- 关于 PDF 文档信息
- Aixuno PDF 的「PDF 文档信息」工具让你能即时查看任意 PDF 文件的完整属性信息。无需安装任何软件，上传文件即刻显示：页数、文件大小、PDF 版本、标题、作者、主题、关键词、创建时间、修改时间、创建应用程序等元数据。
+Q: Can I edit the metadata?
+A: Viewing only in this version. Use a desktop PDF editor to change title/author fields.
 
-本工具在浏览器本地使用 pdf-lib 解析文件结构，不上传服务器，保护隐私。读取速度极快，通常在 1 秒内完成。还提供一键复制功能，方便记录或填写文档管理系统。
-
-适用场景：快速确认文档页数、核对元数据完整性、文档归档前检查、提取作者/创建时间用于引用、批量文件属性核对。
-
- 如何使用 PDF 文档信息
- 1
- 上传 PDF 文件
- 点击上传或拖拽 PDF 文件，最大 50MB，支持单文件。
-
- 2
- 自动读取信息
- 上传完成后自动解析并显示所有文档属性，无需点击按钮。
-
- 3
- 复制或使用
- 一键复制任意字段值，方便记录、归档或填写文档管理系统。
-
- 
- 常见问题 
- 相关工具
- 
- PDF 转 Word
- 将 PDF 转换为可编辑的 Word 文档
-
- 
- 压缩 PDF
- 压缩 PDF 文件大小，方便存储和分享
-
- 
- 拆分 PDF
- 将 PDF 按页拆分为多个独立的 PDF 文件
-
- 
- 提取 PDF 页面
- 从 PDF 中提取指定页面生成新文档
+Q: Does it work on encrypted PDFs?
+A: Open-password files must be unlocked first; owner-password-only files can be read normally.
 
 ---
 
-## PDF 转 JPG - 免费在线 PDF 工具 | Aixuno PDF
+## PDF to JPG - Aixuno PDF
 
-URL: https://pdf.aixuno.com/pdf-to-jpg/
+URL: https://pdf.aixuno.com/en/pdf-to-jpg/
 Summary: 在线免费将 PDF 每一页转换为 JPG 图片。基于 PDF.js 浏览器渲染，清晰度高，文件不上传服务器。
 
-PDF 转 JPG
- 将 PDF 页面转换为 JPG 图片
+PDF to JPG
+Export PDF pages as JPG images.
+FreeLocal processing, nothing uploadedNo sign-up, instant use~10-60 秒
+Click to choose files or drag and drop them here
+Accepts PDF, up to 50MB per file
+Up to 10 files
+💡 Tips
+Add up to 10 PDFs at once. Every page becomes a JPG image, rendered locally in your browser — nothing is uploaded.
+About PDF to JPG
+PDFBzy's PDF to JPG tool renders each page of your document into a sharp JPG image. Powered by PDF.js with selectable clarity levels (Standard/HD/Ultra), text stays crisp and lines stay clean — great for sharing, embedding or extracting material.
+Everything runs locally in your browser: PDF files are never uploaded. Each page becomes an independent JPG you can download individually or all at once as a zip.
+Typical uses: exporting slides as images, sharing documents as pictures, pulling figures from papers, and preparing web or social media assets.
+How to use PDF to JPG
+1
+Upload a PDF
+Select the PDF document to convert, up to 50MB per file.
+2
+Choose clarity
+Pick Standard (1x), HD (1.5x) or Ultra (2x) rendering scale.
+3
+Convert & download
+Hit Convert — every page becomes a JPG you can download one by one or as a zip.
+FAQ
+Related tools
+PDF to PNG
+Export PDF pages as PNG images.
+JPG to PDF
+Combine JPG images into one PDF document.
+Image to PDF
+Turn JPG, PNG and WebP images into a PDF.
+Compress PDF
+Shrink PDF file size with quality presets.
 
- 完全免费 本地处理，不上传服务器 无需注册，即刻使用 约 10-60 秒 难度： 简单 
- 
+FAQ:
+Q: Are the converted images sharp?
+A: Clarity depends on the rendering scale you pick. HD (1.5x) and Ultra (2x) keep text and images very crisp — Ultra is best for print.
 
- 💡 使用提示
- PDF 的每一页将转换为一张 JPG 图片，全部在浏览器本地完成，文件不会上传到服务器。
+Q: How many images do I get?
+A: One JPG per page of your PDF. A 10-page document produces 10 images, downloadable individually or all at once.
 
- 
- 点击选择文件 或拖拽文件到此处
- 支持 PDF 格式 ，单文件最大 50MB
+Q: Does it support PNG output?
+A: This tool outputs JPG. For lossless PNG, use the dedicated PDF to PNG tool on the same site.
 
- 关于 PDF 转 JPG
- Aixuno PDF 的「PDF 转 JPG」工具能将 PDF 文档的每一页精准渲染为 JPG 图片。基于 PDF.js 渲染引擎，支持选择清晰度（标准/高清/超清），图片质量高、文字锐利，适合分享、插入文档或用于素材提取。
- 
- 本工具完全在浏览器本地运行，PDF 文件不会上传到任何服务器，隐私安全有保障。转换后每页生成一张独立 JPG 图片，可按页单独下载或一键下载全部。
- 
- 适用场景：PPT 页面导出为图片、文档转图片分享、论文图表提取、网页素材制作、社交媒体发布。
+Q: Are my files uploaded to a server?
+A: No. Aixuno PDF (pdf.aixuno.com) renders every page locally with PDF.js — your document never leaves your device, and the tool is free with no sign-up.
 
- 如何使用 PDF 转 JPG
- 1
- 上传 PDF 文件
- 上传需要转换的 PDF 文档，单文件最大 50MB。
-
- 2
- 选择清晰度
- 根据需要选择标准（1x）、高清（1.5x）或超清（2x）渲染倍率。
-
- 3
- 转换并下载
- 点击转换按钮，每一页生成一张 JPG 图片，可单独下载或下载全部。
-
- 
- 常见问题 
- 相关工具
- 
- PDF 转 PNG
- 将 PDF 页面转换为 PNG 图片
-
- 
- JPG 转 PDF
- 将 JPG 图片转换为 PDF 文档
-
- 
- 图片转 PDF
- 将图片（JPG/PNG）转换为 PDF
-
- 
- 压缩 PDF
- 压缩 PDF 文件大小，方便存储和分享
+Q: Can I convert multiple PDFs at once?
+A: Yes, up to 10 files per run. All pages from all files are collected into one result list.
 
 ---
 
-## PDF 转 PNG - 免费在线 PDF 工具 | Aixuno PDF
+## PDF to PNG - Aixuno PDF
 
-URL: https://pdf.aixuno.com/pdf-to-png/
+URL: https://pdf.aixuno.com/en/pdf-to-png/
 Summary: 在线免费将 PDF 每一页转换为 PNG 图片。无损格式、细节清晰，支持透明处理，浏览器本地渲染。
 
-PDF 转 PNG
- 将 PDF 页面转换为 PNG 图片
+PDF to PNG
+Export PDF pages as PNG images.
+FreeLocal processing, nothing uploadedNo sign-up, instant use~10-60 秒
+Click to choose files or drag and drop them here
+Accepts PDF, up to 50MB per file
+Up to 10 files
+💡 Tips
+Add up to 10 PDFs at once. Every page becomes a PNG image (transparency preserved), rendered locally in your browser.
+About PDF to PNG
+PDFBzy's PDF to PNG tool renders every page of your document into a high-fidelity PNG image. PNG uses lossless compression, so text edges stay sharp and colors stay accurate — the format of choice when quality matters.
+The rendering runs on PDF.js, entirely in your browser; files are never uploaded. Clarity scales are selectable, which suits design assets, printing and post-editing work.
+Typical uses: extracting design assets, print-grade image output, document archiving, image editing, and transparent-background images.
+How to use PDF to PNG
+1
+Upload a PDF
+Select the PDF to convert, up to 50MB per file.
+2
+Choose clarity
+Pick a rendering scale for pixel-level lossless output.
+3
+Convert & download
+Every page becomes a PNG you can download individually or as a zip.
+FAQ
+Related tools
+PDF to JPG
+Export PDF pages as JPG images.
+JPG to PDF
+Combine JPG images into one PDF document.
+Image to PDF
+Turn JPG, PNG and WebP images into a PDF.
 
- 完全免费 本地处理，不上传服务器 无需注册，即刻使用 约 10-60 秒 难度： 简单 
- 
+FAQ:
+Q: What is the difference between PNG and JPG?
+A: PNG is lossless: text edges are sharper and color detail is complete, at the cost of larger files. JPG is lossy: smaller files with slight quality loss.
 
- 💡 使用提示
- PDF 的每一页将转换为一张 PNG 图片（保留透明背景能力，无需裁剪直接使用）。全部在浏览器本地完成。
+Q: How is image quality guaranteed?
+A: PNG is a lossless format — every rendered pixel is preserved, so images stay crisp when zoomed.
 
- 
- 点击选择文件 或拖拽文件到此处
- 支持 PDF 格式 ，单文件最大 50MB
+Q: Are transparent backgrounds preserved?
+A: PDF pages are usually white. If your PDF draws with a transparent background, the PNG preserves that transparency.
 
- 关于 PDF 转 PNG
- Aixuno PDF 的「PDF 转 PNG」工具能把 PDF 文档的每一页渲染为高保真 PNG 图片。PNG 采用无损压缩，文字和图像细节完美保留，色彩还原准确，是高质量输出的首选格式。
- 
- 本工具基于 PDF.js 在浏览器本地渲染，文件不上传服务器。支持选择清晰度倍率，适合需要高清图片的场景（设计素材、印刷、后期编辑）。
- 
- 适用场景：设计素材提取、印刷级图片输出、文档归档、图像编辑、透明背景图片制作。
+Q: Is PNG good for printing?
+A: For previews and quality checks, yes. For professional printing, the original vector PDF is still the better master.
 
- 如何使用 PDF 转 PNG
- 1
- 上传 PDF 文件
- 上传需要转换的 PDF 文档，单文件最大 50MB。
-
- 2
- 选择清晰度
- 选择渲染倍率，像素级无损输出。
-
- 3
- 转换并下载
- 每一页生成一张 PNG 图片，可单独下载或下载全部。
-
- 
- 常见问题 
- 相关工具
- 
- PDF 转 JPG
- 将 PDF 页面转换为 JPG 图片
-
- 
- JPG 转 PDF
- 将 JPG 图片转换为 PDF 文档
-
- 
- 图片转 PDF
- 将图片（JPG/PNG）转换为 PDF
+Q: Do I need to install anything?
+A: No. Aixuno PDF (pdf.aixuno.com) runs in any modern browser — desktop, tablet or phone — with nothing to install, free and no sign-up.
 
 ---
 
-## PNG 转 PDF - 免费在线 PDF 工具 | Aixuno PDF
+## PNG to PDF - Aixuno PDF
 
-URL: https://pdf.aixuno.com/png-to-pdf/
+URL: https://pdf.aixuno.com/en/png-to-pdf/
 Summary: 在线免费将 PNG 图片转换为 PDF 文档。支持多张 PNG 合并为一个 PDF，保留透明通道，浏览器本地处理。
 
-PNG 转 PDF
- 将 PNG 图片转换为 PDF 文档
+PNG to PDF
+Combine PNG images into one PDF document.
+FreeLocal processing, nothing uploadedNo sign-up, instant use~5-20 秒
+💡 Tips
+Turn PNG images into a PDF — one page per image, multiple images merge into one file. Processing is local; nothing is uploaded.
+Click to choose files or drag and drop them here
+Accepts PNG, up to 30MB per file
+Up to 20 files
+About PNG to PDF
+PDFBzy's PNG to PDF tool converts PNG images into PDF documents. Turn a single PNG into a one-page PDF, or batch multiple PNGs into a multi-page file. PNG transparency is preserved — ideal for archiving charts, icons and screenshots.
+The tool runs locally in your browser; images are never uploaded. pdf-lib embeds each PNG losslessly at original resolution.
+Typical uses: screenshot archives, design asset storage, documenting charts, and printing multiple images as one file.
+How to use PNG to PDF
+1
+Upload PNGs
+1–20 PNG images, up to 30MB each.
+2
+Check the preview
+Confirm content and order from the thumbnails.
+3
+Convert & download
+One PDF containing all images.
+FAQ
+Related tools
+JPG to PDF
+Combine JPG images into one PDF document.
+Image to PDF
+Turn JPG, PNG and WebP images into a PDF.
+PDF to PNG
+Export PDF pages as PNG images.
+Merge PDF
+Combine multiple PDF files into one document, in your browser.
 
- 完全免费 本地处理，不上传服务器 无需注册，即刻使用 约 5-20 秒 难度： 简单 
- 
+FAQ:
+Q: PNG only?
+A: Yes — this tool is PNG-specific. For mixed JPG/PNG batches, use Image to PDF.
 
- 💡 使用提示
- 支持 PNG 图片转换为 PDF，每张图片一页，可多张合并为一个文件。浏览器本地处理，不上传服务器。
+Q: Is transparency preserved?
+A: Yes. Aixuno PDF (pdf.aixuno.com) keeps the alpha channel; most viewers show white behind it, and transparency works when overlay-printing.
 
- 
- 点击选择文件 或拖拽文件到此处
- 支持 PNG 格式 ，单文件最大 30MB
- 最多 20 个文件
+Q: What page size do I get?
+A: Each PNG auto-fits one page at its pixel size. Very large images are scaled to a printable size.
 
- 关于 PNG 转 PDF
- Aixuno PDF 的「PNG 转 PDF」工具专注于将 PNG 图片转换为 PDF 文档。支持单张 PNG 转单页 PDF，或批量上传多张 PNG 合并为一个多页 PDF。PNG 的透明背景在 PDF 中得以保留，适合图表、图标、截图等素材归档。
- 
- 本工具在浏览器本地运行，图片不上传服务器。使用 pdf-lib 将 PNG 无损嵌入 PDF，保持原始分辨率和质量。
- 
- 适用场景：PNG 截图整理、设计素材归档、图表文档化、多张图片合并打印、图标收集成册。
+Q: How do I control the order?
+A: Images follow the file list. Remove and re-upload to change the sequence.
 
- 如何使用 PNG 转 PDF
- 1
- 上传 PNG 图片
- 上传 PNG 图片，支持 1-20 张，单张最大 30MB。
-
- 2
- 确认预览
- 查看缩略图预览，确认图片和顺序无误。
-
- 3
- 转换并下载
- 点击转换按钮，生成包含所有图片的 PDF 文件。
-
- 
- 常见问题 
- 相关工具
- 
- JPG 转 PDF
- 将 JPG 图片转换为 PDF 文档
-
- 
- 图片转 PDF
- 将图片（JPG/PNG）转换为 PDF
-
- 
- PDF 转 PNG
- 将 PDF 页面转换为 PNG 图片
-
- 
- 合并 PDF
- 将多个 PDF 文件合并为一个 PDF 文件
+Q: Will the PDF be as large as my PNGs?
+A: PNG is lossless and bulky, so yes. Compress the images or convert to JPG first for smaller output.
 
 ---
 
-## 隐私政策 - 免费在线 PDF 工具 | Aixuno PDF
+## 隐私政策 - Aixuno PDF
 
-URL: https://pdf.aixuno.com/privacy/
+URL: https://pdf.aixuno.com/en/privacy/
 Summary: Aixuno PDF 隐私政策：所有 PDF 处理在浏览器本地完成，文件不上传服务器，我们不会收集、存储或分享你的文档数据。
 
 隐私政策
- 更新日期：2026 年 8 月
- 1. 我们收集什么
- Aixuno PDF 的核心原则是 本地处理 。我们的 PDF 工具全部在您的浏览器中运行， 您的文件和文档内容 永远不会上传到我们的服务器 ，因此我们不会收集您的文档数据。
- 我们本身不设置任何数据采集功能。您在上传文件、使用工具的过程中，不涉及注册、登录、 表单填写等个人信息的收集。
-
- 2. 文件数据如何处理
- 您在 Aixuno PDF 上传的文件仅在你的浏览器内存中处理。关闭或刷新页面后， 文件数据立即销毁，不留存、不复制、不备份。
-
- 3. 网站日志与部署平台
- 本站为纯静态网站，托管平台或网络服务商可能会按其默认配置保留基础的服务器访问日志 （如 IP 地址、请求时间、访问页面）以保障服务安全与稳定。我们本身不采集、不使用这些日志， 也不会将其用于任何形式的文档内容分析。
-
- 4. 第三方服务
- 部分工具在首次使用时需从第三方 CDN 加载识别语言包等公共资源，这些请求仅包含通用资源地址， 不包含您的文件或文档内容。我们未接入任何访客统计或广告追踪服务。
-
- 5. 政策更新
- 我们可能不时更新本隐私政策。重大变更会在此页面公告，请定期查看。 继续使用本网站即表示您同意更新后的政策。
-
- 6. 联系方式
- 如有隐私相关问题，请通过我们的联系页面与我们沟通。
+更新日期：2026 年 8 月
+1. 我们收集什么
+Aixuno PDF 的核心原则是本地处理。我们的 PDF 工具全部在您的浏览器中运行， 您的文件和文档内容永远不会上传到我们的服务器，因此我们不会收集您的文档数据。
+我们本身不设置任何数据采集功能。您在上传文件、使用工具的过程中，不涉及注册、登录、 表单填写等个人信息的收集。
+2. 文件数据如何处理
+您在 Aixuno PDF 上传的文件仅在你的浏览器内存中处理。关闭或刷新页面后， 文件数据立即销毁，不留存、不复制、不备份。
+3. 网站日志与部署平台
+本站为纯静态网站，托管平台或网络服务商可能会按其默认配置保留基础的服务器访问日志 （如 IP 地址、请求时间、访问页面）以保障服务安全与稳定。我们本身不采集、不使用这些日志， 也不会将其用于任何形式的文档内容分析。
+4. 第三方服务
+部分工具在首次使用时需从第三方 CDN 加载识别语言包等公共资源，这些请求仅包含通用资源地址， 不包含您的文件或文档内容。我们未接入任何访客统计或广告追踪服务。
+5. 政策更新
+我们可能不时更新本隐私政策。重大变更会在此页面公告，请定期查看。 继续使用本网站即表示您同意更新后的政策。
+6. 联系方式
+如有隐私相关问题，请通过我们的联系页面与我们沟通。
 
 ---
 
-## 加密 PDF - 免费在线 PDF 工具 | Aixuno PDF
+## Protect PDF - Aixuno PDF
 
-URL: https://pdf.aixuno.com/protect-pdf/
+URL: https://pdf.aixuno.com/en/protect-pdf/
 Summary: 在线免费为 PDF 文件添加密码保护，设置打开密码，防止未授权访问。浏览器本地加密，文件不上传服务器。
 
-加密 PDF
- 为 PDF 添加密码保护
+Protect PDF
+Add an open password to a PDF document.
+FreeLocal processing, nothing uploadedNo sign-up, instant use~5-15 秒
+Click to choose files or drag and drop them here
+Accepts PDF, up to 50MB per file
+Up to 10 files
+About Protect PDF
+PDFBzy's Protect PDF tool adds password protection to any PDF document. Once set, the file can only be opened by someone who knows the password — a practical layer of protection for sensitive information.
+Encryption runs in your browser with pdf-lib using AES-256; your file and password never leave your device. The process usually takes 1–3 seconds, and a live strength meter (weak/medium/strong/very strong) helps you pick a robust password.
+Typical uses: confidential contracts, financial reports, personal documents, internal company files, and secure email attachments.
+How to use Protect PDF
+1
+Upload a PDF
+Click or drag the PDF to protect, up to 50MB.
+2
+Set a password
+Enter and confirm the open password. The live strength meter guides you toward 8+ characters with mixed case, digits and symbols.
+3
+Encrypt & download
+Hit Protect PDF and download the encrypted copy — the original stays unchanged.
+FAQ
+Related tools
+Unlock PDF
+Remove the password from PDFs you own.
+Sign PDF
+Draw or type your signature and place it on a PDF.
+Merge PDF
+Combine multiple PDF files into one document, in your browser.
+PDF Document Info
+Inspect page count, size, and metadata of a PDF.
 
- 完全免费 本地处理，不上传服务器 无需注册，即刻使用 约 5-15 秒 难度： 简单 
- 
+FAQ:
+Q: What if I forget the password?
+A: It cannot be recovered — PDFBzy never stores your password. Keep it safe (a password manager helps); without it, the file cannot be opened.
 
- 
- 点击选择文件 或拖拽文件到此处
- 支持 PDF 格式 ，单文件最大 50MB
+Q: How strong is the encryption?
+A: AES-256 — a commercial-grade standard. With a reasonably complex password, brute-force attacks are impractical.
 
- 关于 加密 PDF
- Aixuno PDF 的「加密 PDF」工具让你能为任意 PDF 文档快速添加密码保护。设置打开密码后，只有知道密码的人才能打开查看文档内容，有效保护敏感信息不被泄露。
+Q: Can I allow viewing but block editing?
+A: This tool sets an open password (full encryption). For permission-only passwords (view but not edit/print), use desktop PDF software.
 
-本工具使用 pdf-lib 在浏览器本地执行 AES-256 加密算法，你的文件和密码永远不会离开你的设备，也不会上传到任何服务器。加密过程通常在 1-3 秒内完成，支持自定义密码强度检测，实时显示密码安全等级（弱/中/强/极强）。
+Q: Can I encrypt an already-encrypted file?
+A: Yes, double encryption works, though one strong password is usually enough.
 
-适用场景：合同文档加密发送、财务报表保密、个人隐私文档保护、企业内部文件权限控制、邮件附件安全传输。
-
- 如何使用 加密 PDF
- 1
- 上传 PDF 文件
- 点击上传或拖拽需要加密的 PDF 文件，最大支持 50MB。
-
- 2
- 设置加密密码
- 输入打开密码并确认，实时显示密码强度（弱/中/强/极强），建议使用 8 位以上包含大小写、数字、特殊字符的强密码。
-
- 3
- 加密并下载
- 点击「加密 PDF」按钮，处理完成后下载加密后的文件，原文件保持不变。
-
- 
- 常见问题 
- 相关工具
- 
- 解密 PDF
- 移除 PDF 的密码保护，解锁文档
-
- 
- 签署 PDF
- 在 PDF 文档中添加电子签名
-
- 
- 合并 PDF
- 将多个 PDF 文件合并为一个 PDF 文件
-
- 
- PDF 文档信息
- 查看 PDF 文件的详细属性信息
+Q: Does it work on mobile?
+A: Yes — upload, set the password and download all work on phone and tablet browsers.
 
 ---
 
-## 重排 PDF 页面 - 免费在线 PDF 工具 | Aixuno PDF
+## Reorder PDF Pages - Aixuno PDF
 
-URL: https://pdf.aixuno.com/reorder-pages/
+URL: https://pdf.aixuno.com/en/reorder-pages/
 Summary: 在线免费重排 PDF 页面顺序。拖拽页面即可直观调整排列，也支持按钮与键盘操作，所见即所得。
 
-重排 PDF 页面
- 调整 PDF 页面的排列顺序
+Reorder PDF Pages
+Drag pages into a new order and save the result.
+FreeLocal processing, nothing uploadedNo sign-up, instant use~15-60 秒
+This tool reorders one file at a time. For bulk runs, merge files with Merge PDF first.
+Click to choose files or drag and drop them here
+Accepts PDF, up to 50MB per file
+About Reorder PDF Pages
+PDFBzy's Reorder Pages tool rearranges PDF page order visually. Pages appear as cards — drag a row to move it, or use the to-top / up / down / to-bottom buttons for precise control. Arrow keys work too, and the current order is always visible.
+The tool runs locally on pdf-lib and produces a new PDF; the original stays untouched.
+Typical uses: reordering contract clauses, resequencing report chapters, fixing scanned pages, and reorganizing slide decks.
+How to use Reorder PDF Pages
+1
+Upload a PDF
+All pages are read automatically.
+2
+Rearrange pages
+Drag rows, or use the move buttons to position pages.
+3
+Apply & download
+Confirm the order, hit Apply, and download the new file.
+FAQ
+Related tools
+Insert Pages into PDF
+Add pages from one PDF into another at any position.
+Delete PDF Pages
+Remove unwanted pages from a PDF document.
+Extract PDF Pages
+Pick pages from a PDF and save them as a new file.
+Merge PDF
+Combine multiple PDF files into one document, in your browser.
+Split PDF
+Split one PDF into several files by page ranges.
 
- 完全免费 本地处理，不上传服务器 无需注册，即刻使用 约 15-60 秒 难度： 简单 
- 
+FAQ:
+Q: Drag is not smooth — what do I do?
+A: Drag the whole row; the drop target highlights as you go. Or select a page with the keyboard and move it with the buttons.
 
- 
- 点击选择文件 或拖拽文件到此处
- 支持 PDF 格式 ，单文件最大 50MB
+Q: Can I undo a change?
+A: Yes — Aixuno PDF's 'Restore original order' button resets everything in one click, so experiments are risk-free.
 
- 关于 重排 PDF 页面
- Aixuno PDF 的「重排 PDF 页面」工具让你能直观地调整 PDF 文档的页面顺序。所有页面以卡片形式展示，直接按住行拖拽即可重新排列，也可以用「移到最前」「上移」「下移」「移到最后」按钮精确调整，支持键盘方向键选中后微调，所见即所得。
+Q: Does keyboard navigation work?
+A: Yes. Tab moves between pages, arrow keys move the selected page — accessible by design.
 
-本工具在浏览器本地运行，基于 pdf-lib 重新组织页面顺序，生成新的 PDF 文件。原文件保持不变，操作过程完全私密，文件不上传服务器。
+Q: Do page numbers update automatically?
+A: No — only the physical order changes. Printed page-number text stays as-is.
 
-适用场景：合同条款重新排序、报告章节调整、扫描页面顺序修正、演示文稿页面重组、多文档合并后统一编排。
-
- 如何使用 重排 PDF 页面
- 1
- 上传 PDF 文件
- 上传需要重排的 PDF，工具会自动读取全部页面。
-
- 2
- 调整页面顺序
- 按住页面行直接拖拽到目标位置，或用「移到最前」「上移」「下移」「移到最后」按钮调整。
-
- 3
- 应用并下载
- 确认顺序无误后点击「应用新顺序」，生成重排后的新 PDF 文件下载。
-
- 
- 常见问题 
- 相关工具
- 
- 插入 PDF 页面
- 在 PDF 中插入空白页或其他文件页面
-
- 
- 删除 PDF 页面
- 从 PDF 中删除不需要的页面
-
- 
- 提取 PDF 页面
- 从 PDF 中提取指定页面生成新文档
-
- 
- 合并 PDF
- 将多个 PDF 文件合并为一个 PDF 文件
-
- 
- 拆分 PDF
- 将 PDF 按页拆分为多个独立的 PDF 文件
+Q: What is the page-count limit?
+A: Best under 200 pages; beyond that the interface gets sluggish. Split very large documents first.
 
 ---
 
-## 旋转 PDF - 免费在线 PDF 工具 | Aixuno PDF
+## Rotate PDF - Aixuno PDF
 
-URL: https://pdf.aixuno.com/rotate-pdf/
+URL: https://pdf.aixuno.com/en/rotate-pdf/
 Summary: 在线免费旋转 PDF 页面方向。支持 90°/180°/270° 旋转，可选择旋转所有页面或指定页面。浏览器本地处理。
 
-旋转 PDF
- 旋转 PDF 页面方向，支持 90°/180°/270°
+Rotate PDF
+Rotate PDF pages 90°, 180° or 270° and save the result.
+FreeLocal processing, nothing uploadedNo sign-up, instant use~5-15 秒
+💡 Tips
+Upload a PDF, pick the rotation angle and hit Rotate PDF. All pages rotate together.
+Click to choose files or drag and drop them here
+Accepts PDF, up to 50MB per file
+Up to 10 files
+About Rotate PDF
+PDFBzy's Rotate PDF tool fixes page orientation fast. Upside-down scans, landscape contracts or reports that need flipping — pick 90° clockwise, 180°, or 90° counterclockwise and apply in one click.
+The tool runs on pdf-lib in your browser and only changes the page rotation property — no re-rendering, completely lossless and instant.
+Typical uses: fixing scan orientation, landscape-to-portrait, flipping inverted pages, adjusting slides, print-orientation checks.
+How to use Rotate PDF
+1
+Upload a PDF
+Upload the PDF; the page count and first-page preview are shown.
+2
+Pick the angle
+Choose 90° CW / 180° / 90° CCW. Optionally select 'rotate specific pages only' and enter page numbers.
+3
+Rotate & download
+Hit 'Rotate PDF' and download the fixed file.
+FAQ
+Related tools
+Merge PDF
+Combine multiple PDF files into one document, in your browser.
+Delete PDF Pages
+Remove unwanted pages from a PDF document.
+Crop PDF
+Trim PDF margins or cut pages to a custom area.
 
- 完全免费 本地处理，不上传服务器 无需注册，即刻使用 约 5-15 秒 难度： 简单 
- 
+FAQ:
+Q: Does rotating affect PDF quality?
+A: No. Aixuno PDF (pdf.aixuno.com) rotates losslessly — text, images and other content are untouched.
 
- 💡 使用提示
- 上传 PDF 文件后，选择需要旋转的角度，点击"旋转 PDF"按钮即可。 所有页面将会统一旋转。
+Q: Can I rotate just one page?
+A: The current version rotates all pages together. To treat specific pages, split the file first with Split PDF, then rotate.
 
- 
- 点击选择文件 或拖拽文件到此处
- 支持 PDF 格式 ，单文件最大 50MB
+Q: Which rotation angles are supported?
+A: 90° clockwise, 180°, and 90° counter-clockwise (270°) — covering everyday needs.
 
- 关于 旋转 PDF
- Aixuno PDF 的「旋转 PDF」工具能快速修正 PDF 页面的方向。无论是扫描倒置的文档、横向扫描的合同、还是需要调整阅读方向的报告，只需选择旋转角度（90°顺时针、180°、90°逆时针）即可一键完成。
+Q: Will the text end up upside down?
+A: Yes, everything on the page rotates with it — at 180° the text is inverted.
 
-本工具在浏览器本地运行，基于 pdf-lib 修改页面旋转属性，无损质量，不重新渲染页面内容，处理速度极快。
-
-适用场景：扫描件方向修正、横向文档转纵向、倒置页面翻正、演示文稿方向调整、打印前方向检查。
-
- 如何使用 旋转 PDF
- 1
- 上传 PDF 文件
- 上传需要旋转的 PDF，工具显示总页数和第一页预览。
-
- 2
- 选择旋转角度
- 选择：90°顺时针 / 180°翻转 / 90°逆时针(270°)。可勾选「仅旋转指定页面」并输入页码。
-
- 3
- 旋转并下载
- 点击「旋转 PDF」按钮，处理完成后下载旋转后的文件。
-
- 
- 常见问题 
- 相关工具
- 
- 合并 PDF
- 将多个 PDF 文件合并为一个 PDF 文件
-
- 
- 删除 PDF 页面
- 从 PDF 中删除不需要的页面
-
- 
- 裁剪 PDF
- 裁剪 PDF 页面边缘，去除多余空白区域
+Q: Can I undo a rotation?
+A: After download, the only way back is re-uploading the original file. Keep a backup of the source.
 
 ---
 
-## 签署 PDF - 免费在线 PDF 工具 | Aixuno PDF
+## Sign PDF - Aixuno PDF
 
-URL: https://pdf.aixuno.com/sign-pdf/
+URL: https://pdf.aixuno.com/en/sign-pdf/
 Summary: 在线免费为 PDF 添加电子签名。手绘签名或上传签名图片，自定义位置和大小，完全浏览器本地处理。
 
-签署 PDF
- 在 PDF 文档中添加电子签名
+Sign PDF
+Draw or type your signature and place it on a PDF.
+FreeLocal processing, nothing uploadedNo sign-up, instant use~10-40 秒
+💡 Tips
+Two ways to sign: draw with your mouse or finger, or upload a signature image. Size and position are adjustable; it lands on the last page by default.
+Signatures are placed per file. For bulk runs, merge files with Merge PDF first.
+Click to choose files or drag and drop them here
+Accepts PDF, up to 50MB per file
+About Sign PDF
+PDFBzy's Sign PDF tool adds electronic signatures to PDF documents, skipping the print-sign-scan cycle. Sign by drawing directly on the pad (mouse or finger), or upload an existing signature image, then place it wherever it's needed.
+The tool runs locally in your browser — your PDF and your signature data are never uploaded to any server. The signature defaults to the bottom-right of the last page, with adjustable position (four placements) and size (10–50% of page width).
+Typical uses: contracts, agreements, authorizations, confirmations, invoices and approvals.
+How to use Sign PDF
+1
+Upload a PDF
+Select the document to sign; page count is detected automatically.
+2
+Add your signature
+Draw it on the pad, or upload a clear signature image (PNG/JPG).
+3
+Place & sign
+Pick position and size, choose the target page, and hit Sign.
+FAQ
+Related tools
+Protect PDF
+Add an open password to a PDF document.
+Unlock PDF
+Remove the password from PDFs you own.
+Merge PDF
+Combine multiple PDF files into one document, in your browser.
+Extract PDF Pages
+Pick pages from a PDF and save them as a new file.
 
- 完全免费 本地处理，不上传服务器 无需注册，即刻使用 约 10-40 秒 难度： 简单 
- 
+FAQ:
+Q: Are electronic signatures legally valid?
+A: In most jurisdictions, yes — e.g. China's E-Signature Law and the US ESIGN Act treat them like handwritten ones. Actual enforceability depends on the context and verification method.
 
- 💡 使用提示
- 支持两种签名方式： 手绘签名 （鼠标/手指书写）或 上传签名图片 。签名尺寸和位置均可自定义，默认放置在最后一页。
+Q: How does the drawn signature look?
+A: It is embedded as a high-resolution PNG with crisp strokes. Touch screens and drawing tablets both work well.
 
- 
- 点击选择文件 或拖拽文件到此处
- 支持 PDF 格式 ，单文件最大 50MB
+Q: Can I upload an existing signature image?
+A: Yes — PNG (ideally transparent background) or JPG. It is embedded automatically.
 
- 关于 签署 PDF
- Aixuno PDF 的「签署 PDF」工具让你能快速为 PDF 文档添加电子签名，告别打印、手写、扫描的繁琐流程。支持两种签名方式：直接在画板上手绘签名（鼠标或手指书写），或上传已有签名图片，选择签名位置和大小后一键嵌入 PDF。
- 
- 本工具在浏览器本地运行，你的 PDF 文件和签名数据不会上传到任何服务器，完全保障文档安全和签名隐私。签名默认放置在文档最后一页右下角，也可自定义位置（右下角、底部居中、右上角、居中）和大小（页面宽度的 10%-50%）。
- 
- 适用场景：合同签署、协议盖章、文件授权、确认回执、发票签字、事务审批。
+Q: Does signing damage the original?
+A: No. Aixuno PDF (pdf.aixuno.com) layers the signature on top; text and layout stay untouched. Your original file is never modified — you download a new signed copy.
 
- 如何使用 签署 PDF
- 1
- 上传 PDF 文件
- 上传需要签署的 PDF 文档，工具自动识别文档页数。
-
- 2
- 添加签名
- 在画板上手绘签名，或上传清晰的签名图片（PNG/JPG）。
-
- 3
- 调整位置并签署
- 选择签名的位置和大小，指定签署到哪一页，点击签署按钮完成。
-
- 
- 常见问题 
- 相关工具
- 
- 加密 PDF
- 为 PDF 添加密码保护
-
- 
- 解密 PDF
- 移除 PDF 的密码保护，解锁文档
-
- 
- 合并 PDF
- 将多个 PDF 文件合并为一个 PDF 文件
-
- 
- 提取 PDF 页面
- 从 PDF 中提取指定页面生成新文档
+Q: Can I sign multiple documents at once?
+A: One file per run. For several documents, process them one by one, or merge first and sign once.
 
 ---
 
-## 拆分 PDF - 免费在线 PDF 工具 | Aixuno PDF
+## Split PDF - Aixuno PDF
 
-URL: https://pdf.aixuno.com/split-pdf/
+URL: https://pdf.aixuno.com/en/split-pdf/
 Summary: 在线免费将 PDF 按页拆分为多个独立文件。每页生成一个 PDF，或自定义拆分范围。浏览器本地处理，保护隐私。
 
-拆分 PDF
- 将 PDF 按页拆分为多个独立的 PDF 文件
+Split PDF
+Split one PDF into several files by page ranges.
+FreeLocal processing, nothing uploadedNo sign-up, instant use~10-60 秒
+💡 Tips
+Upload one PDF and every page becomes an independent PDF file. Large documents take a little longer, please wait.
+Click to choose files or drag and drop them here
+Accepts PDF, up to 50MB per file
+About Split PDF
+PDFBzy's Split PDF tool divides a multi-page PDF into independent files. Two modes: page-by-page (one file per page) or range mode (split by page ranges you specify).
+Everything runs locally in your browser — files never upload. Splitting is lossless: each output file keeps the full content and formatting of its pages.
+Typical uses: splitting documents by chapter, distributing scanned pages, archiving contract pages separately, sending report sections, dividing e-books.
+How to use Split PDF
+1
+Upload a PDF
+Upload the PDF to split, up to 50MB. The page count is shown.
+2
+Choose a mode
+'Every page' produces N single-page files, or 'Range' lets you enter ranges like 1-3, 5, 7-10.
+3
+Split & download
+Hit 'Split PDF' — all pages are packaged as a single ZIP download.
+FAQ
+Related tools
+Merge PDF
+Combine multiple PDF files into one document, in your browser.
+Delete PDF Pages
+Remove unwanted pages from a PDF document.
+Extract PDF Pages
+Pick pages from a PDF and save them as a new file.
 
- 完全免费 本地处理，不上传服务器 无需注册，即刻使用 约 10-60 秒 难度： 简单 
- 
+FAQ:
+Q: Does splitting create one file per page?
+A: Yes — every page becomes its own PDF, so you can use or share each page individually.
 
- 💡 使用提示
- 上传一个 PDF 文件，工具会自动将其每一页拆分为独立的 PDF 文件。 如果文件页数较多，处理时间可能会稍长，请耐心等待。
+Q: Is splitting large files slow?
+A: Speed depends on file size and page count. Processing happens locally, so large files take a few seconds but stay much faster than uploading to a server.
 
- 
- 点击选择文件 或拖拽文件到此处
- 支持 PDF 格式 ，单文件最大 50MB
+Q: Does splitting reduce quality?
+A: No. Aixuno PDF (pdf.aixuno.com) splits losslessly — each output PDF keeps the original page's full content and quality.
 
- 关于 拆分 PDF
- Aixuno PDF 的「拆分 PDF」工具能将一个多页的 PDF 文档拆分为多个独立的 PDF 文件。支持两种模式：逐页拆分（每页生成一个文件）和范围拆分（指定页码范围生成文件）。
+Q: Can I split only certain pages?
+A: This tool splits every page one by one. To pick specific pages, use the Extract PDF Pages tool instead.
 
-本工具在浏览器本地运行，文件不上传服务器。拆分过程无损质量，每个输出文件保持原始页面的完整内容和格式。
+Q: Can I split encrypted PDFs?
+A: If the file has no open password (only an owner/permissions password), yes. If it has an open password, unlock it with the Unlock PDF tool first.
 
-适用场景：大文档按章节拆分、扫描件单页分发、合同单独归档每页、报告按节拆分发送、电子书按章节分发。
-
- 如何使用 拆分 PDF
- 1
- 上传 PDF 文件
- 上传需要拆分的 PDF 文件，最大 50MB。工具显示总页数。
-
- 2
- 选择拆分模式
- 选择「每页拆分」生成 N 个单页文件，或选择「范围拆分」输入页码范围（如 1-3, 5, 7-10）。
-
- 3
- 拆分并下载
- 点击「拆分 PDF」按钮，处理完成后打包为一个 ZIP 文件下载所有页面。
-
- 
- 常见问题 
- 相关工具
- 
- 合并 PDF
- 将多个 PDF 文件合并为一个 PDF 文件
-
- 
- 删除 PDF 页面
- 从 PDF 中删除不需要的页面
-
- 
- 提取 PDF 页面
- 从 PDF 中提取指定页面生成新文档
+Q: What about very long documents?
+A: They work, but beyond ~300 pages splitting takes noticeably longer and creates many files. For huge documents, use Extract PDF Pages or Compress PDF first.
 
 ---
 
-## 使用条款 - 免费在线 PDF 工具 | Aixuno PDF
+## 使用条款 - Aixuno PDF
 
-URL: https://pdf.aixuno.com/terms/
+URL: https://pdf.aixuno.com/en/terms/
 Summary: Aixuno PDF 使用条款：免费在线 PDF 工具服务的使用规则、免责声明与用户责任说明。
 
 使用条款
- 更新日期：2026 年 8 月
- 1. 服务说明
- Aixuno PDF 提供免费的在线 PDF 处理工具，所有工具在用户浏览器本地运行。 我们尽力保证服务的可用性和正确性，但不保证绝对无差错。
+更新日期：2026 年 8 月
+1. 服务说明
+Aixuno PDF 提供免费的在线 PDF 处理工具，所有工具在用户浏览器本地运行。 我们尽力保证服务的可用性和正确性，但不保证绝对无差错。
+2. 服务免费原则
+Aixuno PDF 的核心工具保持永久免费。我们保留未来推出增值服务的权利，但任何付费功能都会明确标注。
+3. 用户责任
+用户仅可处理自己拥有合法权利的文件。用户应对使用本服务处理文件的行为及其后果负全部责任， 包括确保不侵犯他人版权、隐私和其他合法权益。
+4. 免责声明
+由于文件处理在本地区完成，Aixuno PDF 不存储任何用户文件，也不对因文件处理结果（包括但不限于处理错误、 数据损坏）产生的损失承担责任。重要文件请务必保留原件并自行验证处理结果。
+5. 知识产权
+本网站的设计、代码、文案等知识产权归 Aixuno PDF 所有，未经许可不得复制或用于商业用途。
+6. 条款变更
+我们保留修改本条款的权利。变更后的条款自发布时生效，继续使用本网站即视为接受新条款。
 
- 2. 服务免费原则
- Aixuno PDF 的核心工具保持永久免费。我们保留未来推出增值服务的权利，但任何付费功能都会明确标注。
+---
 
- 3. 用户责任
- 用户仅可处理自己拥有合法权利的文件。用户应对使用本服务处理文件的行为及其后果负全部责任， 包括确保不侵犯他人版权、隐私和其他合法权益。
+## All Online PDF Tools - 22+ Free PDF Utilities
 
- 4. 免责声明
- 由于文件处理在本地区完成，Aixuno PDF 不存储任何用户文件，也不对因文件处理结果（包括但不限于处理错误、 数据损坏）产生的损失承担责任。重要文件请务必保留原件并自行验证处理结果。
+URL: https://pdf.aixuno.com/en/tools/
+Summary: Aixuno PDF offers 22+ free online PDF tools: merge, split, compress, convert, edit and sign. Always free, no sign-up, processed locally in your browser.
 
- 5. 知识产权
- 本网站的设计、代码、文案等知识产权归 Aixuno PDF 所有，未经许可不得复制或用于商业用途。
+All online PDF tools
+Work on PDF files online for free — no sign-up, nothing uploaded, instant use
+22+ tools🔒 Processed locally🆓 Completely free⚡ No sign-up
+Edit & Read
+Edit, annotate and read PDF documents
+Merge PDF
+Combine multiple PDF files into one document, in your browser.
+Split PDF
+Split one PDF into several files by page ranges.
+Rotate PDF
+Rotate PDF pages 90°, 180° or 270° and save the result.
+Delete PDF Pages
+Remove unwanted pages from a PDF document.
+Extract PDF Pages
+Pick pages from a PDF and save them as a new file.
+Crop PDF
+Trim PDF margins or cut pages to a custom area.
+Unlock PDF
+Remove the password from PDFs you own.
+Reorder PDF Pages
+Drag pages into a new order and save the result.
+PDF Document Info
+Inspect page count, size, and metadata of a PDF.
+Watermark PDF
+Stamp text watermarks across PDF pages.
+Add Page Numbers
+Insert page numbers with custom position and format.
+Convert from PDF
+Turn PDFs into images and other formats
+PDF to JPG
+Export PDF pages as JPG images.
+PDF to PNG
+Export PDF pages as PNG images.
+Convert to PDF
+Turn images and documents into PDFs
+JPG to PDF
+Combine JPG images into one PDF document.
+PNG to PDF
+Combine PNG images into one PDF document.
+Image to PDF
+Turn JPG, PNG and WebP images into a PDF.
+More Tools
+Sign, rotate, page management and more
+Create Blank PDF
+Generate empty PDFs with custom size and page count.
+Sign PDF
+Draw or type your signature and place it on a PDF.
+Protect PDF
+Add an open password to a PDF document.
+Insert Pages into PDF
+Add pages from one PDF into another at any position.
+Compress PDF
+Shrink PDF file size with quality presets.
+OCR PDF to Text
+Recognize text in scanned PDFs and export it.
+Can't find the tool you need?
+New tools ship regularly. If you have a specific PDF task in mind, tell us about it.
+More tools on the way...
 
- 6. 条款变更
- 我们保留修改本条款的权利。变更后的条款自发布时生效，继续使用本网站即视为接受新条款。
+---
+
+## Unlock PDF - Aixuno PDF
+
+URL: https://pdf.aixuno.com/en/unlock-pdf/
+Summary: 在线免费移除 PDF 文件的密码保护，输入密码即可解锁。浏览器本地处理，保障数据安全。
+
+Unlock PDF
+Remove the password from PDFs you own.
+FreeLocal processing, nothing uploadedNo sign-up, instant use~5-10 秒
+Click to choose files or drag and drop them here
+Accepts PDF, up to 50MB per file
+Up to 10 files
+About Unlock PDF
+PDFBzy's Unlock PDF tool removes password protection from PDF documents. Upload the encrypted file, enter the correct open password, and get a new unprotected PDF ready for editing, printing or sharing.
+Everything runs locally in your browser — the file and the password are never uploaded. The tool verifies the password and prompts for retry on error. Files with only an owner/permissions password (no open password) can be unlocked directly.
+Typical uses: lifting restrictions on your own documents, handling legacy files, removing edit/print/copy limits, and batch-unlocking archives.
+How to use Unlock PDF
+1
+Upload the encrypted PDF
+Protection status is detected automatically.
+2
+Enter the password
+Type the open password if there is one; owner-password-only files need no input.
+3
+Unlock & download
+Hit Unlock PDF and download the new unprotected copy.
+FAQ
+Related tools
+Protect PDF
+Add an open password to a PDF document.
+PDF Document Info
+Inspect page count, size, and metadata of a PDF.
+Merge PDF
+Combine multiple PDF files into one document, in your browser.
+
+FAQ:
+Q: Can I unlock a PDF without knowing the password?
+A: No. The open password is required. Owner-password-only files (editable but restricted) can be unlocked directly.
+
+Q: What happens to the original encrypted file?
+A: Nothing — it stays untouched. Unlocking produces a new, unprotected copy.
+
+Q: Can this crack someone else's PDF?
+A: No. The tool only removes protection when you know the password. There is no cracking or brute-force capability. Respect copyright and privacy.
+
+Q: Does unlocking reduce quality?
+A: No. The process is lossless — content, formatting and images are identical; only the protection layer is removed.
+
+Q: Is my file stored anywhere?
+A: Never. Aixuno PDF (pdf.aixuno.com) processes everything locally in your browser — when the page closes, the data is gone.
+
+---
+
+## Watermark PDF - Aixuno PDF
+
+URL: https://pdf.aixuno.com/en/watermark-pdf/
+Summary: 在线免费给 PDF 添加文字水印。支持中文、自定义透明度与旋转角度、平铺或居中排版，浏览器本地处理。
+
+Watermark PDF
+Stamp text watermarks across PDF pages.
+FreeLocal processing, nothing uploadedNo sign-up, instant use~5-20 秒
+💡 Tips
+The watermark applies to every page automatically. Adjust opacity, rotation, font size, and tiled or centered layout.
+Click to choose files or drag and drop them here
+Accepts PDF
+Up to 10 files
+About Watermark PDF
+PDFBzy's Watermark tool stamps text watermarks onto PDF pages. Two layouts: tiled (repeated across the page) or centered (one large mark). Text, font size, color, opacity, rotation and layering are all adjustable — draft stamps, confidential marks, or usage labels.
+Everything runs locally in your browser; files are never uploaded.
+Typical uses: marking drafts, confidential labels, internal-use stamps, copyright notes, and review copies.
+How to use Watermark PDF
+1
+Upload a PDF
+Select the document to watermark.
+2
+Design the watermark
+Enter text, pick tiled or centered, set size/color/opacity/rotation.
+3
+Apply & download
+Preview and hit Apply — download the watermarked PDF.
+FAQ
+Related tools
+Protect PDF
+Add an open password to a PDF document.
+Add Page Numbers
+Insert page numbers with custom position and format.
+Compress PDF
+Shrink PDF file size with quality presets.
+Sign PDF
+Draw or type your signature and place it on a PDF.
+
+FAQ:
+Q: Does it support Chinese watermark text?
+A: Yes — any text works, Chinese included.
+
+Q: Will the watermark block the content?
+A: Control it with the opacity slider. 15–25% opacity is visible without obscuring text.
+
+Q: What is the difference between tiled and centered?
+A: Tiled repeats the text across the whole page (anti-copy); centered shows one large mark (document status).
+
+Q: Does a watermark prevent copying?
+A: It deters casual misuse but is not DRM. For strict protection, use Aixuno PDF's Protect PDF tool (pdf.aixuno.com/protect-pdf) to encrypt the file.
+
+Q: Are all pages watermarked?
+A: Yes, every page gets the same watermark in one run.
+
+---
+
+## 免费在线 PDF 工具 — 合并、拆分、转换、签名（本地处理不上传） | Aixuno PDF
+
+URL: https://pdf.aixuno.com/zh/
+Summary: 25+ 种免费在线 PDF 工具：合并、拆分、压缩、格式转换、页面编辑、加水印、电子签名一站完成。全部在浏览器本地处理，文件不上传服务器，无需注册，打开即用，文档隐私得到完整保护。
+
+PDF 处理，就这么简单
+Aixuno PDF 提供 22+ 种免费在线 PDF 工具。合并、拆分、转换、编辑、签名……全部在浏览器本地完成，不上传服务器。
+不上传免注册22+ 个工具
+合并 PDF拆分 PDF压缩 PDFPDF 转 JPG
+开始处理 PDF浏览全部工具
+手机电脑都能用 · 无需安装任何软件
+报告.pdf
+2 页
+附录.pdf
+3 页
+合并.pdf · 5 页
+本地合并 · 文件不出设备
+22+ 工具
+100% 本地
+0 字节上传
+所有 PDF 工具，一应俱全
+从编辑、转换到安全保护，满足你所有的 PDF 处理需求
+编辑 & 阅读
+编辑、注释、阅读 PDF 文档
+查看全部
+合并 PDF
+将多个 PDF 文件合并为一个 PDF 文件
+拆分 PDF
+将 PDF 按页拆分为多个独立的 PDF 文件
+旋转 PDF
+旋转 PDF 页面方向，支持 90°/180°/270°
+删除 PDF 页面
+从 PDF 中删除不需要的页面
+提取 PDF 页面
+从 PDF 中提取指定页面生成新文档
+裁剪 PDF
+裁剪 PDF 页面边缘，去除多余空白区域
+解密 PDF
+移除 PDF 的密码保护，解锁文档
+重排 PDF 页面
+调整 PDF 页面的排列顺序
+PDF 文档信息
+查看 PDF 文件的详细属性信息
+添加水印
+为 PDF 添加文字水印，保护文档版权和内容安全
+将 PDF 转为其他格式
+将 PDF 转换为 Word、图片等格式
+查看全部
+PDF 转 JPG
+将 PDF 页面转换为 JPG 图片
+PDF 转 PNG
+将 PDF 页面转换为 PNG 图片
+其他格式转为 PDF
+将图片、Office 文档转换为 PDF
+查看全部
+JPG 转 PDF
+将 JPG 图片转换为 PDF 文档
+PNG 转 PDF
+将 PNG 图片转换为 PDF 文档
+图片转 PDF
+将图片（JPG/PNG）转换为 PDF
+其他工具
+签名、旋转、页面管理等更多功能
+查看全部
+创建空白 PDF
+创建自定义尺寸和页数的空白 PDF
+签署 PDF
+在 PDF 文档中添加电子签名
+加密 PDF
+为 PDF 添加密码保护
+插入 PDF 页面
+在 PDF 中插入空白页或其他文件页面
+压缩 PDF
+压缩 PDF 文件大小，方便存储和分享
+OCR 文字识别
+识别图片和扫描版 PDF 中的文字，提取为可编辑文本
+查看全部工具
+22 个工具按用途分组，从编辑、转换到安全保护，都在同一个站点完成。
+三步完成 PDF 处理
+无需注册，无需下载，打开浏览器即可使用
+1
+上传文件
+拖拽或点击选择你的 PDF 文件
+2
+一键处理
+点击按钮，自动完成处理
+3
+下载结果
+处理完成后直接下载
+使用场景什么时候需要 Aixuno PDF？
+合同归档合并
+把散落各处的合同、附件合并成一份完整 PDF，归档发送一步到位。
+拆分与重组
+从报告中抽出某几页，或按章节拆成多个文件，页序自由调整。
+格式互转
+图片一键转 PDF，PDF 也能导出成 JPG/PNG，跨设备查看不变形。
+签字与盖章
+电子签名直接签署，加水印注明用途，正式文件快速出件。
+发送前瘦身
+压缩 PDF 到邮箱限额内，附件再也不会发送失败。
+敏感文件加密
+合同、证件加密加密码，重要文档本地处理不外泄。
+为什么选择 Aixuno PDF？
+完全免费
+所有工具永久免费使用，无水印、无次数限制、无需付费。
+隐私安全
+文件在浏览器本地处理，不会上传到任何服务器，保护你的文档安全。
+快速高效
+无需下载安装，无需注册账号，打开浏览器即可使用。
+全平台支持
+Windows、Mac、Linux、手机、平板，有浏览器就能用。
+高质量输出
+采用专业 PDF 引擎处理，确保输出质量和排版准确。
+持续更新
+持续增加新工具和新功能，满足你的各种 PDF 处理需求。
+方案对比为什么不用云端 PDF 网站？
+主流在线 PDF 工具要把你的文件先传到服务器。区别一目了然：
+能力Aixuno PDF云端 PDF 网站桌面软件
+文件离开设备✓ 绝不上传到服务器不会
+免费与限制✓ 全免费 · 无次数限制免费版常有大小/次数限制专业版需付费
+隐私敏感文件✓ 理想建议先读隐私政策尚可
+打开即用✓ 任意浏览器需等待上传下载需下载安装
+处理速度✓ 本地即时受网络带宽影响本地即时
+100%本地处理
+0字节上传
+22+在线工具
+0使用门槛
+常见问题
+关于 Aixuno PDF，你可能想知道这些
+Aixuno PDF 是免费的吗？是的，Aixuno PDF 的所有工具都永久免费使用，无水印、无次数限制、无需付费订阅。
+我的文件会上传到服务器吗？不会。所有工具都在浏览器本地处理文件，你的 PDF 和图片数据不会上传到任何服务器，从源头保障文档隐私安全。
+需要注册账号才能使用吗？不需要。无需注册、无需登录，打开浏览器即可使用所有工具，即用即走。
+Aixuno PDF 支持哪些设备？基于 Web 技术构建，支持 Windows、macOS、Linux、Android、iOS 等所有主流平台，有浏览器就能使用。
+可以处理多大的 PDF 文件？单个文件最大支持 50MB。绝大多数日常文档都在此范围内，超大文件建议先拆分或压缩。
+Aixuno PDF 支持哪些 PDF 操作？目前提供 22+ 种工具，覆盖合并、拆分、旋转、删除、提取、裁剪、重排、插入、加密解密、签名、图片转换等常用功能，并且持续新增中。
+开始免费使用 Aixuno PDF
+无需注册，无需下载，打开浏览器即可处理你的 PDF 文件。
+立即开始浏览所有工具
+
+---
+
+## 关于我们 - Aixuno PDF
+
+URL: https://pdf.aixuno.com/zh/about/
+Summary: Aixuno PDF 是一个免费在线 PDF 工具平台，提供合并、拆分、转换、编辑、签名等 22+ 种 PDF 处理工具。所有工具在浏览器本地运行，无需注册，保护用户隐私。
+
+关于 Aixuno PDF
+Aixuno PDF 是一个专注于 PDF 处理的在线工具平台。我们的使命是让 PDF 处理变得简单、免费、安全，让每个人都能在浏览器中轻松完成各种 PDF 操作，无需安装任何软件。
+我们的理念
+完全免费：所有工具永久免费使用，无水印、无次数限制。
+隐私优先：所有处理在浏览器本地完成，文件绝不离开你的设备。
+无需注册：打开网页即可使用，流程简洁高效。
+持续更新：不断新增工具，满足用户多样化的 PDF 处理需求。
+技术架构
+Aixuno PDF 使用先进的浏览器端 PDF 引擎（pdf-lib、PDF.js、Ghostscript WASM、Tesseract OCR）， 在客户端本地完成全部处理逻辑，包括合并拆分、压缩、转换、加密解密、文字识别等。 这意味着你的文档隐私得到最大程度保护，同时处理速度快、无需等待上传下载。
+联系我们
+如有任何问题、建议或合作意向，欢迎通过 联系我们页面 与我们取得联系。
+
+---
+
+## 压缩 PDF - Aixuno PDF
+
+URL: https://pdf.aixuno.com/zh/compress-pdf/
+Summary: 在线免费压缩 PDF 文件大小。基于 Ghostscript 专业引擎，多档压缩强度可选，浏览器本地处理文件不上传。
+
+压缩 PDF
+压缩 PDF 文件大小，方便存储和分享
+完全免费本地处理，不上传服务器无需注册，即刻使用约 15-60 秒
+点击选择文件 或拖拽文件到此处
+支持 PDF 格式
+最多 10 个文件
+💡 使用提示
+可一次添加最多 10 个 PDF，统一使用同一压缩档位。基于 Ghostscript 专业压缩引擎，在浏览器本地完成，文件不会上传到服务器。首次使用需加载压缩引擎（约 15MB），之后浏览器会缓存。
+关于 压缩 PDF
+Aixuno PDF 的「压缩 PDF」工具能大幅减小 PDF 文件体积，让文档更便于存储、传输和邮件发送。本工具基于 Ghostscript 专业压缩引擎（WebAssembly 编译），会在保留可读质量的前提下，对文档中的图片重新采样、对字体进行子集化、对数据流重新编码，压缩效果远超普通纯 JS 方案。
+提供四档压缩强度：最大压缩（适合网页/邮件，可减少 70-85%）、推荐压缩（适合平板/手机阅读，约减少 45-55%）、打印质量（约减少 25-35%）、印刷品质（约减少 10-20%）。你可以根据使用场景灵活选择。
+本工具完全在浏览器本地运行，PDF 文件不会上传到任何服务器，文档隐私安全有保障。首次使用需加载约 15MB 压缩引擎（浏览器自动缓存，之后秒开）。
+适用场景：邮件附件瘦身、网盘上传提速、存储空间优化、扫描文档精简、分享传输加速。
+如何使用压缩 PDF
+1
+上传 PDF 文件
+点击上传或拖拽需要压缩的 PDF 文件，最大支持 200MB。
+2
+选择压缩强度
+根据用途选择压缩档位：最大压缩、推荐压缩、打印质量或印刷品质。
+3
+压缩并下载
+点击「压缩 PDF」按钮，处理完成后下载压缩后的文件，并可对比压缩前后大小。
+常见问题
+相关工具
+合并 PDF
+将多个 PDF 文件合并为一个 PDF 文件
+PDF 文档信息
+查看 PDF 文件的详细属性信息
+删除 PDF 页面
+从 PDF 中删除不需要的页面
+PDF 转 JPG
+将 PDF 页面转换为 JPG 图片
+
+FAQ:
+Q: 为什么选择不同档位？
+A: 档位决定图片重采样分辨率：最大压缩（72dpi）体积最小但图不清晰，适合邮件/网页；推荐压缩（150dpi）最适合手机平板阅读；打印质量（300dpi）适合打印；印刷品质保留最多细节。
+
+Q: 压缩后质量会下降吗？
+A: 会适度降低图片分辨率，但对文字类 PDF 影响很小（文字会被重新矢量化编码，依然清晰锐利）。如果对质量敏感，选择「打印质量」或「印刷品质」档位。
+
+Q: 文本类 PDF 也能压缩吗？
+A: 可以。即使没有图片，工具也会通过字体子集化和流重新编码来减小体积，通常能减少 20-50%。
+
+Q: 文件会上传到服务器吗？
+A: 绝对不会。Aixuno PDF（pdf.aixuno.com）的压缩完全在浏览器本地完成（Ghostscript WebAssembly 引擎），你的 PDF 文件从未离开设备，隐私绝对安全。
+
+Q: 为什么首次使用要加载引擎？
+A: 压缩引擎是 Ghostscript 编译的 WebAssembly 模块（约 15MB），首次使用时需要下载。之后浏览器会缓存，再次使用无需重复加载。
+
+Q: 支持多大文件？
+A: 支持最大 200MB 的 PDF 文件。超大文件处理时间较长，建议耐心等待进度提示。
+
+---
+
+## 联系我们 - Aixuno PDF
+
+URL: https://pdf.aixuno.com/zh/contact/
+Summary: 联系 Aixuno PDF 团队：如有建议、问题反馈或合作意向，欢迎随时联系我们。
+
+联系我们
+有任何问题、功能建议或合作意向？欢迎点击下方邮件地址给我们写信。
+✉️ 电子邮件
+hello@aixuno.com用于一般咨询与反馈
+💡 功能建议
+希望新增某个 PDF 工具？告诉我们你的需求，我们会评估并优先开发。
+提交功能建议
+隐私保障
+请注意：请勿在邮件中发送包含敏感信息的 PDF 文件。 使用 Aixuno PDF 工具时，文件仅在你的浏览器本地处理，我们会始终保护你的隐私。
+
+---
+
+## 创建空白 PDF - Aixuno PDF
+
+URL: https://pdf.aixuno.com/zh/create-blank-pdf/
+Summary: 在线免费创建空白 PDF 文件。自定义页数、纸张尺寸（A4/Letter/A3 等）、方向，快速生成空白文档。
+
+创建空白 PDF
+创建自定义尺寸和页数的空白 PDF
+完全免费本地处理，不上传服务器无需注册，即刻使用约 3-5 秒
+纸张尺寸A4
+210 × 297 mm
+A3
+297 × 420 mm
+A5
+148 × 210 mm
+Letter
+8.5 × 11 in
+Legal
+8.5 × 14 in
+页面方向{L.portrait}
+高 > 宽
+{L.landscape}
+宽 > 高
+页数（1-100）
+A4 · {L.portrait}
+595 × 842 pt（210 × 297 mm）· 共 1 页
+创建空白 PDF
+关于 创建空白 PDF
+Aixuno PDF 的「新建空白 PDF」工具让你无需任何软件即可创建标准的空白 PDF 文档。支持自定义页数（1-100 页）、多种标准纸张尺寸（A4、A3、A5、Letter、Legal 等）、页面方向（纵向/横向），生成的 PDF 完全符合标准，可直接用于打印、填表、作为模板基础。
+本工具在浏览器本地使用 pdf-lib 生成 PDF 结构，无需上传服务器，瞬间完成。生成的空白页无任何水印、页眉页脚，纯净标准。
+适用场景：制作打印模板、创建笔记本页面、生成表单底稿、制作演示文稿占位页、快速创建标准文档框架。
+如何使用创建空白 PDF
+1
+设置纸张尺寸
+选择标准尺寸：A4 (210×297mm)、A3 (297×420mm)、A5 (148×210mm)、Letter (8.5×11in)、Legal (8.5×14in)。
+2
+设置页数和方向
+输入页数（1-100），选择纵向或横向。实时预览纸张比例示意图。
+3
+生成并下载
+点击「创建空白 PDF」按钮，生成标准 PDF 文件后点击下载。
+常见问题
+相关工具
+合并 PDF
+将多个 PDF 文件合并为一个 PDF 文件
+插入 PDF 页面
+在 PDF 中插入空白页或其他文件页面
+PDF 转 JPG
+将 PDF 页面转换为 JPG 图片
+JPG 转 PDF
+将 JPG 图片转换为 PDF 文档
+
+FAQ:
+Q: 生成的 PDF 有水印吗？
+A: 完全没有。Aixuno PDF（pdf.aixuno.com）生成的是纯净的标准空白 PDF 页面——无水印、无页眉页脚、无任何标记，免费下载。
+
+Q: 最大支持多少页？
+A: 单次最多 100 页。如果需要更多，可多次生成后用「合并 PDF」工具合并。
+
+Q: 支持自定义尺寸吗？
+A: 当前版本支持 A4、A3、A5、Letter、Legal 五种标准尺寸。如需非标准尺寸，可将生成的 PDF 用「裁剪 PDF」工具调整。
+
+Q: 生成的 PDF 版本是多少？
+A: 生成 PDF 1.7 版本（Acrobat 8.x 兼容），兼容所有主流 PDF 阅读器和编辑器。
+
+Q: 可以直接打印吗？
+A: 生成的 PDF 完全符合打印标准，下载后可直接发送打印机打印，边距为 0。
+
+Q: 支持添加网格/横线吗？
+A: 当前版本仅生成纯空白页。如需网格/横线模板，建议生成后用 PDF 编辑器添加，或使用专业模板工具。
+
+---
+
+## 裁剪 PDF - Aixuno PDF
+
+URL: https://pdf.aixuno.com/zh/crop-pdf/
+Summary: 在线免费裁剪 PDF 页面边距，去除多余空白区域。支持自定义四边边距、预设模式，实时预览效果。
+
+裁剪 PDF
+裁剪 PDF 页面边缘，去除多余空白区域
+完全免费本地处理，不上传服务器无需注册，即刻使用约 10-30 秒
+此工具需要逐份框选裁剪区域，一次处理一个文件。如需批量处理，可先用「合并 PDF」整合后再操作。
+点击选择文件 或拖拽文件到此处
+支持 PDF 格式，单文件最大 50MB
+关于 裁剪 PDF
+Aixuno PDF 的「裁剪 PDF」工具帮你精准去除 PDF 页面的多余空白边距，或按需调整页面可见区域。无论是扫描件留白过大、排版边距不统一、还是需要统一页面尺寸，都能通过可视化方式快速完成。
+本工具在浏览器本地运行，支持四边独立设置裁剪边距（毫米精度），提供「去除多余白边」「标准边距」「自定义」三种模式。实时预览裁剪后效果，所见即所得。
+适用场景：扫描文档去白边、统一文档页面尺寸、调整打印边距、去除页眉页脚区域、制作统一规格的文档集。
+如何使用裁剪 PDF
+1
+上传 PDF 文件
+上传需要裁剪的 PDF，最大 50MB。工具会显示第一页预览。
+2
+设置裁剪边距
+选择模式：自动去除白边 / 标准边距(2cm) / 自定义四边边距。输入上/下/左/右边距值，实时预览效果。
+3
+裁剪并下载
+点击「裁剪 PDF」按钮，处理所有页面并下载裁剪后的文件。
+常见问题
+相关工具
+旋转 PDF
+旋转 PDF 页面方向，支持 90°/180°/270°
+拆分 PDF
+将 PDF 按页拆分为多个独立的 PDF 文件
+压缩 PDF
+压缩 PDF 文件大小，方便存储和分享
+
+FAQ:
+Q: 裁剪会删除页面内容吗？
+A: 不会。Aixuno PDF（pdf.aixuno.com）的裁剪只调整页面可见区域，不会删除页面上的任何内容。如果边距设置过大导致内容被切掉，可以调小边距重新裁剪。
+
+Q: 能否只裁剪某几页？
+A: 当前版本对全文档所有页面应用相同的裁剪设置。如需单独裁剪某页，建议先用「拆分 PDF」拆分后单独处理，再「合并 PDF」。
+
+Q: 自动去除白边的原理？
+A: 工具会分析页面内容的实际边界（非白色像素区域），自动计算最小边距保留所有内容。适合扫描件、留白不规则的文档。
+
+Q: 裁剪后文件大小会变小吗？
+A: PDF 裁剪通常不改变文件大小，因为内容流仍保留在文件中，只是调整了 CropBox/MediaBox。如需减小体积，请用「压缩 PDF」工具。
+
+Q: 支持旋转后再裁剪吗？
+A: 建议先用「旋转 PDF」调整方向，再用本工具裁剪。或者裁剪后再旋转，顺序不影响结果。
+
+Q: 批量文档能统一裁剪吗？
+A: 当前单文件处理。批量需求可逐个处理，或使用支持批处理的桌面端软件。
+
+---
+
+## 删除 PDF 页面 - Aixuno PDF
+
+URL: https://pdf.aixuno.com/zh/delete-pages/
+Summary: 在线免费删除 PDF 中不需要的页面。可视化页面选择，支持多选、全选、反选，精准移除指定页面。
+
+删除 PDF 页面
+从 PDF 中删除不需要的页面
+完全免费本地处理，不上传服务器无需注册，即刻使用约 10-30 秒
+删除操作不可撤销
+删除的页面将永久从 PDF 中移除。建议在操作前备份原始文件。
+此工具需要按页精确选择，一次处理一个文件。如需批量处理，可先用「合并 PDF」整合后再操作。
+点击选择文件 或拖拽文件到此处
+支持 PDF 格式，单文件最大 50MB
+关于 删除 PDF 页面
+Aixuno PDF 的「删除 PDF 页面」工具让你能精准移除 PDF 文档中不需要的页面。所有页面以缩略图网格展示，点击选择要删除的页面，支持多选、全选、反选、范围选择，键盘方向键导航，操作直观高效。
+本工具在浏览器本地运行，基于 pdf-lib 移除页面，生成新的 PDF 文件。原文件保持不变，删除操作不可撤销（生成新文件后原文件仍在），请操作前确认。
+适用场景：移除扫描空白页、删除合同附件页、去除报告无关章节、剔除重复页面、精简文档体积。
+如何使用删除 PDF 页面
+1
+上传 PDF 文件
+上传需要删页的 PDF，工具自动生成所有页面缩略图并显示总页数。
+2
+选择要删除的页面
+点击页面缩略图选择（红色高亮表示选中），支持全选/取消全选/反选，键盘方向键导航。
+3
+删除并下载
+确认选中页面无误后点击「删除选中页面」，生成删除后的新 PDF 文件下载。
+常见问题
+相关工具
+合并 PDF
+将多个 PDF 文件合并为一个 PDF 文件
+拆分 PDF
+将 PDF 按页拆分为多个独立的 PDF 文件
+提取 PDF 页面
+从 PDF 中提取指定页面生成新文档
+
+FAQ:
+Q: 删除页面后可以恢复吗？
+A: 不可以。删除操作会永久移除选中的页面。建议在操作前先备份原始文件，防止误删重要内容。
+
+Q: 可以一次性删除多个页面吗？
+A: 是的，你可以点击多个页码选择要删除的页面，然后一次性全部删除。选中的页面会以红色高亮显示。
+
+Q: 选择页面后会重新编号吗？
+A: 会的。删除页面后，剩余的页面会按顺序重新编号。例如删除第 2 页后，原来的第 3 页会变成新的第 2 页。
+
+Q: 支持删除加密 PDF 的页面吗？
+A: 如果文件只有编辑权限密码（没有打开密码），pdf-lib 支持处理。如果有打开密码，需要先解密。
+
+Q: 最多可以处理多少页的文件？
+A: 没有严格的页数限制，但文件大小不能超过 50MB。对于页数非常多的文件，处理时间可能会稍长。
+
+---
+
+## 提取 PDF 页面 - Aixuno PDF
+
+URL: https://pdf.aixuno.com/zh/extract-pages/
+Summary: 在线免费提取 PDF 中的指定页面，将选中页面保存为新的 PDF 文件。无需上传服务器，浏览器本地处理，保护隐私。
+
+提取 PDF 页面
+从 PDF 中提取指定页面生成新文档
+完全免费本地处理，不上传服务器无需注册，即刻使用约 10-30 秒
+此工具需要按页精确选择，一次处理一个文件。如需批量处理，可先用「合并 PDF」整合后再操作。
+点击选择文件 或拖拽文件到此处
+支持 PDF 格式，单文件最大 50MB
+关于 提取 PDF 页面
+Aixuno PDF 的「提取 PDF 页面」工具让你能够从任意 PDF 文档中精准提取所需的页面，生成新的 PDF 文件。无论是从合同中提取关键条款页、从报告中摘取图表页、还是从电子书中导出特定章节，都能在几秒钟内完成。
+本工具采用 pdf-lib 引擎在浏览器本地运行，你的文件永远不会上传到任何服务器，完全保障文档隐私和安全。支持任意页码组合提取，操作直观：上传 PDF → 点击选择页码 → 一键提取 → 下载结果。
+适用场景：法律文档关键页提取、财务报表特定页导出、学术论文章节分离、合同条款单独存档、演示文稿素材提取。
+如何使用提取 PDF 页面
+1
+上传 PDF 文件
+点击上传区域或拖拽 PDF 文件到此处，支持单文件上传，最大 50MB。
+2
+选择要提取的页面
+所有页面会以缩略图形式展示，点击选择需要提取的页面，支持多选、全选、反选，键盘方向键可快速导航。
+3
+提取并下载
+点击「提取选中页面」按钮，处理完成后预览结果并下载生成的新 PDF 文件。
+常见问题
+相关工具
+拆分 PDF
+将 PDF 按页拆分为多个独立的 PDF 文件
+删除 PDF 页面
+从 PDF 中删除不需要的页面
+重排 PDF 页面
+调整 PDF 页面的排列顺序
+合并 PDF
+将多个 PDF 文件合并为一个 PDF 文件
+
+FAQ:
+Q: 提取 PDF 页面后原文件会改变吗？
+A: 不会。Aixuno PDF（pdf.aixuno.com）的提取操作会生成一个全新的 PDF 文件，包含你选中的页面；原始文件保持完全不变，全程在浏览器本地完成，免费无需注册。
+
+Q: 可以提取不连续的页面吗？
+A: 完全可以。你可以任意勾选多个不连续的页面（如第 1、3、5 页），工具会按页码顺序将它们合并到新 PDF 中。
+
+Q: 提取的页面顺序怎么排列？
+A: 提取后的页面按原文档的页码从小到大排列。如果你需要自定义顺序，可以使用我们的「重排 PDF 页面」工具先调整顺序再提取。
+
+Q: 支持提取加密的 PDF 吗？
+A: 如果 PDF 有打开密码，需要先输入密码解锁后才能提取。如果只有编辑限制密码（无打开密码），可以直接提取。建议先用「解密 PDF」工具处理。
+
+Q: 提取后的文件大小会变化吗？
+A: 提取的页面数越少，生成的文件越小。文件大小约等于原文件大小 × (提取页数 / 总页数)，图片多的页面体积较大。
+
+Q: 有页面数量限制吗？
+A: 单次最多处理 500 页的 PDF 文档。如果文档页数更多，建议分批处理或使用桌面端软件。
+
+---
+
+## PDF 使用教程 - 免费在线 PDF 工具
+
+URL: https://pdf.aixuno.com/zh/guides/
+Summary: Aixuno PDF 出品的 PDF 使用教程：压缩到 1MB、提取页面、扫描件转文字、加水印、合并、加页码、转 JPG、删除密码，每篇都给出可直接照做的步骤和对应免费工具。
+
+PDF 使用教程
+每个问题都给出可直接照做的步骤，并配好对应的免费在线工具。全部在浏览器本地处理，文件不上传服务器。
+8 篇实操教程每篇 3–5 个常见问题全部免费
+PDF 怎么压缩到 1MB 以下？4 档压缩实测对比
+从 4 档压缩强度讲到压不下去时的替代方案，扫描件、图片型 PDF 都能照着做。
+对应工具：压缩 PDF阅读
+PDF 怎么提取某几页？只保留需要的页面
+提取指定页面、逐页拆分、删除多余页面，三种需求对应三种做法，一张表讲清区别。
+对应工具：提取 PDF 页面阅读
+扫描件 PDF 怎么转成可编辑文字？OCR 识别教程
+扫描 PDF 文字提取不出来？从语言选择到扫描分辨率，一步步识别成可复制的文字。
+对应工具：OCR 文字识别阅读
+PDF 怎么加水印？文字水印透明度与角度设置
+透明度、旋转角度、字号、平铺还是居中，四个参数决定水印是否得体不碍阅读。
+对应工具：添加水印阅读
+多个 PDF 怎么合并成一个？顺序与大小注意事项
+合并顺序由上传顺序决定，页面尺寸、方向、加密、体积四项要先处理，三步完成合并。
+对应工具：合并 PDF阅读
+PDF 怎么加页码？位置、格式、起始数字全解析
+底部居中还是外侧？纯数字还是「第 X 页 / 共 Y 页」？一篇文章选对页码设置。
+对应工具：添加页码阅读
+PDF 转 JPG 图片怎么保持清晰？分辨率选择实测
+清晰度由原图分辨率和导出倍率共同决定，选错倍率再高的工具也救不回来。
+对应工具：PDF 转 JPG阅读
+PDF 怎么删除密码和编辑限制？两种情况分别处理
+能打开但改不了，和每次打开都要输密码，是两回事，处理方法完全不同。
+对应工具：解密 PDF阅读
+想直接开始处理文件？
+教程里提到的所有工具都是免费的，无需注册，打开即可使用。
+浏览所有 PDF 工具
+
+---
+
+## PDF 怎么加页码？位置、格式、起始数字全解析 - Aixuno PDF
+
+URL: https://pdf.aixuno.com/zh/guides/add-page-numbers-to-pdf/
+Summary: 论文、合同、标书都要加页码。本文讲清 6 种页码位置怎么选、3 种格式的差别、起始页码怎么设，以及封面不计入页码的处理办法。
+
+PDF 怎么加页码？位置、格式、起始数字全解析
+Aixuno PDF 教程更新于 2026-11-23约 6 分钟读完
+PDF 加页码看起来是个小功能，但位置、格式、起始数字选错，打印装订后会很别扭。站内工具支持页眉页脚 6 个位置、3 种页码格式，可以自定义起始页码和字号。下面把每个选项讲清楚，照着选即可。
+页码位置怎么选
+底部居中：最通用，适合屏幕阅读和普通打印，也是默认选项。
+底部靠右：适合左侧装订的文档，右手翻页时视线自然落在右下角。
+底部靠左：适合右侧装订，或需要避开右下角印章、签名的文件。
+顶部居中、顶部靠左、顶部靠右：适合页脚已有公司信息、免责声明的模板，把页码放到页眉不打架。
+双面打印时，页码最好固定在同一侧（例如底部靠右），不要做成奇偶页交替，否则翻页时位置会左右跳，装订后不好找。
+3 种格式的差别
+纯数字（1、2、3）：最简洁，适合页数不多、内部使用的文档。
+第 X 页：中文材料的常见写法，正式但不占地方。
+第 X 页 / 共 Y 页：信息最全，适合合同、标书、论文，方便对方确认有没有缺页、少页。
+页数超过 50 页时，「共 Y 页」能明显降低核对成本；只有几页的材料用纯数字更清爽。对外提交的正式文件，建议用带总页数的格式。
+起始页码怎么理解
+「起始页码」控制第一页显示的编号，而不是「从第几页开始加」。例如填 1，第一页显示 1；填 0，第一页显示 0；填 5，第一页显示 5。工具会给每一页都加页码，只是编号从你设置的数字开始。
+如果你的文档有封面和目录，想让正文从 1 开始，当前版本的做法是：先用提取页面把正文单独导出，加完页码后再与封面、目录合并。这本质上是「分别处理再合并」，不是真正的分节页码。页数少的材料，直接给封面也编号，或接受封面显示 1，通常更省事。
+字号怎么定
+默认 12 号，可调范围 8–40。正文小四（约 12pt）的文档，页码用 10–12 比较协调；A3 图纸、海报或展板可以用 16 以上。页码位于页面页边距内，不会覆盖正文；如果原文页脚已经排满内容，页码可能与之重叠，建议先检查一两页再批量处理。
+具体操作步骤
+打开「添加页码」工具。
+上传 PDF，一次最多 10 个，支持批量处理。
+选择位置（默认底部居中）和格式（默认纯数字）。
+设置起始页码和字号。
+点击添加，处理完成后下载；多个文件可打包下载，文件名带 -numbered 后缀。
+给 PDF 添加页码（6 种位置、3 种格式）
+可自定义起始页码与字号，支持批量，扫描件也能直接叠加页码。
+立即免费使用
+这些情况要注意
+扫描件也能加页码，页码是叠加的文字层，不影响原图清晰度。
+已加密的 PDF 需要先解密再处理。
+加了页码后再合并其他文件，页码会接不上。正确顺序是：先合并，最后加页码。
+需要页码和「机密」标识同时存在时，把水印放页面中部平铺、透明度调浅，页码放页脚，两者互不干扰。
+页码加完后的检查清单
+下载后至少翻三页：第一页、中间一页、最后一页。确认编号连续、位置一致、没有被正文遮挡，最后一页的总页数正确。批量处理多个文件时，抽查每个文件的第一页即可，重点看起始页码是否符合预期。
+常见问题
+加页码会改变文件内容吗？Aixuno PDF（pdf.aixuno.com）只在页面边缘叠加页码文字，正文内容、画质和文字层都不变，仍可复制和搜索。
+能只给部分页面加页码吗？当前整份文件统一添加。封面不想编号时，先用提取页面把正文单独导出，加完页码后再与封面合并。
+页码能加在页面外侧方便装订吗？可以，选择顶部靠左、顶部靠右、底部靠左或底部靠右。双面打印建议固定在同一侧，翻页时位置更稳定。
+原来的页码会消失吗？不会。新页码是叠加的，原有页码仍在。需要替换时，先用裁剪或删除页面的方式处理原页码区域，再添加新页码。
+手机能操作吗？能，选项都是点击式。不过批量处理多个文件时，建议用电脑操作更稳妥。
+相关教程
+PDF 怎么加水印？文字水印透明度与角度设置
+透明度、旋转角度、字号、平铺还是居中，四个参数决定水印是否得体不碍阅读。
+多个 PDF 怎么合并成一个？顺序与大小注意事项
+合并顺序由上传顺序决定，页面尺寸、方向、加密、体积四项要先处理，三步完成合并。
+PDF 怎么提取某几页？只保留需要的页面
+提取指定页面、逐页拆分、删除多余页面，三种需求对应三种做法，一张表讲清区别。
+更多内容见全部 PDF 教程，或直接前往添加页码工具页面。
+
+---
+
+## PDF 怎么加水印？文字水印透明度与角度设置 - Aixuno PDF
+
+URL: https://pdf.aixuno.com/zh/guides/add-watermark-to-pdf/
+Summary: 给 PDF 加「机密」「草稿」或公司名水印，防止文件被随意转发。本文说明水印文字、透明度、角度、字号和平铺/居中排版怎么选，并给出具体操作步骤。
+
+PDF 怎么加水印？文字水印透明度与角度设置
+Aixuno PDF 教程更新于 2026-11-23约 6 分钟读完
+给 PDF 加水印，最常见的目的是标明「机密」「草稿」或版权归属，让别人转发时留有出处。站内工具支持中文文字水印，可调透明度、旋转角度、字号，并选择平铺或居中排版。下面说明每个参数怎么选，以及水印能做到和做不到什么。
+水印适合解决什么问题
+内部流转文件标「机密」「禁止外传」，降低误转发风险。
+送审稿标「草稿」，避免被当成最终版使用。
+设计稿、方案标公司名或作者名，声明内容归属。
+证件复印件标「仅供办理 XX 使用」，限制被挪作他用。
+但要清楚一个前提：水印是画在页面上的内容，不是加密。懂工具的人仍可裁剪、覆盖，或用 OCR 绕开。真正敏感的文件，应同时用加密 PDF设置打开密码。
+四个参数怎么选
+水印文字
+越短越清楚，建议 2–8 个字，例如「机密」「内部资料」「草稿」「仅供面试使用」。支持中文。句子太长在平铺模式下会显得拥挤，必要时缩短文字或调小字号。
+透明度
+提供四档预设：极浅（约 8%）、浅（约 15%，推荐）、中等（约 30%）、明显（约 50%）。正文密集的合同用「极浅」或「浅」，不影响阅读；需要防止截图盗用时用「中等」。
+旋转角度
+默认 45 度斜向排布，覆盖率高又不完全遮挡行文，是最通用的选择。想要居中大字的视觉效果时，可以把角度调到 0–15 度，并切换为「居中」。
+字号
+默认 60px。A4 页面上，60–90 适合平铺；居中单条水印可调到 100–150，视觉更醒目。页面上正文特别小时，避免用过大的字号遮住关键字句。
+平铺还是居中
+平铺适合「机密」「草稿」这类需要反复出现的声明，覆盖更全面；居中适合一个醒目的公司名或「样稿」，页面更干净。两者可以按用途二选一。
+具体操作步骤
+打开「添加水印」工具。
+上传 PDF，一次最多 10 个、单个 200MB。同一套参数会应用到所有文件，适合批量处理同类材料。
+输入水印文字，默认是「机密」。
+依次调整透明度、旋转角度、字号，并选择平铺或居中排版。
+点击添加水印，处理完成后下载；多个文件可以打包下载。
+添加 PDF 水印（中文文字，四档透明度）
+支持批量、可调角度与字号，水印叠加在每一页，原文字仍可复制。
+立即免费使用
+使用时的注意事项
+水印会加到每一页，包括封面和空白页。如果不想覆盖封面，先用提取页面把封面拆出去，处理完再合并。
+水印是叠加层，不改变原文字层，正文复制、搜索仍然正常。
+扫描件同样可以加水印，效果是覆盖在图片上方的文字。
+文件本身已加密时，需要先解密再加水印。
+需要 logo 图片水印时，当前工具只支持文字，可把品牌名写成文字替代。
+水印和页码怎么搭配
+正式材料经常同时需要「机密」标识和页码。建议把水印放在页面中部平铺、透明度调浅，页码放在页脚居中或靠右，互不干扰。先加水印再加页码，或反过来都可以，两者都是叠加操作，不会互相覆盖（除非位置重叠）。
+常见问题
+加水印后文件会变大吗？会略微增加，因为每页多了一层文字对象，通常只有几十 KB 级别，对发送和存储几乎没有影响。
+水印能去掉吗？工具不提供去水印功能。水印直接绘制在页面上，普通阅读器无法一键删除；但技术上仍可能被裁剪或覆盖，所以水印不能替代加密。
+能只给部分页面加水印吗？当前整份文件统一添加。只想标注其中几页时，先拆分或提取页面，处理后再合并回去。
+中文水印会乱码吗？不会。Aixuno PDF（pdf.aixuno.com）使用内置字体渲染中文水印，输入「机密」「内部资料」等词都能正常显示。
+加了水印还能打印和复制吗？能。水印只增加可见标识，不改变文件权限。如果要限制打印、复制，请使用加密 PDF 设置密码和权限。
+相关教程
+PDF 怎么加页码？位置、格式、起始数字全解析
+底部居中还是外侧？纯数字还是「第 X 页 / 共 Y 页」？一篇文章选对页码设置。
+PDF 怎么删除密码和编辑限制？两种情况分别处理
+能打开但改不了，和每次打开都要输密码，是两回事，处理方法完全不同。
+多个 PDF 怎么合并成一个？顺序与大小注意事项
+合并顺序由上传顺序决定，页面尺寸、方向、加密、体积四项要先处理，三步完成合并。
+更多内容见全部 PDF 教程，或直接前往添加水印工具页面。
+
+---
+
+## PDF 怎么压缩到 1MB 以下？4 档压缩实测对比 - Aixuno PDF
+
+URL: https://pdf.aixuno.com/zh/guides/compress-pdf-to-1mb/
+Summary: 网申、邮件附件要求 PDF 小于 1MB？实测最大压缩、推荐压缩等 4 档强度，讲清扫描件和文字型 PDF 各能压多少，以及在浏览器本地免费压缩的方法。
+
+PDF 怎么压缩到 1MB 以下？4 档压缩实测对比
+Aixuno PDF 教程更新于 2026-11-23约 6 分钟读完
+把 PDF 压缩到 1MB 以下，是网申、政务系统上传附件、邮件发送简历时最常遇到的硬性要求。很多人第一反应是截图再拼回 PDF，结果文字变糊、体积反而更大。其实只要选对压缩档位，大多数 PDF 都能在几分钟内降到 1MB 以内，而且文字依然清晰。下面先讲清楚 PDF 为什么大，再给出可以直接照做的压缩步骤。
+先搞清楚：PDF 的体积主要花在哪
+PDF 大致分两类。一类是文字型 PDF（Word、WPS、LaTeX 导出），正文是文字和矢量线条，通常只有几百 KB 到两三 MB。另一类是图片型 PDF（扫描件、手机拍照转 PDF、PPT 导出、设计稿），每一页其实是一张或几张位图，体积轻松到几十 MB。
+压缩工具能做的，主要是降低内嵌图片的分辨率并重新编码。所以结论很明确：图片型 PDF 压缩效果明显，文字型 PDF 提升有限。如果一份 10 页扫描件有 20MB，压到 1MB 完全可能；如果一份纯文字合同本身只有 900KB，就别指望再降一半——那不是算法不行，而是它已经接近下限。
+4 档压缩强度，分别适合什么场景
+站内「压缩 PDF」提供四档压缩强度，每一档对图片的重采样力度不同。下面是实测经验值，具体比例与原始图片密度有关，仅供估算：
+最大压缩（约减少 70%–85%）：网申、邮件附件、只需在屏幕上读清文字。文字边缘会略软，但不影响辨认。
+推荐压缩（约减少 45%–55%）：日常分享、微信发送、内部传阅，清晰度和体积比较均衡。
+打印质量（约减少 25%–35%）：需要打印出来看，图片细节保留得更多。
+印刷品质（约减少 10%–20%）：交给印刷厂或需要放大查看细节，体积仍然偏大。
+目标是 1MB 以下时，先试「最大压缩」。如果压完还有 1.5MB 左右，说明原文件里的图片分辨率很高，换档位帮助不大，要往下看减页的思路。
+具体操作步骤
+打开「压缩 PDF」工具。整个处理在浏览器本地完成，文件不会上传到服务器。
+把 PDF 拖进上传区，或点击选择文件。一次最多 10 个，单个文件上限 200MB。
+在「压缩强度」里选择档位，建议先选「最大压缩」看效果。
+点击「压缩 PDF」。首次使用需要加载约 15MB 的压缩引擎，之后浏览器会缓存，第二次起几乎秒开。
+处理完成后下载结果，文件名保持原名，方便对照。
+压缩 PDF（浏览器本地处理，免费无水印）
+支持一次 10 个文件、单个 200MB，四档压缩强度可选，文件不上传服务器。
+立即免费使用
+如果系统要求「不超过 1MB」且上传后能预览，先压一版看体积；不达标再回来换档位或减少页数，比一开始就纠结参数快得多。
+压完还是超过 1MB，按这个顺序处理
+1. 删掉不需要的页面
+附件、空白页、重复的证明材料往往是体积大头。用删除 PDF 页面把无关页去掉，再压缩一次，通常能立竿见影。少一页扫描图，可能就少几百 KB。
+2. 只保留需要的几页
+如果只需要合同签字页或成绩单的某一页，直接提取 PDF 页面生成新文件，比整份压缩更彻底。提取是无损操作，画质不变，体积却只按保留的页数计算。
+3. 拆成两个文件分别上传
+有些系统允许上传多个附件。把一份 30 页的材料拆成「正文」和「附件」两个文件，各自压到 1MB 以下，比硬压一份 30 页文档更现实。
+4. 回到源头重新导出
+如果是自己用 Word 或 WPS 导出的 PDF，可以在导出时选择「最小文件大小」，或先把文档里的高清图片压到 150dpi 再导出。从源头控制，比事后压缩少一次画质损失。
+不建议把 PDF 转成 JPG 再拼回 PDF 来「减体积」。这样既会丢文字层，又常常因为图片重新编码而变得更大，还无法搜索和复制。
+压缩会影响正常使用吗
+最大压缩档下，正文小字可能出现轻微发虚，但正常阅读、打印 A4 都够用；扫描件里的印章、手写签名会损失一些细节。如果文件要用于提交原件核验、司法举证或印刷，请选「打印质量」以上，并接受体积偏大。压缩不会改变页数、页面尺寸和文字内容，也不会多出水印。
+常见问题
+压缩后的 PDF 会变模糊吗？最大压缩档会降低内嵌图片分辨率，屏幕阅读基本无感，放大看细节会变软。需要打印或核验原件时，选「打印质量」或「印刷品质」。
+文件会上传到服务器吗？隐私安全吗？不会。Aixuno PDF（pdf.aixuno.com）的压缩引擎在浏览器里运行，文件不离开你的设备，关掉页面即结束，适合合同、证件等敏感材料。
+为什么我的文字型 PDF 压不小？文字型 PDF 的体积主要来自字体和矢量内容，本身已经很紧凑。压缩算法主要针对图片，对这类文件提升有限，减少页数才是有效办法。
+能压到指定大小吗，比如刚好 1MB？工具按档位压缩，不按目标体积自动迭代。做法是先用最大压缩看结果，再通过删页、拆分微调，通常两三轮就能落到 1MB 以内。
+压缩需要注册或付费吗？不需要。无需注册、没有水印、没有次数限制，手机浏览器同样可用。
+相关教程
+PDF 怎么提取某几页？只保留需要的页面
+提取指定页面、逐页拆分、删除多余页面，三种需求对应三种做法，一张表讲清区别。
+多个 PDF 怎么合并成一个？顺序与大小注意事项
+合并顺序由上传顺序决定，页面尺寸、方向、加密、体积四项要先处理，三步完成合并。
+PDF 转 JPG 图片怎么保持清晰？分辨率选择实测
+清晰度由原图分辨率和导出倍率共同决定，选错倍率再高的工具也救不回来。
+更多内容见全部 PDF 教程，或直接前往压缩 PDF工具页面。
+
+---
+
+## PDF 怎么提取某几页？只保留需要的页面 - Aixuno PDF
+
+URL: https://pdf.aixuno.com/zh/guides/extract-pages-from-pdf/
+Summary: 只需要 PDF 里的某几页？用缩略图勾选即可提取指定页面，保持原始画质。本文对比提取页面、拆分、删除页面三种做法的适用场景，并给出操作步骤。
+
+PDF 怎么提取某几页？只保留需要的页面
+Aixuno PDF 教程更新于 2026-11-23约 6 分钟读完
+只想要 PDF 里的某几页，最省事的做法是「提取页面」：上传文件、在缩略图上勾选需要的页、导出一个新的 PDF，不必装软件，也不会像截图那样丢画质。下面把提取页面、拆分、删除页面这三种容易混淆的操作讲清楚，再给出可以直接照做的步骤。
+三种需求，别用错工具
+只要其中几页（例如第 3、7、12 页）→ 用提取 PDF 页面
+每一页都要单独成文件（例如发票逐页归档）→ 用拆分 PDF
+只要去掉其中几页，其余全部保留 → 用删除 PDF 页面
+三种操作都不改变页面内容，区别只在于最后保留哪些页。选错工具不会损坏文件，但会多花时间重来一遍。
+用「提取 PDF 页面」的具体步骤
+打开「提取 PDF 页面」工具。
+上传一个 PDF，单文件上限 50MB。文件在浏览器本地解析，不会上传到服务器。
+页面以缩略图展示，依次点击需要的页面即可选中，再点一次取消。
+确认底部显示的「已选 N 页」，点击「提取选中的 N 页」。
+下载生成的新 PDF，文件名形如「原文件名-提取N页.pdf」，便于和原文件区分。
+提取 PDF 页面（缩略图勾选，无损导出）
+上传一个 PDF，点选需要的页面，几秒生成新文件，全程本地处理。
+立即免费使用
+提取会掉画质吗
+不会。提取只复制原页面的对象，不重新渲染、不重新压缩图片，文字层、矢量图、链接和表单注释都保留。这一点和「先转图片再拼回 PDF」有本质区别：后者会把文字变成像素，既模糊又无法搜索。
+如果提取后看起来「变小了」，通常是错觉或预览缩放造成的。可以对比原页和导出页的文字清晰度，正常情况完全一致。
+输出顺序和页面尺寸
+输出按原文档页码从小到大排列，即使你的勾选顺序是乱的。页面尺寸也保持原样，A4 和 A5 混排不会被强行缩放，打印时按各自尺寸输出。若需要打乱顺序，提取后再用重排页面拖动调整。
+常见问题与处理办法
+文件超过 50MB 传不进去
+先用压缩 PDF压一版再提取，或先删除无关页减小体积。注意压缩会改变画质，如果原文件要送审，优先考虑在源文件里拆分大文件，而不是硬压。
+打不开或提示加密
+有打开密码的 PDF 需要先解密；只带「禁止编辑」限制的文件通常可以直接处理。若密码未知，请联系文件提供方。
+页数太多，找不到目标页
+缩略图会按页码顺序排列，超过 100 页时首次渲染需要几秒。先在心里记下目标页码，再滚动定位，比一页页翻快。
+最终想要的是图片而不是 PDF
+如果目的是发给别人看，用PDF 转 JPG直接按页导出图片更合适，省去提取这一步。
+提取之后还能做什么
+提取出来的几页可以继续合并到另一份文件、加页码、加水印，或转成图片。例如把多份证明材料的签字页各提取一页，合并成一份「签字页汇总」，比整份材料传来传去清晰得多。
+常见问题
+提取某几页会把文件变小吗？会，只保留选中的页面，体积通常按比例下降。但如果单页里嵌了很大的图片，这一页本身仍然可能占几百 KB。
+能一次提取多个 PDF 的页面吗？当前一次处理一个文件。需要从多份文件各取几页时，分别提取后，再用「合并 PDF」拼成一份。
+提取页面和拆分 PDF 有什么区别？提取可以自由勾选任意页，合成一个文件；拆分是把每一页都生成独立文件，适合逐页归档。只想要其中几页时，用提取更省事。
+提取出来的 PDF 还能搜索文字吗？能。Aixuno PDF（pdf.aixuno.com）的提取只复制原页面对象，文字层、矢量和链接都原样保留，不会变成图片。
+手机能用吗？能，页缩略图在触屏上直接点选即可，无需安装 App，文件也不会离开手机。
+相关教程
+PDF 怎么压缩到 1MB 以下？4 档压缩实测对比
+从 4 档压缩强度讲到压不下去时的替代方案，扫描件、图片型 PDF 都能照着做。
+多个 PDF 怎么合并成一个？顺序与大小注意事项
+合并顺序由上传顺序决定，页面尺寸、方向、加密、体积四项要先处理，三步完成合并。
+PDF 怎么加页码？位置、格式、起始数字全解析
+底部居中还是外侧？纯数字还是「第 X 页 / 共 Y 页」？一篇文章选对页码设置。
+更多内容见全部 PDF 教程，或直接前往提取 PDF 页面工具页面。
+
+---
+
+## 多个 PDF 怎么合并成一个？顺序与大小注意事项 - Aixuno PDF
+
+URL: https://pdf.aixuno.com/zh/guides/merge-multiple-pdfs/
+Summary: 把多份 PDF 合并成一份，顺序、页面尺寸、加密状态都会影响结果。本文给出合并步骤，并列出合并前必须检查的 4 件事，避免合并后返工。
+
+多个 PDF 怎么合并成一个？顺序与大小注意事项
+Aixuno PDF 教程更新于 2026-11-23约 6 分钟读完
+把多个 PDF 合并成一个，是整理合同附件、报销凭证、课程资料时最常见的操作。合并本身很简单，真正容易出问题的是顺序、页面尺寸和加密状态。下面给出三步合并流程，以及合并前建议检查的 4 件事，避免合完才发现要返工。
+合并顺序由上传顺序决定
+工具按文件列表从上到下依次拼接，第一个文件排在最前面。想调整顺序，在上传列表里移除文件后按正确次序重新添加；合并完成后也可以用重排页面拖动页面微调。上传后先看一眼列表，比合并完再拆开重做省事得多。
+具体操作步骤
+打开「合并 PDF」工具。
+一次选择多个 PDF（至少 2 个），最多 10 个，单个不超过 50MB。
+检查文件列表顺序，把选错的文件移除。
+点击「合并 N 个 PDF 文件」。处理全程在浏览器本地完成，文件不会上传。
+下载 merged-output.pdf，按需要重命名后归档。
+合并 PDF（最多 10 个文件，无损拼接）
+拖入多个 PDF，按列表顺序合成一份，文字层和画质完整保留。
+立即免费使用
+合并前建议检查的 4 件事
+1. 页面尺寸是否一致
+A4 和 Letter 混在一起，合并后不会自动统一，打印时会出现缩放或留白。正式材料建议先在源文件里统一纸张尺寸；已经生成 PDF 的，可以接受差异，或用裁剪 PDF微调可见区域。
+2. 页面方向是否一致
+横向扫描的合同页插在纵向文档里，阅读时要不停转屏。先用旋转 PDF把方向校正，再合并，比合并后逐页旋转轻松。
+3. 是否有加密文件
+带打开密码的 PDF 无法直接读取合并，需要先用解密 PDF移除密码。只有「禁止编辑」限制的文件通常可以正常处理。
+4. 体积是否过大
+合并不会压缩，10 份 5MB 的文件合完就是 50MB 左右。如果最终要邮件发送或上传系统，可以先分别压缩再合并，或合并后整体压一次。注意压缩会损失画质，送审材料优先考虑拆成多个附件，而不是压到模糊。
+合并后常见的两件事
+加页码
+多份文件拼在一起后，原来的页码会重复或错乱。用添加页码统一加一遍，选择「第 X 页 / 共 Y 页」最稳妥。如果原页码需要保留，可以把新页码放在与原来相反的位置，例如原来在底部居中，新页码放顶部靠右。
+提取或删除页面
+合并后如果发现夹带了无关页，用删除页面去掉；只需要其中几页时，用提取页面生成精简版。合并前先在各自文件里处理干净，效率更高。
+一个实用建议：先统一，再合并
+多份材料来源不同，最容易在合并后暴露问题：某页横着、某页特别大、某份带密码。把「旋转、裁剪、解密、压缩」这些单文件处理步骤提前做完，最后一步合并就会一次成功。合并后的文件建议立刻按「项目名-日期」重命名，避免和原文件混淆。
+常见问题
+一次能合并多少个文件？Aixuno PDF（pdf.aixuno.com）一次最多合并 10 个文件，单个不超过 50MB。文件更多时可以分两批合并，再把两个结果合并一次。
+合并后画质会下降吗？不会。合并是无损拼接，页面内容、文字层和图片分辨率都保持原样。
+能把图片直接合并进去吗？合并 PDF 只接受 PDF 文件。图片请先用 JPG 转 PDF 或图片转 PDF 生成 PDF，再参与合并。
+文件顺序弄错了怎么办？在上传列表里移除后，按正确顺序重新添加；已经合并完成的，可以用重排页面拖动页面调整。
+合并后的文件能拆分回去吗？可以。用拆分 PDF 按页分离，或用提取页面只保留需要的部分。
+相关教程
+PDF 怎么提取某几页？只保留需要的页面
+提取指定页面、逐页拆分、删除多余页面，三种需求对应三种做法，一张表讲清区别。
+PDF 怎么压缩到 1MB 以下？4 档压缩实测对比
+从 4 档压缩强度讲到压不下去时的替代方案，扫描件、图片型 PDF 都能照着做。
+PDF 怎么加页码？位置、格式、起始数字全解析
+底部居中还是外侧？纯数字还是「第 X 页 / 共 Y 页」？一篇文章选对页码设置。
+更多内容见全部 PDF 教程，或直接前往合并 PDF工具页面。
+
+---
+
+## PDF 转 JPG 图片怎么保持清晰？分辨率选择实测 - Aixuno PDF
+
+URL: https://pdf.aixuno.com/zh/guides/pdf-to-jpg-high-quality/
+Summary: PDF 转 JPG 后发糊，多半是倍率选低了。本文说明 1x、1.5x、2x 三档清晰度的差别、文件大小变化，以及什么场景该选哪一档，附操作步骤。
+
+PDF 转 JPG 图片怎么保持清晰？分辨率选择实测
+Aixuno PDF 教程更新于 2026-11-23约 6 分钟读完
+把 PDF 转成 JPG，最常被抱怨的是「转出来很糊」。原因通常不是工具不行，而是导出倍率选低了，或者原文件里的图片本身分辨率就不高。下面说清楚清晰度由什么决定，以及标准、高清、超清三档分别该在什么场景用。
+清晰度由两件事决定
+1. 原文件的分辨率
+如果 PDF 是 72dpi 的网页截图拼成的，放大到超清也只是一张被拉大的模糊图。扫描件同理：150dpi 扫描的 A4 页面，文字边缘本来就虚，任何导出倍率都补不回来。源头清晰，导出才有意义。
+2. 导出时的渲染倍率
+工具把每一页按倍率渲染成位图。1x 适合屏幕查看，1.5x 是清晰度和体积的平衡点，2x 接近印刷级细节。像素数按倍率的平方增长：2x 的像素量是 1x 的 4 倍，是 1.5x 的约 1.8 倍，文件体积也相应变大。
+三档清晰度怎么选
+标准（1x）：微信发送、网页配图、快速预览。体积最小，手机上阅读文字仍然可辨认。
+高清（1.5x，推荐）：大多数场景的默认选择，发邮件、做 PPT 配图、存档都够用。
+超清（2x）：需要打印、放大查看细节，或作为 OCR 的输入。文件明显变大，处理时间也更长。
+一个实用判断：JPG 用来「看」，选 1x 或 1.5x；用来「再加工」（印刷、识别、放大），选 2x。不确定时先用 1.5x 转一页试试，满意再批量处理。
+具体操作步骤
+打开「PDF 转 JPG」工具。
+上传 PDF，最多 10 个文件，单个不超过 50MB。
+在「图片清晰度」里选择标准、高清（推荐）或超清。
+点击转换。每一页生成一张 JPG，文件名带页码，按页顺序编号。
+按需下载单张，或点「下载全部」打包成 ZIP。
+PDF 转 JPG（三档清晰度，本地转换）
+每页输出一张 JPG，支持批量与打包下载，可调标准、高清、超清。
+立即免费使用
+为什么转出来还是糊
+原 PDF 是低分辨率扫描件。先把原文件放大到 200% 看看，如果还是糊，源头就救不回来。
+PDF 里的图片被严重压缩过。从聊天软件转存的文件，图片本身已有压缩痕迹，再导出只会把损失固定下来。
+页面尺寸小但内容密集。A5 排版的复杂表格转成图片后，实际字号很小，建议直接用 2x。
+用看图软件二次压缩。下载后直接发微信会被再次压缩，重要图片建议以「文件」形式发送，而不是「图片」。
+要透明背景或更小体积怎么办
+JPG 不支持透明，而且是有损压缩。需要透明背景（logo、图标、贴纸）时，用PDF 转 PNG；需要控制体积时，选标准倍率，或转换后用图片压缩工具处理。PNG 通常比同清晰度的 JPG 大，不适合几十页的批量场景。
+转成图片后还能还原成 PDF 吗
+可以。把 JPG 拖进JPG 转 PDF即可重新生成 PDF。但要注意：这样得到的是图片型 PDF，文字不可搜索、不可复制，体积也可能更大。如果只是想在手机上翻看，直接看原 PDF 更合适；如果是给不能打开 PDF 的人看，单独发 JPG 更省事。
+另一个常见用途是把扫描页转成图片后做 OCR：这时务必选 2x，模糊的输入会直接拉低识别率。识别流程参见扫描件 PDF 转文字教程。
+常见问题
+一次能转多少页？Aixuno PDF（pdf.aixuno.com）一次最多 10 个文件、单个 50MB；页数没有单独限制。页数越多处理越慢，输出文件也越多，建议先提取需要的页面再转换。
+转出来的 JPG 是黑白的吗？不是，默认保持原页面颜色。如果扫描件本身是灰度或黑白，输出也会保持原样。
+能只转其中几页吗？当前按整份文件转换。只需要某几页时，先用提取页面生成新 PDF，再转成 JPG。
+转成 JPG 后文字还能复制吗？不能，JPG 是图片。需要文字时用 OCR 识别，或保留原 PDF 文件。
+加密 PDF 能转吗？不能直接转。先用解密 PDF 移除打开密码，再转成图片。只有编辑限制的文件通常可以直接处理。
+相关教程
+扫描件 PDF 怎么转成可编辑文字？OCR 识别教程
+扫描 PDF 文字提取不出来？从语言选择到扫描分辨率，一步步识别成可复制的文字。
+PDF 怎么压缩到 1MB 以下？4 档压缩实测对比
+从 4 档压缩强度讲到压不下去时的替代方案，扫描件、图片型 PDF 都能照着做。
+多个 PDF 怎么合并成一个？顺序与大小注意事项
+合并顺序由上传顺序决定，页面尺寸、方向、加密、体积四项要先处理，三步完成合并。
+更多内容见全部 PDF 教程，或直接前往PDF 转 JPG工具页面。
+
+---
+
+## PDF 怎么删除密码和编辑限制？两种情况分别处理 - Aixuno PDF
+
+URL: https://pdf.aixuno.com/zh/guides/remove-pdf-password/
+Summary: PDF 的「密码」有两种：打开密码和权限限制。本文说明什么情况下能直接移除限制、什么情况必须输入原密码，以及移除后如何重新加密。
+
+PDF 怎么删除密码和编辑限制？两种情况分别处理
+Aixuno PDF 教程更新于 2026-11-23约 6 分钟读完
+PDF 打不开、或者能打开但不能编辑打印，说的其实是两种不同的密码。搞清楚是哪一种，才知道能不能删、怎么删。下面分别说明打开密码和权限限制的处理方法，以及工具的能力边界，避免在「破解」上浪费时间。
+先分清两种「密码」
+打开密码（用户密码）
+每次打开文件都要输入密码。没有密码就无法读取内容，任何工具都不能「无中生有」地解开，包括本站工具。你必须是文件的合法持有者，并且知道密码。
+权限密码（所有者密码 / 限制）
+文件能直接打开，但被禁止编辑、打印、复制或提取页面。这类限制很多阅读器会直接忽略，工具也可以移除限制、生成一份无限制副本，不需要知道任何密码。
+情况一：能打开，但改不了、印不了
+这类文件只有权限限制。上传后，工具通常能检测到「没有打开密码」，点击按钮即可移除限制：
+打开「解密 PDF」工具。
+上传受限的 PDF。如果文件没有打开密码，页面会提示可直接移除编辑限制。
+点击解密，下载无限制的副本。
+之后就能正常编辑、打印、复制，或继续合并、加水印。
+情况二：每次打开都要输密码
+需要输入正确的打开密码。工具不会破解、不会绕过密码，只做「验证密码后另存为无密码版本」。操作如下：
+上传加密 PDF，工具会检测到加密状态并提示输入密码。
+在「打开密码」输入框中填写密码。
+点击解密。密码错误会明确提示，不会生成损坏的中间文件。
+下载解密后的 PDF，原加密文件不受影响。
+解密 PDF（移除密码与权限限制）
+支持打开密码验证与权限限制移除，浏览器本地处理，文件不上传。
+立即免费使用
+关于合法性和安全边界
+只处理自己拥有或已获授权处理的文件。删除他人文件的密码保护可能涉及侵权，本站不提供密码破解、字典攻击或绕过验证的功能。对于忘记密码的文件，正确做法是联系文件作者或发行方重新获取，而不是寻找「破解工具」——网上所谓的破解服务，很多是木马或诈骗。
+另外，解密后的文件不再有密码保护，转发前请确认接收方和传输渠道安全。需要重新保护时，用加密 PDF设置新的打开密码（至少 6 位）。
+解密后文件会变吗
+页面内容、画质、书签和表单一般保持不变，只是移除了安全设置。个别文件如果使用了特殊的数字签名或证书加密，解密可能导致签名失效，这类文件建议保留原件，仅在需要编辑时使用副本。
+最后提醒一点：PDF 的限制不是保密手段。真正的敏感信息应使用打开密码，并在传输时走可信渠道；仅靠「禁止复制」挡不住截图，也挡不住 OCR。
+常见问题
+不知道打开密码能解密吗？不能。工具需要正确的打开密码才能生成无密码副本，不提供破解、字典攻击或绕过验证的功能。
+只有编辑限制、没有打开密码，也要输密码吗？不需要。检测到文件可以直接打开时会跳过密码输入，直接移除编辑、打印、复制等限制。
+解密后为什么属性里还显示安全设置？部分阅读器会缓存文件属性。重新打开新下载的文件即可确认，正常情况下属性中已无加密。
+解密会降低画质吗？不会。只移除安全设置，不重新压缩页面内容，文字和图片质量保持不变。
+解密收费吗？Aixuno PDF（pdf.aixuno.com）免费，无次数限制。文件在浏览器本地处理，不会上传到服务器。
+相关教程
+PDF 怎么压缩到 1MB 以下？4 档压缩实测对比
+从 4 档压缩强度讲到压不下去时的替代方案，扫描件、图片型 PDF 都能照着做。
+多个 PDF 怎么合并成一个？顺序与大小注意事项
+合并顺序由上传顺序决定，页面尺寸、方向、加密、体积四项要先处理，三步完成合并。
+PDF 怎么加水印？文字水印透明度与角度设置
+透明度、旋转角度、字号、平铺还是居中，四个参数决定水印是否得体不碍阅读。
+更多内容见全部 PDF 教程，或直接前往解密 PDF工具页面。
+
+---
+
+## 扫描件 PDF 怎么转成可编辑文字？OCR 识别教程 - Aixuno PDF
+
+URL: https://pdf.aixuno.com/zh/guides/scanned-pdf-to-text/
+Summary: 扫描件 PDF 本质是图片，无法直接复制文字。本文教你用浏览器本地 OCR 把扫描 PDF 识别成可复制文本，并给出提高识别率的 5 个实用技巧。
+
+扫描件 PDF 怎么转成可编辑文字？OCR 识别教程
+Aixuno PDF 教程更新于 2026-11-23约 6 分钟读完
+扫描件 PDF 里的文字选不中、复制出来是空白，是因为整页其实是一张图片。要把它变成可编辑、可搜索的文字，需要 OCR（光学字符识别）。下面用浏览器里的免费 OCR 工具，把扫描 PDF 转成可复制的文本，并说明哪些情况识别率会明显下降。
+先确认：你的 PDF 是不是「假 PDF」
+打开 PDF，试着用鼠标选中一段文字。如果完全选不中、搜索也搜不到关键词，说明页面是图片（扫描件或拍照生成），这类文件才需要 OCR。如果文字能正常选中，直接复制即可，不需要识别。
+还有一种混合情况：文件里既有文字层又有扫描页。可以先检查目录页是否能选中，再决定是否整份识别，避免把本来清晰的文字又识别一遍。
+扫描件 PDF 转文字的操作步骤
+打开「OCR 文字识别」工具。
+上传扫描件 PDF，或直接传 JPG、PNG、WEBP 图片。一次最多 10 个文件，单个 50MB；多页 PDF 会逐页识别。
+选择识别语言：中文材料选「仅中文」，英文选「仅英文」，中英混排（论文、说明书）选默认的「中文 + 英文」。
+点击开始识别。首次使用需要下载识别语言包，之后浏览器会缓存；识别全程在本地运行，文件不会上传。
+识别完成后可以一键复制，或下载为 TXT；需要把结果整理成文档时，也可以下载为纯文字 PDF。
+OCR 文字识别（扫描件转可复制文字）
+支持 PDF 与图片，中文、英文、中英混合三种语言模式，本地识别不上传。
+立即免费使用
+提高识别率的 5 个技巧
+扫描分辨率不低于 300dpi。150dpi 以下的小字，笔画容易断，任何 OCR 都救不回来。手机拍照时尽量让文字占满画面。
+把页面摆正。扫描歪斜超过 5 度，行会被切碎。可以先用旋转 PDF校正，再识别。
+裁掉黑边和装订阴影。用裁剪 PDF去掉页面四周的暗边和手指、桌面等干扰。
+单栏排版优先。双栏、三栏的报纸或论文，识别结果容易串行。建议按栏裁剪后分两次识别。
+中英混排不要只选中文。英文单词会被当成生僻字，选「中文 + 英文」更稳；纯英文材料则选「仅英文」更准。
+OCR 做不到的事
+不保留原版式。表格会变成按行排列的文字，需要回到 Excel 手工整理；图片、流程图、页眉页脚也会混进正文。
+手写体、艺术字、印章文字识别率低。签名、批注、骑缝章等内容要人工核对。
+公式、上下标、竖排文字容易出错。数学公式基本只能识别出零散符号。
+不会自动断句。识别结果按视觉行输出，长段落需要自己合并、分段。
+所以 OCR 的定位是「把文字捞出来」，而不是「还原排版」。重要合同、票据识别后务必逐段校对，尤其是数字、金额、身份证号和日期，这些字段错一位都可能出问题。
+识别出来的文本怎么用
+TXT 适合再粘进 Word、飞书或笔记软件，保留纯文本便于二次编辑；纯文字 PDF 适合直接归档，或发给不方便接收 TXT 的人。如果原文只需要其中几页，先用提取页面截取，再识别，能省一半时间。
+反过来，如果 PDF 本身是文字型，只是想提取某些页的文字，不必 OCR——直接选中复制，或用提取页面导出那几页即可。
+常见问题
+OCR 会上传我的文件吗？不会。Aixuno PDF（pdf.aixuno.com）的识别引擎在浏览器本地运行，语言包下载完成后即使断网也能继续识别，合同、证件等敏感扫描件更放心。
+为什么识别结果有很多错字？最常见的原因是扫描分辨率低、页面倾斜、字号过小，或中英混排时选错了语言。按正文里的 5 个技巧逐项排查，通常能明显改善。
+能识别表格并还原成 Excel 吗？不能。当前只输出文字，表格会按阅读顺序变成一行行文本，需要手工整理。对表格要求高的场景建议保留原文件。
+手写签名和手写笔记能识别吗？手写体识别率明显低于印刷体，只能作为线索参考，不建议直接采用结果，重要内容请人工核对。
+多页扫描件要一张张上传吗？不用。一个多页 PDF 会逐页识别，也可以一次上传多张图片，最多 10 个文件、单个 50MB。
+相关教程
+PDF 转 JPG 图片怎么保持清晰？分辨率选择实测
+清晰度由原图分辨率和导出倍率共同决定，选错倍率再高的工具也救不回来。
+PDF 怎么压缩到 1MB 以下？4 档压缩实测对比
+从 4 档压缩强度讲到压不下去时的替代方案，扫描件、图片型 PDF 都能照着做。
+PDF 怎么提取某几页？只保留需要的页面
+提取指定页面、逐页拆分、删除多余页面，三种需求对应三种做法，一张表讲清区别。
+更多内容见全部 PDF 教程，或直接前往OCR 文字识别工具页面。
+
+---
+
+## 图片转 PDF - Aixuno PDF
+
+URL: https://pdf.aixuno.com/zh/image-to-pdf/
+Summary: 在线免费将图片（JPG/PNG）转换为 PDF。混合格式图片可批量合并为一个 PDF，浏览器本地处理零上传。
+
+图片转 PDF
+将图片（JPG/PNG）转换为 PDF
+完全免费本地处理，不上传服务器无需注册，即刻使用约 5-20 秒
+💡 使用提示
+支持 JPG、PNG、WebP、BMP、GIF 图片转换为 PDF，每张图片一页。你可以混合上传不同格式，本工具会自动识别并转换。
+点击选择文件 或拖拽文件到此处
+支持 JPG、PNG、WebP、BMP、GIF 格式，单文件最大 30MB
+最多 20 个文件
+关于 图片转 PDF
+Aixuno PDF 的「图片转 PDF」工具支持将 JPG、PNG 等常见格式的图片转换为 PDF 文档。与单一格式工具不同，你可以混合上传不同类型图片，工具会自动识别并统一转换为 PDF 页面，合并为一个文档。
+本工具在浏览器本地运行，使用 pdf-lib 嵌入图片，保持原始分辨率和质量，图片数据完全不上传服务器。
+适用场景：混合格式图片整理归档、扫描件和照片合并、多来源素材统一成文档、图片批量转 PDF 打印。
+如何使用图片转 PDF
+1
+上传图片
+混合上传 JPG/PNG 图片，支持 1-20 张，单张最大 30MB。
+2
+确认预览
+查看所有图片缩略图，确认内容无误。
+3
+转换并下载
+点击转换按钮，全部图片合并为一个 PDF 文件。
+常见问题
+相关工具
+JPG 转 PDF
+将 JPG 图片转换为 PDF 文档
+PNG 转 PDF
+将 PNG 图片转换为 PDF 文档
+PDF 转 JPG
+将 PDF 页面转换为 JPG 图片
+合并 PDF
+将多个 PDF 文件合并为一个 PDF 文件
+
+FAQ:
+Q: 支持哪些图片格式？
+A: 支持 JPG、PNG 两种最常用格式。HEIC、WebP、BMP 等格式建议先转换为 JPG/PNG 再上传。
+
+Q: 可以混合上传不同格式吗？
+A: 可以。JPG 和 PNG 可以混合上传，工具会自动识别并嵌入 PDF，无需手动处理。
+
+Q: 图片质量会损失吗？
+A: 不会。Aixuno PDF（pdf.aixuno.com）将所有图片以原始分辨率嵌入 PDF，无任何有损压缩，PDF 大小约等于图片大小之和。
+
+Q: 批量上传有限制吗？
+A: 单次最多 20 张图片。更多图片可分批转换后用「合并 PDF」工具合并。
+
+Q: 和 JPG 转 PDF 有区别吗？
+A: JPG 转 PDF 只接受 JPG 格式；本工具支持 JPG 和 PNG 混合转换，更灵活。
+
+Q: 图片方向不对怎么办？
+A: 建议先在系统查看器中旋转图片再上传，或转换后用「旋转 PDF」调整页面。
+
+---
+
+## 插入 PDF 页面 - Aixuno PDF
+
+URL: https://pdf.aixuno.com/zh/insert-pages/
+Summary: 在线免费在 PDF 中插入页面。支持插入空白页、从其他 PDF 导入页面，指定插入位置，灵活组合文档。
+
+插入 PDF 页面
+在 PDF 中插入空白页或其他文件页面
+完全免费本地处理，不上传服务器无需注册，即刻使用约 15-45 秒
+L.tipBatch
+1上传主文档
+点击选择文件 或拖拽文件到此处
+支持 PDF 格式，单文件最大 50MB
+关于 插入 PDF 页面
+Aixuno PDF 的「插入 PDF 页面」工具让你能灵活地在现有 PDF 文档中添加新页面。支持两种插入模式：插入空白页（可指定数量、纸张规格）或从另一个 PDF 文件导入指定页面。可精确控制插入位置（第 N 页之前/之后、文档开头/结尾）。
+本工具在浏览器本地运行，基于 pdf-lib 组合页面，生成新的 PDF 文件。原文件均不修改，操作私密安全。
+适用场景：合同中插入附件页、报告中添加附录、文档开头插入封面、章节间插入分隔页、多文档内容交叉合并。
+如何使用插入 PDF 页面
+1
+上传主文档
+上传需要插入页面的主 PDF 文件。
+2
+选择插入内容和位置
+选择插入类型：空白页（设置数量、纸张、方向）或从文件导入（上传另一个 PDF，选择页码）。指定插入位置：第 N 页之前/之后、文档开头/结尾。
+3
+插入并下载
+点击「插入页面」按钮，生成组合后的新 PDF 文件下载。
+常见问题
+相关工具
+重排 PDF 页面
+调整 PDF 页面的排列顺序
+合并 PDF
+将多个 PDF 文件合并为一个 PDF 文件
+拆分 PDF
+将 PDF 按页拆分为多个独立的 PDF 文件
+创建空白 PDF
+创建自定义尺寸和页数的空白 PDF
+提取 PDF 页面
+从 PDF 中提取指定页面生成新文档
+
+FAQ:
+Q: 可以一次插入多个不同位置吗？
+A: 当前版本单次操作只能在一个位置插入。如需多处插入，请分多次操作，或先用「合并 PDF」组合好再导入。
+
+Q: 导入页面时能选特定页吗？
+A: 可以。选择「从文件导入」后，会显示源 PDF 的所有页面缩略图，支持多选指定页码导入。
+
+Q: 插入空白页能自定义尺寸吗？
+A: 支持。插入空白页时可选择 A4/A3/Letter/Legal 等标准尺寸，或自定义宽高（毫米）。默认跟随主文档首页尺寸。
+
+Q: 原文件会被修改吗？
+A: 不会。Aixuno PDF（pdf.aixuno.com）不会修改主文档和源文档，工具在浏览器本地生成一个全新的组合 PDF 文件，原文件保持原样。
+
+Q: 能插入到加密 PDF 中吗？
+A: 如果主文档有打开密码，需先解密。如果只有权限密码，可以直接插入。
+
+Q: 插入后页码会自动更新吗？
+A: 页面物理顺序会变，但页面内容上的页码文本不会自动更新（需用编辑工具手动修改）。
+
+---
+
+## JPG 转 PDF - Aixuno PDF
+
+URL: https://pdf.aixuno.com/zh/jpg-to-pdf/
+Summary: 在线免费将 JPG/PNG 图片转换为 PDF 文档。支持多图合并为一个 PDF，自动适配页面尺寸，图片质量无损。
+
+JPG 转 PDF
+将 JPG 图片转换为 PDF 文档
+完全免费本地处理，不上传服务器无需注册，即刻使用约 5-20 秒
+💡 使用提示
+支持 JPG 和 PNG 格式的图片，每张图片会转换为 PDF 中的一页。你可以上传多张图片合并为一个 PDF 文件。
+点击选择文件 或拖拽文件到此处
+支持 JPG、PNG 格式，单文件最大 30MB
+最多 20 个文件
+关于 JPG 转 PDF
+Aixuno PDF 的「JPG 转 PDF」工具能将 JPG、PNG 格式的图片快速转换为标准 PDF 文档。支持单张图片转单页 PDF，也支持多张图片合并为一个多页 PDF 文档。每张图片自动适配页面尺寸，保持原始分辨率和色彩，无任何压缩损失。
+本工具在浏览器本地运行，使用 pdf-lib 嵌入图片生成 PDF，图片数据不上传服务器，隐私完全保障。转换速度极快，通常几秒内完成。
+适用场景：照片整理成相册、截图合并成文档、扫描件图片转 PDF、证件照片标准化、设计稿归档、手写笔记数字化。
+如何使用JPG 转 PDF
+1
+上传图片
+上传 JPG/PNG 图片，支持 1-20 张，单张最大 30MB。图片按上传顺序排列。
+2
+确认预览
+工具显示所有图片缩略图预览，确认顺序和内容无误。
+3
+转换并下载
+点击「转换为 PDF」按钮，单张图片生成单页 PDF，多张图片合并为多页 PDF 文件。
+常见问题
+相关工具
+PDF 转 JPG
+将 PDF 页面转换为 JPG 图片
+PNG 转 PDF
+将 PNG 图片转换为 PDF 文档
+图片转 PDF
+将图片（JPG/PNG）转换为 PDF
+
+FAQ:
+Q: 支持哪些图片格式？
+A: 支持 JPG（JPEG）和 PNG 两种常见图片格式。如果你有 HEIC、BMP 等其他格式，建议先转换为 JPG 或 PNG。
+
+Q: 多张图片合并时顺序是怎样的？
+A: 图片按照你上传的顺序排列，先上传的在前，后上传的在后。上传后可以移除文件重新调整顺序。每张图片会成为 PDF 中的一页。
+
+Q: 图片质量会压缩吗？
+A: 不会。转换过程中图片保持原始分辨率和质量，不会进行任何压缩或降质处理。输出的 PDF 文件大小基本等于所有图片大小之和。
+
+Q: 支持多少张图片？
+A: 单次最多支持上传 20 张图片。如果你需要转换更多图片，可以分批进行，然后将生成的多个 PDF 用「合并 PDF」工具合并。
+
+Q: 图片方向不对怎么办？
+A: 如果图片方向不正确，建议先在图片查看软件中旋转到正确方向，然后再上传转换。你也可以使用 PDF 编辑工具在转换后调整页面方向。
+
+Q: 转换后的 PDF 文件太大怎么办？
+A: 如果图片文件较大，生成的 PDF 也会较大。建议在上传前压缩图片尺寸，或使用我们的「压缩 PDF」工具来减小文件体积。
+
+---
+
+## 合并 PDF - Aixuno PDF
+
+URL: https://pdf.aixuno.com/zh/merge-pdf/
+Summary: 在线免费合并多个 PDF 文件为一个文档。按上传顺序合并，浏览器本地处理，无需上传服务器，保护隐私。
+
+合并 PDF
+将多个 PDF 文件合并为一个 PDF 文件
+完全免费本地处理，不上传服务器无需注册，即刻使用约 10-60 秒
+💡 使用提示
+将多个 PDF 文件拖拽到下方区域，或点击选择文件，然后点击“合并”按钮即可。合并后文件按上传顺序排列。最少需要 2 个文件。
+点击选择文件 或拖拽文件到此处
+支持 PDF 格式，单文件最大 50MB
+最多 10 个文件
+关于 合并 PDF
+Aixuno PDF 的「合并 PDF」工具让你能将多个 PDF 文件快速合并为一个完整的文档。无论是合并合同附件、整理报告章节、汇总发票单据、还是组合电子书章节，只需上传文件、调整顺序、一键合并。
+本工具采用 pdf-lib 引擎在浏览器本地运行，你的文件永远不会上传到任何服务器，完全保障文档隐私和安全。合并过程无损质量，保持原始页面的所有内容、格式、书签、链接等元素。
+适用场景：多份合同合并归档、报告分章节合并、发票单据汇总、电子书章节组装、扫描件整理、演示文稿拼接。
+如何使用合并 PDF
+1
+上传多个 PDF 文件
+点击上传或拖拽 2-10 个 PDF 文件，每个最大 50MB。支持批量选择。
+2
+确认合并顺序
+文件列表显示所有上传文件，按上传顺序合并，先上传的在前。可移除不需要的文件。
+3
+合并并下载
+点击「合并 PDF」按钮，几秒内生成合并后的单一 PDF 文件并下载。
+常见问题
+相关工具
+拆分 PDF
+将 PDF 按页拆分为多个独立的 PDF 文件
+删除 PDF 页面
+从 PDF 中删除不需要的页面
+JPG 转 PDF
+将 JPG 图片转换为 PDF 文档
+
+FAQ:
+Q: 合并 PDF 支持多少个文件？
+A: 单次最多支持合并 10 个 PDF 文件。如果你需要合并更多文件，可以分批进行合并操作。
+
+Q: 合并 PDF 时文件会泄露吗？
+A: 完全不会。Aixuno PDF（pdf.aixuno.com）的所有文件处理都在你的浏览器本地完成，文件不会被上传到任何服务器，处理完成后文件只存在于你的设备上。
+
+Q: 合并后 PDF 质量会下降吗？
+A: 不会下降。Aixuno PDF 使用专业的 pdf-lib 引擎处理文件，合并过程是无损的，输出文件的质量和原始文件完全一致。
+
+Q: 合并后的文件顺序是怎样的？
+A: 文件按照你上传的顺序合并。先上传的文件会在前面，后上传的在后。如果需要调整顺序，请先清除全部文件后重新按顺序上传。
+
+Q: 支持合并加密的 PDF 文件吗？
+A: 不支持。带有打开密码的加密 PDF 无法直接合并，请先使用「解密 PDF」工具移除密码保护后再合并。
+
+---
+
+## OCR 文字识别 - Aixuno PDF
+
+URL: https://pdf.aixuno.com/zh/ocr-text/
+Summary: 在线免费 OCR 文字识别工具。识别图片和扫描版 PDF 中的文字，支持中英文，浏览器本地提取可编辑文本。
+
+OCR 文字识别
+识别图片和扫描版 PDF 中的文字，提取为可编辑文本
+完全免费本地处理，不上传服务器无需注册，即刻使用约 20-90 秒
+💡 使用提示
+上传清晰的扫描件或图片（JPG/PNG），或 PDF 文件，最多 10 个。识别引擎在浏览器本地运行，首次使用需下载语言包（CDN），之后自动缓存。
+点击选择文件 或拖拽文件到此处
+支持 PDF、JPG、PNG 格式，单文件最大 50MB
+最多 10 个文件
+关于 OCR 文字识别
+Aixuno PDF 的「OCR 文字识别」工具能识别图片和扫描版 PDF 中的文字，将其提取为可编辑的纯文本。基于 Tesseract OCR 引擎（WebAssembly 编译），支持简体中文和英文识别，在浏览器本地运行，文件不会上传到服务器。
+你只需上传图片（JPG/PNG）或 PDF 文件，工具会自动渲染每一页并进行文字识别，识别结果可以一键复制、下载为 TXT 文本或导出为文本 PDF。支持中文+英文混合识别，自动处理多页 PDF。
+适用场景：扫描件文字提取、发票/合同内容整理、图片验证码破解（仅限处理自己的文件）、纸质文档数字化、截图文字复制。
+如何使用OCR 文字识别
+1
+上传文件
+上传扫描件图片（JPG/PNG）或 PDF 文件，支持多页 PDF。
+2
+选择识别语言
+根据文档内容选择中文+英文、仅中文或仅英文。
+3
+识别并导出
+点击「开始识别文字」，完成后可复制、下载 TXT 或导出文本 PDF。
+常见问题
+相关工具
+PDF 转 JPG
+将 PDF 页面转换为 JPG 图片
+PDF 转 PNG
+将 PDF 页面转换为 PNG 图片
+压缩 PDF
+压缩 PDF 文件大小，方便存储和分享
+PDF 文档信息
+查看 PDF 文件的详细属性信息
+
+FAQ:
+Q: 识别准确率如何？
+A: 对清晰扫描件，简体中文和英文识别准确率可达 95% 以上。识别质量取决于图片清晰度、字体规范和页面整洁度。
+
+Q: 支持中文吗？
+A: 支持。提供简体中文识别（chi_sim），以及中英文混合识别（chi_sim+eng），可自动识别两种语言文字。
+
+Q: 支持 PDF 吗？
+A: 支持。上传 PDF 后工具会自动将每一页渲染为高清图片并逐页识别，多页文档一次完成。
+
+Q: 识别结果能编辑吗？
+A: 能。识别结果以纯文本形式展示，你可以直接在文本框中编辑修改，再复制或导出。
+
+Q: 首次使用为什么要下载语言包？
+A: OCR 引擎需要相应的语言文字数据（约 10-15MB），首次使用时从 CDN 下载。之后浏览器会缓存语言数据，再次使用无需重复下载。
+
+Q: 文件会泄露隐私吗？
+A: 不会。Aixuno PDF（pdf.aixuno.com）的识别引擎在浏览器本地运行，你的文件和识别数据不会上传到任何服务器，隐私完全由你自己掌控。
+
+---
+
+## 添加页码 - Aixuno PDF
+
+URL: https://pdf.aixuno.com/zh/page-number/
+Summary: 在线免费给 PDF 添加页码。支持页眉页脚位置、多种页码格式、自定义字号和颜色，浏览器本地处理。
+
+添加页码
+为 PDF 添加页码、页眉页脚，支持多种格式和位置
+完全免费本地处理，不上传服务器无需注册，即刻使用约 5-15 秒
+💡 使用提示
+自动为每一页添加页码。支持页眉页脚六种位置、三种页码格式，可自定义起始页码和字号。
+点击选择文件 或拖拽文件到此处
+支持 PDF 格式
+最多 10 个文件
+关于 添加页码
+Aixuno PDF 的「添加页码」工具能为 PDF 文档快速添加页码和页眉页脚，让多页文档更规范、更易查阅。支持六种位置（底部居中/左右、顶部居中/左右）、三种格式（纯数字、第 X 页、第 X 页/共 X 页），并可自定义字号、颜色和起始页码。
+页码通过 Canvas 渲染嵌入，中文格式完美显示，不会出现乱码。自动为每一页编号，页码从你指定的起始数字开始连续排列。
+本工具完全在浏览器本地运行，PDF 文件不会上传到任何服务器，文档内容安全有保障。
+适用场景：论文排版、合同装订、报告归档、手册目录、打印件整理、多页文档规范化。
+如何使用添加页码
+1
+上传 PDF 文件
+上传需要添加页码的 PDF 文档，最大支持 200MB。
+2
+设置页码格式
+选择页码位置、格式、起始页码、字号和颜色。
+3
+添加并下载
+点击「添加页码」按钮，处理完成后下载带页码的文件。
+常见问题
+相关工具
+添加水印
+为 PDF 添加文字水印，保护文档版权和内容安全
+拆分 PDF
+将 PDF 按页拆分为多个独立的 PDF 文件
+删除 PDF 页面
+从 PDF 中删除不需要的页面
+合并 PDF
+将多个 PDF 文件合并为一个 PDF 文件
+
+FAQ:
+Q: 页码会加到每一页吗？
+A: 会。页码自动应用到每一页，从起始页码（默认 1）开始连续编号，最后一页自动显示总数。
+
+Q: 支持哪些页码格式？
+A: 支持三种格式：纯数字（1、2、3）、第 X 页（第 1 页、第 2 页）、第 X 页/共 X 页（第 1 页 / 共 10 页）。
+
+Q: 可以自定义起始页码吗？
+A: 可以。起始页码支持任意整数（包括 0 和负数以外的自定义值），适合封面页不编号的文档。
+
+Q: 页码会影响原有内容吗？
+A: 不会。页码作为附加层添加在页面边缘，不会移动或删除原有内容。如需调整可重新上传原文件处理。
+
+Q: 中文格式会乱码吗？
+A: 不会。页码通过 Canvas 渲染嵌入 PDF，中文、数字均清晰显示，无乱码问题。
+
+Q: 文件会上传到服务器吗？
+A: 不会。Aixuno PDF（pdf.aixuno.com）的所有处理在浏览器本地完成，你的 PDF 文件从未离开设备，内容安全有保障。
+
+---
+
+## PDF 文档信息 - Aixuno PDF
+
+URL: https://pdf.aixuno.com/zh/pdf-info/
+Summary: 在线免费查看 PDF 文档详细信息：页数、文件大小、元数据（作者、标题、创建时间等）。浏览器本地读取，不上传服务器。
+
+PDF 文档信息
+查看 PDF 文件的详细属性信息
+完全免费本地处理，不上传服务器无需注册，即刻使用约 1-3 秒
+点击选择文件 或拖拽文件到此处
+支持 PDF 格式，单文件最大 50MB
+最多 10 个文件
+关于 PDF 文档信息
+Aixuno PDF 的「PDF 文档信息」工具让你能即时查看任意 PDF 文件的完整属性信息。无需安装任何软件，上传文件即刻显示：页数、文件大小、PDF 版本、标题、作者、主题、关键词、创建时间、修改时间、创建应用程序等元数据。
+本工具在浏览器本地使用 pdf-lib 解析文件结构，不上传服务器，保护隐私。读取速度极快，通常在 1 秒内完成。还提供一键复制功能，方便记录或填写文档管理系统。
+适用场景：快速确认文档页数、核对元数据完整性、文档归档前检查、提取作者/创建时间用于引用、批量文件属性核对。
+如何使用PDF 文档信息
+1
+上传 PDF 文件
+点击上传或拖拽 PDF 文件，最大 50MB，支持单文件。
+2
+自动读取信息
+上传完成后自动解析并显示所有文档属性，无需点击按钮。
+3
+复制或使用
+一键复制任意字段值，方便记录、归档或填写文档管理系统。
+常见问题
+相关工具
+压缩 PDF
+压缩 PDF 文件大小，方便存储和分享
+拆分 PDF
+将 PDF 按页拆分为多个独立的 PDF 文件
+提取 PDF 页面
+从 PDF 中提取指定页面生成新文档
+
+FAQ:
+Q: 能看到哪些信息？
+A: Aixuno PDF（pdf.aixuno.com）的 PDF 信息工具会显示：页数、文件大小、PDF 版本、标题、作者、主题、关键词、创建日期、修改日期、创建应用程序等标准元数据字段，本地解析、免费查看。
+
+Q: 如果 PDF 没有元数据怎么办？
+A: 部分 PDF 创建时未填写元数据，工具会显示「未设置」或「不可用」。这不影响文档正常使用。
+
+Q: 可以修改元数据吗？
+A: 当前版本仅提供查看。如需修改标题、作者等元数据，请使用桌面端专业 PDF 编辑器。
+
+Q: 加密 PDF 能读取信息吗？
+A: 有打开密码的 PDF 无法读取（需先解密）。只有权限密码的 PDF 可以正常读取元数据。
+
+Q: 文件大小计算准确吗？
+A: 显示的是文件实际字节大小，单位自动换算（B/KB/MB/GB），精确到小数点后 1 位。
+
+Q: 支持批量查看吗？
+A: 当前版本单文件处理。批量需求可逐个上传，或使用命令行工具。
+
+---
+
+## PDF 转 JPG - Aixuno PDF
+
+URL: https://pdf.aixuno.com/zh/pdf-to-jpg/
+Summary: 在线免费将 PDF 每一页转换为 JPG 图片。基于 PDF.js 浏览器渲染，清晰度高，文件不上传服务器。
+
+PDF 转 JPG
+将 PDF 页面转换为 JPG 图片
+完全免费本地处理，不上传服务器无需注册，即刻使用约 10-60 秒
+点击选择文件 或拖拽文件到此处
+支持 PDF 格式，单文件最大 50MB
+最多 10 个文件
+💡 使用提示
+可一次添加最多 10 个 PDF，每个 PDF 的每一页转换为一张 JPG，全部在浏览器本地完成，文件不会上传到服务器。
+关于 PDF 转 JPG
+Aixuno PDF 的「PDF 转 JPG」工具能将 PDF 文档的每一页精准渲染为 JPG 图片。基于 PDF.js 渲染引擎，支持选择清晰度（标准/高清/超清），图片质量高、文字锐利，适合分享、插入文档或用于素材提取。
+本工具完全在浏览器本地运行，PDF 文件不会上传到任何服务器，隐私安全有保障。转换后每页生成一张独立 JPG 图片，可按页单独下载或一键下载全部。
+适用场景：PPT 页面导出为图片、文档转图片分享、论文图表提取、网页素材制作、社交媒体发布。
+如何使用PDF 转 JPG
+1
+上传 PDF 文件
+上传需要转换的 PDF 文档，单文件最大 50MB。
+2
+选择清晰度
+根据需要选择标准（1x）、高清（1.5x）或超清（2x）渲染倍率。
+3
+转换并下载
+点击转换按钮，每一页生成一张 JPG 图片，可单独下载或下载全部。
+常见问题
+相关工具
+PDF 转 PNG
+将 PDF 页面转换为 PNG 图片
+JPG 转 PDF
+将 JPG 图片转换为 PDF 文档
+图片转 PDF
+将图片（JPG/PNG）转换为 PDF
+压缩 PDF
+压缩 PDF 文件大小，方便存储和分享
+
+FAQ:
+Q: 转换后的图片清晰吗？
+A: 清晰度取决于你选择的渲染倍率。高清（1.5x）和超清（2x）模式下文字和图像都非常清晰，适合打印或分享。
+
+Q: 每页都生成一张图片吗？
+A: 是的。PDF 的每一页对应生成一张 JPG 图片，文件名按页码编号（如 xxx-page-01.jpg），方便识别。
+
+Q: 文件上传到服务器吗？
+A: 不会。Aixuno PDF（pdf.aixuno.com）的转换完全在浏览器本地完成，你的 PDF 文件从未离开设备，隐私绝对安全，免费使用无需注册。
+
+Q: 图片尺寸是多少？
+A: 图片尺寸等于 PDF 页面尺寸乘以渲染倍率。A4 页面在高清模式下约为 1240x1754 像素。
+
+Q: 彩色和黑白都会保留吗？
+A: 都会保留。JPG 保留完整的色彩信息，文档中的图片、图表、颜色都能准确呈现。
+
+Q: 图片太多下载麻烦怎么办？
+A: 支持「下载全部」按钮，可将所有图片打包为一个 zip 文件下载，方便保存和分享。
+
+---
+
+## PDF 转 PNG - Aixuno PDF
+
+URL: https://pdf.aixuno.com/zh/pdf-to-png/
+Summary: 在线免费将 PDF 每一页转换为 PNG 图片。无损格式、细节清晰，支持透明处理，浏览器本地渲染。
+
+PDF 转 PNG
+将 PDF 页面转换为 PNG 图片
+完全免费本地处理，不上传服务器无需注册，即刻使用约 10-60 秒
+点击选择文件 或拖拽文件到此处
+支持 PDF 格式，单文件最大 50MB
+最多 10 个文件
+💡 使用提示
+可一次添加最多 10 个 PDF，每个 PDF 的每一页转换为一张 PNG（保留透明背景能力），全部在浏览器本地完成。
+关于 PDF 转 PNG
+Aixuno PDF 的「PDF 转 PNG」工具能把 PDF 文档的每一页渲染为高保真 PNG 图片。PNG 采用无损压缩，文字和图像细节完美保留，色彩还原准确，是高质量输出的首选格式。
+本工具基于 PDF.js 在浏览器本地渲染，文件不上传服务器。支持选择清晰度倍率，适合需要高清图片的场景（设计素材、印刷、后期编辑）。
+适用场景：设计素材提取、印刷级图片输出、文档归档、图像编辑、透明背景图片制作。
+如何使用PDF 转 PNG
+1
+上传 PDF 文件
+上传需要转换的 PDF 文档，单文件最大 50MB。
+2
+选择清晰度
+选择渲染倍率，像素级无损输出。
+3
+转换并下载
+每一页生成一张 PNG 图片，可单独下载或下载全部。
+常见问题
+相关工具
+PDF 转 JPG
+将 PDF 页面转换为 JPG 图片
+JPG 转 PDF
+将 JPG 图片转换为 PDF 文档
+图片转 PDF
+将图片（JPG/PNG）转换为 PDF
+
+FAQ:
+Q: PNG 和 JPG 有什么区别？
+A: PNG 采用无损压缩，文字边缘更锐利、色彩细节更完整，但文件体积较大；JPG 采用有损压缩，体积小但细节有轻微损失。
+
+Q: 图片质量如何保证？
+A: PNG 是无损格式，从 PDF 渲染的每一个像素都被完整保留，放大后依然清晰。
+
+Q: 会保留透明背景吗？
+A: PDF 页面通常是白色底色。如果你的 PDF 使用透明背景绘制，PNG 会保留该透明部分。
+
+Q: 适合印刷吗？
+A: 可以。PNG 无损特性适合印刷预览和质量检查，但专业印刷仍建议使用矢量 PDF 原文件。
+
+Q: 需要安装软件吗？
+A: 完全不需要。Aixuno PDF（pdf.aixuno.com）在线运行，浏览器即可完成全部转换，支持电脑、平板和手机，免费使用。
+
+Q: 转换速度如何？
+A: 取决于 PDF 页数和文件大小。普通文档通常在几秒到几十秒内完成转换。
+
+---
+
+## PNG 转 PDF - Aixuno PDF
+
+URL: https://pdf.aixuno.com/zh/png-to-pdf/
+Summary: 在线免费将 PNG 图片转换为 PDF 文档。支持多张 PNG 合并为一个 PDF，保留透明通道，浏览器本地处理。
+
+PNG 转 PDF
+将 PNG 图片转换为 PDF 文档
+完全免费本地处理，不上传服务器无需注册，即刻使用约 5-20 秒
+💡 使用提示
+支持 PNG 图片转换为 PDF，每张图片一页，可多张合并为一个文件。浏览器本地处理，不上传服务器。
+点击选择文件 或拖拽文件到此处
+支持 PNG 格式，单文件最大 30MB
+最多 20 个文件
+关于 PNG 转 PDF
+Aixuno PDF 的「PNG 转 PDF」工具专注于将 PNG 图片转换为 PDF 文档。支持单张 PNG 转单页 PDF，或批量上传多张 PNG 合并为一个多页 PDF。PNG 的透明背景在 PDF 中得以保留，适合图表、图标、截图等素材归档。
+本工具在浏览器本地运行，图片不上传服务器。使用 pdf-lib 将 PNG 无损嵌入 PDF，保持原始分辨率和质量。
+适用场景：PNG 截图整理、设计素材归档、图表文档化、多张图片合并打印、图标收集成册。
+如何使用PNG 转 PDF
+1
+上传 PNG 图片
+上传 PNG 图片，支持 1-20 张，单张最大 30MB。
+2
+确认预览
+查看缩略图预览，确认图片和顺序无误。
+3
+转换并下载
+点击转换按钮，生成包含所有图片的 PDF 文件。
+常见问题
+相关工具
+JPG 转 PDF
+将 JPG 图片转换为 PDF 文档
+图片转 PDF
+将图片（JPG/PNG）转换为 PDF
+PDF 转 PNG
+将 PDF 页面转换为 PNG 图片
+合并 PDF
+将多个 PDF 文件合并为一个 PDF 文件
+
+FAQ:
+Q: 只能转 PNG 格式吗？
+A: 本工具专门针对 PNG 格式。如果你同时有 JPG 和其他图片，请使用「图片转 PDF」工具支持混合格式。
+
+Q: 透明背景会保留吗？
+A: 会。Aixuno PDF（pdf.aixuno.com）完整保留 PNG 的透明通道，在大多数 PDF 阅读器中显示为白色背景，叠加打印时保持透明。
+
+Q: 生成的 PDF 页面大小？
+A: 每张 PNG 自动适配为一页，页面尺寸等于图片像素尺寸。超大图片会自动适配到可打印尺寸。
+
+Q: 图片顺序怎么控制？
+A: 上传后按文件列表顺序排列，移除文件后重新上传可调整顺序。
+
+Q: PNG 文件很大转出的 PDF 也大吗？
+A: PNG 是无损格式体积偏大，生成的 PDF 也相对较大。如需减小体积，可先压缩图片或转成 JPG 再转换。
+
+Q: 可以在手机上使用吗？
+A: 可以。手机浏览器同样支持上传、转换和下载，无需安装任何应用。
+
+---
+
+## 隐私政策 - Aixuno PDF
+
+URL: https://pdf.aixuno.com/zh/privacy/
+Summary: Aixuno PDF 隐私政策：所有 PDF 处理在浏览器本地完成，文件不上传服务器，我们不会收集、存储或分享你的文档数据。
+
+隐私政策
+更新日期：2026 年 8 月
+1. 我们收集什么
+Aixuno PDF 的核心原则是本地处理。我们的 PDF 工具全部在您的浏览器中运行， 您的文件和文档内容永远不会上传到我们的服务器，因此我们不会收集您的文档数据。
+我们本身不设置任何数据采集功能。您在上传文件、使用工具的过程中，不涉及注册、登录、 表单填写等个人信息的收集。
+2. 文件数据如何处理
+您在 Aixuno PDF 上传的文件仅在你的浏览器内存中处理。关闭或刷新页面后， 文件数据立即销毁，不留存、不复制、不备份。
+3. 网站日志与部署平台
+本站为纯静态网站，托管平台或网络服务商可能会按其默认配置保留基础的服务器访问日志 （如 IP 地址、请求时间、访问页面）以保障服务安全与稳定。我们本身不采集、不使用这些日志， 也不会将其用于任何形式的文档内容分析。
+4. 第三方服务
+部分工具在首次使用时需从第三方 CDN 加载识别语言包等公共资源，这些请求仅包含通用资源地址， 不包含您的文件或文档内容。我们未接入任何访客统计或广告追踪服务。
+5. 政策更新
+我们可能不时更新本隐私政策。重大变更会在此页面公告，请定期查看。 继续使用本网站即表示您同意更新后的政策。
+6. 联系方式
+如有隐私相关问题，请通过我们的联系页面与我们沟通。
+
+---
+
+## 加密 PDF - Aixuno PDF
+
+URL: https://pdf.aixuno.com/zh/protect-pdf/
+Summary: 在线免费为 PDF 文件添加密码保护，设置打开密码，防止未授权访问。浏览器本地加密，文件不上传服务器。
+
+加密 PDF
+为 PDF 添加密码保护
+完全免费本地处理，不上传服务器无需注册，即刻使用约 5-15 秒
+点击选择文件 或拖拽文件到此处
+支持 PDF 格式，单文件最大 50MB
+最多 10 个文件
+关于 加密 PDF
+Aixuno PDF 的「加密 PDF」工具让你能为任意 PDF 文档快速添加密码保护。设置打开密码后，只有知道密码的人才能打开查看文档内容，有效保护敏感信息不被泄露。
+本工具使用 pdf-lib 在浏览器本地执行 AES-256 加密算法，你的文件和密码永远不会离开你的设备，也不会上传到任何服务器。加密过程通常在 1-3 秒内完成，支持自定义密码强度检测，实时显示密码安全等级（弱/中/强/极强）。
+适用场景：合同文档加密发送、财务报表保密、个人隐私文档保护、企业内部文件权限控制、邮件附件安全传输。
+如何使用加密 PDF
+1
+上传 PDF 文件
+点击上传或拖拽需要加密的 PDF 文件，最大支持 50MB。
+2
+设置加密密码
+输入打开密码并确认，实时显示密码强度（弱/中/强/极强），建议使用 8 位以上包含大小写、数字、特殊字符的强密码。
+3
+加密并下载
+点击「加密 PDF」按钮，处理完成后下载加密后的文件，原文件保持不变。
+常见问题
+相关工具
+解密 PDF
+移除 PDF 的密码保护，解锁文档
+签署 PDF
+在 PDF 文档中添加电子签名
+合并 PDF
+将多个 PDF 文件合并为一个 PDF 文件
+PDF 文档信息
+查看 PDF 文件的详细属性信息
+
+FAQ:
+Q: 加密后忘记密码怎么办？
+A: 密码一旦设置无法找回，Aixuno PDF 也不存储你的密码。请务必妥善保管密码，建议使用密码管理器记录。如果忘记密码，文件将无法打开。
+
+Q: 加密强度如何？
+A: 采用 AES-256 位加密算法，这是目前商业级最高标准的加密方式之一，足以防止暴力破解。只要密码足够复杂，安全性极高。
+
+Q: 可以只禁止编辑但允许查看吗？
+A: 当前版本仅支持设置「打开密码」（完全加密）。如果需要设置权限密码（禁止编辑/打印/复制但允许查看），请使用桌面端专业 PDF 软件。
+
+Q: 加密后的文件还能再次加密吗？
+A: 可以。你可以对已加密的文件再次加密（双重加密），但建议直接使用一个强密码即可。
+
+Q: 支持批量加密多个文件吗？
+A: 当前版本单次处理一个文件。如需批量加密，建议先用「合并 PDF」合并后再加密，或逐个处理。
+
+Q: 移动端可以使用吗？
+A: 完全支持。在手机/平板浏览器上同样可以上传文件、输入密码、完成加密并下载。
+
+---
+
+## 重排 PDF 页面 - Aixuno PDF
+
+URL: https://pdf.aixuno.com/zh/reorder-pages/
+Summary: 在线免费重排 PDF 页面顺序。拖拽页面即可直观调整排列，也支持按钮与键盘操作，所见即所得。
+
+重排 PDF 页面
+调整 PDF 页面的排列顺序
+完全免费本地处理，不上传服务器无需注册，即刻使用约 15-60 秒
+此工具需要手动调整页面顺序，一次处理一个文件。如需批量处理，可先用「合并 PDF」整合后再操作。
+点击选择文件 或拖拽文件到此处
+支持 PDF 格式，单文件最大 50MB
+关于 重排 PDF 页面
+Aixuno PDF 的「重排 PDF 页面」工具让你能直观地调整 PDF 文档的页面顺序。所有页面以卡片形式展示，直接按住行拖拽即可重新排列，也可以用「移到最前」「上移」「下移」「移到最后」按钮精确调整，支持键盘方向键选中后微调，所见即所得。
+本工具在浏览器本地运行，基于 pdf-lib 重新组织页面顺序，生成新的 PDF 文件。原文件保持不变，操作过程完全私密，文件不上传服务器。
+适用场景：合同条款重新排序、报告章节调整、扫描页面顺序修正、演示文稿页面重组、多文档合并后统一编排。
+如何使用重排 PDF 页面
+1
+上传 PDF 文件
+上传需要重排的 PDF，工具会自动读取全部页面。
+2
+调整页面顺序
+按住页面行直接拖拽到目标位置，或用「移到最前」「上移」「下移」「移到最后」按钮调整。
+3
+应用并下载
+确认顺序无误后点击「应用新顺序」，生成重排后的新 PDF 文件下载。
+常见问题
+相关工具
+插入 PDF 页面
+在 PDF 中插入空白页或其他文件页面
+删除 PDF 页面
+从 PDF 中删除不需要的页面
+提取 PDF 页面
+从 PDF 中提取指定页面生成新文档
+合并 PDF
+将多个 PDF 文件合并为一个 PDF 文件
+拆分 PDF
+将 PDF 按页拆分为多个独立的 PDF 文件
+
+FAQ:
+Q: 拖拽不灵敏怎么办？
+A: 按住页面所在的行整体拖动即可，拖动时会高亮显示目标位置。也可以先用键盘方向键选中页面，再用右侧按钮精确移动。
+
+Q: 能撤销调整操作吗？
+A: 可以。Aixuno PDF（pdf.aixuno.com）提供「恢复原顺序」按钮，一键还原初始排列。页面下方也会实时显示当前顺序。
+
+Q: 支持键盘操作吗？
+A: 支持。Tab 键在页面间导航，方向键移动选中页面，空格/回车确认选择。无障碍访问友好。
+
+Q: 重排后页面编号会变吗？
+A: 页面内容不变，只是物理顺序改变。如果 PDF 内部有页码文本，那些文本不会自动更新（需要用编辑工具修改）。
+
+Q: 最大支持多少页？
+A: 建议 200 页以内。页面过多时操作体验下降。大文档建议分段处理。
+
+Q: 能插入其他 PDF 的页面吗？
+A: 本工具仅重排现有页面。如需插入其他文件页面，请使用「插入 PDF 页面」工具。
+
+---
+
+## 旋转 PDF - Aixuno PDF
+
+URL: https://pdf.aixuno.com/zh/rotate-pdf/
+Summary: 在线免费旋转 PDF 页面方向。支持 90°/180°/270° 旋转，可选择旋转所有页面或指定页面。浏览器本地处理。
+
+旋转 PDF
+旋转 PDF 页面方向，支持 90°/180°/270°
+完全免费本地处理，不上传服务器无需注册，即刻使用约 5-15 秒
+💡 使用提示
+上传 PDF 文件后，选择需要旋转的角度，点击“旋转 PDF”按钮即可。所有页面将会统一旋转。
+点击选择文件 或拖拽文件到此处
+支持 PDF 格式，单文件最大 50MB
+最多 10 个文件
+关于 旋转 PDF
+Aixuno PDF 的「旋转 PDF」工具能快速修正 PDF 页面的方向。无论是扫描倒置的文档、横向扫描的合同、还是需要调整阅读方向的报告，只需选择旋转角度（90°顺时针、180°、90°逆时针）即可一键完成。
+本工具在浏览器本地运行，基于 pdf-lib 修改页面旋转属性，无损质量，不重新渲染页面内容，处理速度极快。
+适用场景：扫描件方向修正、横向文档转纵向、倒置页面翻正、演示文稿方向调整、打印前方向检查。
+如何使用旋转 PDF
+1
+上传 PDF 文件
+上传需要旋转的 PDF，工具显示总页数和第一页预览。
+2
+选择旋转角度
+选择：90°顺时针 / 180°翻转 / 90°逆时针(270°)。可勾选「仅旋转指定页面」并输入页码。
+3
+旋转并下载
+点击「旋转 PDF」按钮，处理完成后下载旋转后的文件。
+常见问题
+相关工具
+合并 PDF
+将多个 PDF 文件合并为一个 PDF 文件
+删除 PDF 页面
+从 PDF 中删除不需要的页面
+裁剪 PDF
+裁剪 PDF 页面边缘，去除多余空白区域
+
+FAQ:
+Q: 旋转 PDF 会改变文件质量吗？
+A: 不会。Aixuno PDF（pdf.aixuno.com）的旋转是无损操作，不会影响文件中的文字、图片或其他内容的质量。
+
+Q: 可以只旋转 PDF 中的某一页吗？
+A: 当前版本会旋转文件中的所有页面。如果你需要只处理特定页面，可以先使用「拆分 PDF」工具拆分后再旋转。
+
+Q: 支持哪些旋转角度？
+A: 支持 90° 顺时针、180° 旋转和 90° 逆时针（270°）三种旋转方式，覆盖了日常使用中的所有需求。
+
+Q: 旋转后文字会倒过来吗？
+A: 会的。页面旋转后，上面的所有内容（文字、图片等）都会随之旋转。如果旋转 180°，文字会颠倒。
+
+Q: 旋转后可以撤销吗？
+A: 如果你下载了文件后想恢复原始状态，需要重新上传原文件进行操作。建议保留原始文件备份。
+
+---
+
+## 签署 PDF - Aixuno PDF
+
+URL: https://pdf.aixuno.com/zh/sign-pdf/
+Summary: 在线免费为 PDF 添加电子签名。手绘签名或上传签名图片，自定义位置和大小，完全浏览器本地处理。
+
+签署 PDF
+在 PDF 文档中添加电子签名
+完全免费本地处理，不上传服务器无需注册，即刻使用约 10-40 秒
+💡 使用提示
+支持两种签名方式：手绘签名（鼠标/手指书写）或上传签名图片。签名尺寸和位置均可自定义，默认放置在最后一页。
+此工具需要定位签名位置，一次处理一个文件。如需批量处理，可先用「合并 PDF」整合后再操作。
+点击选择文件 或拖拽文件到此处
+支持 PDF 格式，单文件最大 50MB
+关于 签署 PDF
+Aixuno PDF 的「签署 PDF」工具让你能快速为 PDF 文档添加电子签名，告别打印、手写、扫描的繁琐流程。支持两种签名方式：直接在画板上手绘签名（鼠标或手指书写），或上传已有签名图片，选择签名位置和大小后一键嵌入 PDF。
+本工具在浏览器本地运行，你的 PDF 文件和签名数据不会上传到任何服务器，完全保障文档安全和签名隐私。签名默认放置在文档最后一页右下角，也可自定义位置（右下角、底部居中、右上角、居中）和大小（页面宽度的 10%-50%）。
+适用场景：合同签署、协议盖章、文件授权、确认回执、发票签字、事务审批。
+如何使用签署 PDF
+1
+上传 PDF 文件
+上传需要签署的 PDF 文档，工具自动识别文档页数。
+2
+添加签名
+在画板上手绘签名，或上传清晰的签名图片（PNG/JPG）。
+3
+调整位置并签署
+选择签名的位置和大小，指定签署到哪一页，点击签署按钮完成。
+常见问题
+相关工具
+加密 PDF
+为 PDF 添加密码保护
+解密 PDF
+移除 PDF 的密码保护，解锁文档
+合并 PDF
+将多个 PDF 文件合并为一个 PDF 文件
+提取 PDF 页面
+从 PDF 中提取指定页面生成新文档
+
+FAQ:
+Q: 电子签名有法律效力吗？
+A: 在多数国家和地区，电子签名与手写签名具有同等法律效力（如中国的电子签名法、美国的 ESIGN 法案）。实际效力取决于使用场景和签名验证方式。
+
+Q: 手绘签名的效果如何？
+A: 签名以高分辨率 PNG 图片形式嵌入 PDF，笔画清晰自然。支持触屏设备和数位板，书写体验流畅。
+
+Q: 支持上传已有签名图片吗？
+A: 支持。可上传 PNG/JPG 格式的签名图片（透明背景 PNG 效果最佳），自动嵌入文档。
+
+Q: 签名会破坏原文档吗？
+A: 不会。Aixuno PDF（pdf.aixuno.com）的签名是叠加在原文档上的一层内容，原始文本和排版完全不变；原文件被保留，只有新签署的文件会被下载。
+
+Q: 可以撤销签名吗？
+A: 处理前可以点击「清除」或重新绘制签名。一旦下载了签名后的文件，请使用「删除页面」等工具处理或重新上传原文件。
+
+Q: 支持批量签署吗？
+A: 当前版本单文件处理。如需多份文档签署，可逐个处理，或先用「合并 PDF」合并后一次签署。
+
+---
+
+## 拆分 PDF - Aixuno PDF
+
+URL: https://pdf.aixuno.com/zh/split-pdf/
+Summary: 在线免费将 PDF 按页拆分为多个独立文件。每页生成一个 PDF，或自定义拆分范围。浏览器本地处理，保护隐私。
+
+拆分 PDF
+将 PDF 按页拆分为多个独立的 PDF 文件
+完全免费本地处理，不上传服务器无需注册，即刻使用约 10-60 秒
+💡 使用提示
+上传一个 PDF 文件，工具会自动将其每一页拆分为独立的 PDF 文件。如果文件页数较多，处理时间可能会稍长，请耐心等待。
+点击选择文件 或拖拽文件到此处
+支持 PDF 格式，单文件最大 50MB
+关于 拆分 PDF
+Aixuno PDF 的「拆分 PDF」工具能将一个多页的 PDF 文档拆分为多个独立的 PDF 文件。支持两种模式：逐页拆分（每页生成一个文件）和范围拆分（指定页码范围生成文件）。
+本工具在浏览器本地运行，文件不上传服务器。拆分过程无损质量，每个输出文件保持原始页面的完整内容和格式。
+适用场景：大文档按章节拆分、扫描件单页分发、合同单独归档每页、报告按节拆分发送、电子书按章节分发。
+如何使用拆分 PDF
+1
+上传 PDF 文件
+上传需要拆分的 PDF 文件，最大 50MB。工具显示总页数。
+2
+选择拆分模式
+选择「每页拆分」生成 N 个单页文件，或选择「范围拆分」输入页码范围（如 1-3, 5, 7-10）。
+3
+拆分并下载
+点击「拆分 PDF」按钮，处理完成后打包为一个 ZIP 文件下载所有页面。
+常见问题
+相关工具
+合并 PDF
+将多个 PDF 文件合并为一个 PDF 文件
+删除 PDF 页面
+从 PDF 中删除不需要的页面
+提取 PDF 页面
+从 PDF 中提取指定页面生成新文档
+
+FAQ:
+Q: 拆分 PDF 后每页生成一个文件吗？
+A: 是的，拆分后 PDF 的每一页都会生成一个独立的 PDF 文件，方便你单独使用或分发每一页内容。
+
+Q: 拆分大文件会很慢吗？
+A: 拆分的速度取决于文件大小和页数。由于处理在浏览器本地完成，大文件可能需要几秒钟时间，但比上传到服务器处理要快得多。
+
+Q: 拆分后文件质量会下降吗？
+A: 不会。Aixuno PDF（pdf.aixuno.com）的拆分是无损操作，输出的每个 PDF 文件保持了原始页面的所有内容和质量。
+
+Q: 可以指定拆分某些页面吗？
+A: 当前版本支持将全部页面逐一拆分。如果你需要提取特定页面，可以使用我们的「提取 PDF 页面」工具。
+
+Q: 支持拆分加密的 PDF 吗？
+A: 如果文件没有打开密码（只有编辑权限密码），可以直接拆分。如果有打开密码，请先使用「解密 PDF」工具解除密码保护。
+
+Q: 页数很多的文件可以拆分吗？
+A: 可以，但页数超过 300 页时拆分时间会明显变长，且会生成大量文件。建议对超大文档先使用「提取 PDF 页面」或「压缩 PDF」处理后再拆分。
+
+---
+
+## 使用条款 - Aixuno PDF
+
+URL: https://pdf.aixuno.com/zh/terms/
+Summary: Aixuno PDF 使用条款：免费在线 PDF 工具服务的使用规则、免责声明与用户责任说明。
+
+使用条款
+更新日期：2026 年 8 月
+1. 服务说明
+Aixuno PDF 提供免费的在线 PDF 处理工具，所有工具在用户浏览器本地运行。 我们尽力保证服务的可用性和正确性，但不保证绝对无差错。
+2. 服务免费原则
+Aixuno PDF 的核心工具保持永久免费。我们保留未来推出增值服务的权利，但任何付费功能都会明确标注。
+3. 用户责任
+用户仅可处理自己拥有合法权利的文件。用户应对使用本服务处理文件的行为及其后果负全部责任， 包括确保不侵犯他人版权、隐私和其他合法权益。
+4. 免责声明
+由于文件处理在本地区完成，Aixuno PDF 不存储任何用户文件，也不对因文件处理结果（包括但不限于处理错误、 数据损坏）产生的损失承担责任。重要文件请务必保留原件并自行验证处理结果。
+5. 知识产权
+本网站的设计、代码、文案等知识产权归 Aixuno PDF 所有，未经许可不得复制或用于商业用途。
+6. 条款变更
+我们保留修改本条款的权利。变更后的条款自发布时生效，继续使用本网站即视为接受新条款。
 
 ---
 
 ## 所有 PDF 在线工具 - 22+ 种免费 PDF 处理工具
 
-URL: https://pdf.aixuno.com/tools/
+URL: https://pdf.aixuno.com/zh/tools/
 Summary: Aixuno PDF 提供 22+ 种免费在线 PDF 工具，包括合并、拆分、压缩、转换、编辑、签名等功能。全部免费使用，无需注册，浏览器本地处理。
 
 所有 PDF 在线工具
- 免费在线处理 PDF 文件，全部工具无需注册、无需上传服务器，即用即走
- ✅ 22 + 种工具 🔒 浏览器本地处理 🆓 完全免费 ⚡ 无需注册 
-
- 编辑 & 阅读
- 编辑、注释、阅读 PDF 文档
-
- 
- 合并 PDF
- 将多个 PDF 文件合并为一个 PDF 文件
-
- 
- 拆分 PDF
- 将 PDF 按页拆分为多个独立的 PDF 文件
-
- 
- 旋转 PDF
- 旋转 PDF 页面方向，支持 90°/180°/270°
-
- 
- 删除 PDF 页面
- 从 PDF 中删除不需要的页面
-
- 
- 提取 PDF 页面
- 从 PDF 中提取指定页面生成新文档
-
- 
- 裁剪 PDF
- 裁剪 PDF 页面边缘，去除多余空白区域
-
- 
- 解密 PDF
- 移除 PDF 的密码保护，解锁文档
-
- 
- 重排 PDF 页面
- 调整 PDF 页面的排列顺序
-
- 
- PDF 文档信息
- 查看 PDF 文件的详细属性信息
-
- 
- 添加水印
- 为 PDF 添加文字水印，保护文档版权和内容安全
-
- 
- 添加页码
- 为 PDF 添加页码、页眉页脚，支持多种格式和位置
-
- 
-
- 将 PDF 转为其他格式
- 将 PDF 转换为 Word、图片等格式
-
- 
- PDF 转 JPG
- 将 PDF 页面转换为 JPG 图片
-
- 
- PDF 转 PNG
- 将 PDF 页面转换为 PNG 图片
-
- 
-
- 其他格式转为 PDF
- 将图片、Office 文档转换为 PDF
-
- 
- JPG 转 PDF
- 将 JPG 图片转换为 PDF 文档
-
- 
- PNG 转 PDF
- 将 PNG 图片转换为 PDF 文档
-
- 
- 图片转 PDF
- 将图片（JPG/PNG）转换为 PDF
-
- 
-
- 其他工具
- 签名、旋转、页面管理等更多功能
-
- 
- 创建空白 PDF
- 创建自定义尺寸和页数的空白 PDF
-
- 
- 签署 PDF
- 在 PDF 文档中添加电子签名
-
- 
- 加密 PDF
- 为 PDF 添加密码保护
-
- 
- 插入 PDF 页面
- 在 PDF 中插入空白页或其他文件页面
-
- 
- 压缩 PDF
- 压缩 PDF 文件大小，方便存储和分享
-
- 
- OCR 文字识别
- 识别图片和扫描版 PDF 中的文字，提取为可编辑文本
-
- 
-
- 没有找到需要的工具？
- 我们正在持续增加新工具。如果你有特定的 PDF 处理需求，欢迎向我们反馈。
- 更多工具开发中...
+免费在线处理 PDF 文件，全部工具无需注册、无需上传服务器，即用即走
+22+ 种工具🔒 浏览器本地处理🆓 完全免费⚡ 无需注册
+编辑 & 阅读
+编辑、注释、阅读 PDF 文档
+合并 PDF
+将多个 PDF 文件合并为一个 PDF 文件
+拆分 PDF
+将 PDF 按页拆分为多个独立的 PDF 文件
+旋转 PDF
+旋转 PDF 页面方向，支持 90°/180°/270°
+删除 PDF 页面
+从 PDF 中删除不需要的页面
+提取 PDF 页面
+从 PDF 中提取指定页面生成新文档
+裁剪 PDF
+裁剪 PDF 页面边缘，去除多余空白区域
+解密 PDF
+移除 PDF 的密码保护，解锁文档
+重排 PDF 页面
+调整 PDF 页面的排列顺序
+PDF 文档信息
+查看 PDF 文件的详细属性信息
+添加水印
+为 PDF 添加文字水印，保护文档版权和内容安全
+添加页码
+为 PDF 添加页码、页眉页脚，支持多种格式和位置
+将 PDF 转为其他格式
+将 PDF 转换为 Word、图片等格式
+PDF 转 JPG
+将 PDF 页面转换为 JPG 图片
+PDF 转 PNG
+将 PDF 页面转换为 PNG 图片
+其他格式转为 PDF
+将图片、Office 文档转换为 PDF
+JPG 转 PDF
+将 JPG 图片转换为 PDF 文档
+PNG 转 PDF
+将 PNG 图片转换为 PDF 文档
+图片转 PDF
+将图片（JPG/PNG）转换为 PDF
+其他工具
+签名、旋转、页面管理等更多功能
+创建空白 PDF
+创建自定义尺寸和页数的空白 PDF
+签署 PDF
+在 PDF 文档中添加电子签名
+加密 PDF
+为 PDF 添加密码保护
+插入 PDF 页面
+在 PDF 中插入空白页或其他文件页面
+压缩 PDF
+压缩 PDF 文件大小，方便存储和分享
+OCR 文字识别
+识别图片和扫描版 PDF 中的文字，提取为可编辑文本
+没有找到需要的工具？
+我们正在持续增加新工具。如果你有特定的 PDF 处理需求，欢迎向我们反馈。
+更多工具开发中...
 
 ---
 
-## 解密 PDF - 免费在线 PDF 工具 | Aixuno PDF
+## 解密 PDF - Aixuno PDF
 
-URL: https://pdf.aixuno.com/unlock-pdf/
+URL: https://pdf.aixuno.com/zh/unlock-pdf/
 Summary: 在线免费移除 PDF 文件的密码保护，输入密码即可解锁。浏览器本地处理，保障数据安全。
 
 解密 PDF
- 移除 PDF 的密码保护，解锁文档
-
- 完全免费 本地处理，不上传服务器 无需注册，即刻使用 约 5-10 秒 难度： 简单 
- 
-
- 
- 点击选择文件 或拖拽文件到此处
- 支持 PDF 格式 ，单文件最大 50MB
-
- 关于 解密 PDF
- Aixuno PDF 的「解密 PDF」工具帮你快速移除 PDF 文档的密码保护。只需上传加密文件并输入正确的打开密码，即可生成无密码保护的新 PDF 文件，方便后续编辑、打印或分享。
-
+移除 PDF 的密码保护，解锁文档
+完全免费本地处理，不上传服务器无需注册，即刻使用约 5-10 秒
+点击选择文件 或拖拽文件到此处
+支持 PDF 格式，单文件最大 50MB
+最多 10 个文件
+关于 解密 PDF
+Aixuno PDF 的「解密 PDF」工具帮你快速移除 PDF 文档的密码保护。只需上传加密文件并输入正确的打开密码，即可生成无密码保护的新 PDF 文件，方便后续编辑、打印或分享。
 本工具在浏览器本地运行，你的文件和密码不会上传到任何服务器。解密过程会验证密码正确性，密码错误会提示重试。对于只有编辑权限密码（无打开密码）的文件，也可以直接移除限制。
-
 适用场景：解除自己文档的密码限制、处理遗忘密码的旧文档、去除编辑/打印/复制限制、批量解密归档文件。
+如何使用解密 PDF
+1
+上传加密 PDF
+上传需要解密的 PDF 文件。工具会自动检测文件是否有密码保护。
+2
+输入密码
+如果文件有打开密码，输入正确的密码。如果只有权限密码，无需输入直接处理。
+3
+解密并下载
+点击「解密 PDF」按钮，验证通过后生成无保护的新 PDF 文件供下载。
+常见问题
+相关工具
+加密 PDF
+为 PDF 添加密码保护
+PDF 文档信息
+查看 PDF 文件的详细属性信息
+合并 PDF
+将多个 PDF 文件合并为一个 PDF 文件
 
- 如何使用 解密 PDF
- 1
- 上传加密 PDF
- 上传需要解密的 PDF 文件。工具会自动检测文件是否有密码保护。
+FAQ:
+Q: 不知道密码能解密吗？
+A: 不能。打开密码（用于打开文件的密码）必须知道才能解密。如果是只有权限密码（禁止编辑/打印但可打开），则无需密码可直接移除限制。
 
- 2
- 输入密码
- 如果文件有打开密码，输入正确的密码。如果只有权限密码，无需输入直接处理。
+Q: 解密后原加密文件会怎样？
+A: 原文件保持不变。解密操作生成一个新的无密码保护的 PDF 文件，原加密文件不会被修改或删除。
 
- 3
- 解密并下载
- 点击「解密 PDF」按钮，验证通过后生成无保护的新 PDF 文件供下载。
+Q: 能破解别人的加密文件吗？
+A: 不能。本工具只能在你知道密码的情况下移除保护，不具备破解、暴力破解或绕过加密的功能。请尊重版权和隐私。
 
- 
- 常见问题 
- 相关工具
- 
- 加密 PDF
- 为 PDF 添加密码保护
+Q: 解密会影响文件质量吗？
+A: 完全不会。解密过程是无损的，生成的文件内容、格式、图片质量与原文件完全一致，仅移除了密码保护层。
 
- 
- PDF 文档信息
- 查看 PDF 文件的详细属性信息
+Q: 支持批量解密吗？
+A: 当前版本单文件处理。批量解密建议逐个处理，或使用桌面端软件。
 
- 
- 合并 PDF
- 将多个 PDF 文件合并为一个 PDF 文件
+Q: 解密会留存我的文件吗？
+A: 绝不会。Aixuno PDF（pdf.aixuno.com）的所有解密处理都在浏览器本地完成，文件和密码从未上传服务器，页面关闭后数据即刻销毁。
 
 ---
 
-## 添加水印 - 免费在线 PDF 工具 | Aixuno PDF
+## 添加水印 - Aixuno PDF
 
-URL: https://pdf.aixuno.com/watermark-pdf/
+URL: https://pdf.aixuno.com/zh/watermark-pdf/
 Summary: 在线免费给 PDF 添加文字水印。支持中文、自定义透明度与旋转角度、平铺或居中排版，浏览器本地处理。
 
 添加水印
- 为 PDF 添加文字水印，保护文档版权和内容安全
+为 PDF 添加文字水印，保护文档版权和内容安全
+完全免费本地处理，不上传服务器无需注册，即刻使用约 5-20 秒
+💡 使用提示
+支持中文水印文字，自动应用到每一页。可调整透明度、旋转角度、字号，选择平铺或居中排版。
+点击选择文件 或拖拽文件到此处
+支持 PDF 格式
+最多 10 个文件
+关于 添加水印
+Aixuno PDF 的「添加水印」工具能为 PDF 文档批量添加文字水印，有效保护文档版权和内容安全。支持中文水印内容，可自定义透明度、旋转角度、字号和颜色，并选择平铺铺满或居中显示两种排版方式。
+水印通过 Canvas 渲染后嵌入 PDF 每一页，中英文均完美支持。水印透明度可调至极浅（防止干扰阅读）或明显（加强版权警示），旋转角度支持 0-90 度任意设置，平铺模式自动适应页面大小。
+本工具完全在浏览器本地运行，PDF 文件不会上传到任何服务器，文档隐私与内容安全有保障。
+适用场景：版权声明、公司机密标识、草稿标记、品牌水印、文档防扩散、考试卷标识。
+如何使用添加水印
+1
+上传 PDF 文件
+上传需要添加水印的 PDF 文档，最大支持 200MB。
+2
+设置水印样式
+输入水印文字，调整透明度、旋转角度、字号和排版方式。
+3
+添加并下载
+点击「添加水印」按钮，处理完成后下载加水印的文件。
+常见问题
+相关工具
+加密 PDF
+为 PDF 添加密码保护
+添加页码
+为 PDF 添加页码、页眉页脚，支持多种格式和位置
+压缩 PDF
+压缩 PDF 文件大小，方便存储和分享
+签署 PDF
+在 PDF 文档中添加电子签名
 
- 完全免费 本地处理，不上传服务器 无需注册，即刻使用 约 5-20 秒 难度： 简单 
- 
+FAQ:
+Q: 支持中文水印吗？
+A: 支持。水印文字通过 Canvas 渲染嵌入，中英文、数字、符号均可正常显示，无乱码问题。
 
- 💡 使用提示
- 支持中文水印文字，自动应用到每一页。可调整透明度、旋转角度、字号，选择平铺或居中排版。
+Q: 水印会遮挡正文吗？
+A: 默认透明度 15%，水印淡淡的铺在文字之上，不遮挡阅读。你也可以调高透明度加强警示效果。
 
- 
- 点击选择文件 或拖拽文件到此处
- 支持 PDF 格式
+Q: 平铺和居中有什么区别？
+A: 平铺模式将水印铺满整页（类似"机密"印章效果），居中模式只在页面正中间显示一个较大的水印。
 
- 关于 添加水印
- Aixuno PDF 的「添加水印」工具能为 PDF 文档批量添加文字水印，有效保护文档版权和内容安全。支持中文水印内容，可自定义透明度、旋转角度、字号和颜色，并选择平铺铺满或居中显示两种排版方式。
- 
- 水印通过 Canvas 渲染后嵌入 PDF 每一页，中英文均完美支持。水印透明度可调至极浅（防止干扰阅读）或明显（加强版权警示），旋转角度支持 0-90 度任意设置，平铺模式自动适应页面大小。
- 
- 本工具完全在浏览器本地运行，PDF 文件不会上传到任何服务器，文档隐私与内容安全有保障。
- 
- 适用场景：版权声明、公司机密标识、草稿标记、品牌水印、文档防扩散、考试卷标识。
+Q: 水印能防止复制吗？
+A: 水印是视觉层标记，能起到版权警示和防扩散作用，但技术上不能完全阻止截图或文字复制。如需更强保护可结合「加密 PDF」使用。
 
- 如何使用 添加水印
- 1
- 上传 PDF 文件
- 上传需要添加水印的 PDF 文档，最大支持 200MB。
+Q: 所有页面都会加水印吗？
+A: 是的，水印会自动应用到 PDF 的每一页，无需逐页操作。
 
- 2
- 设置水印样式
- 输入水印文字，调整透明度、旋转角度、字号和排版方式。
-
- 3
- 添加并下载
- 点击「添加水印」按钮，处理完成后下载加水印的文件。
-
- 
- 常见问题 
- 相关工具
- 
- 加密 PDF
- 为 PDF 添加密码保护
-
- 
- 添加页码
- 为 PDF 添加页码、页眉页脚，支持多种格式和位置
-
- 
- 压缩 PDF
- 压缩 PDF 文件大小，方便存储和分享
-
- 
- 签署 PDF
- 在 PDF 文档中添加电子签名
+Q: 文件会上传到服务器吗？
+A: 不会。Aixuno PDF（pdf.aixuno.com）的水印处理完全在浏览器本地完成，你的 PDF 文件从未离开设备，内容安全有保障。

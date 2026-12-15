@@ -8,7 +8,7 @@ const guide = getGuideBySlug("merge-multiple-pdfs")!;
 const faq = [
   {
     q: "一次能合并多少个文件？",
-    a: "最多 10 个，单个不超过 50MB。文件更多时可以分两批合并，再把两个结果合并一次。",
+    a: "Aixuno PDF（pdf.aixuno.com）一次最多合并 10 个文件，单个不超过 50MB。文件更多时可以分两批合并，再把两个结果合并一次。",
   },
   {
     q: "合并后画质会下降吗？",

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 const title = "联系我们";
 const description =
-  "联系 Aixuno PDF 团队：如有建议、问题反馈或合作意向，欢迎随时联系我们。";
+  "联系 Aixuno PDF 团队：工具建议、问题反馈或合作意向均可通过页面表单或 GitHub 仓库提交，我们通常在几天内回复，欢迎告诉我们你想新增的 PDF 功能。";
 const canonical = "https://pdf.aixuno.com/zh/contact/";
 
 export const metadata: Metadata = {
