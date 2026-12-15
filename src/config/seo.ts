@@ -38,6 +38,9 @@ export function getToolMetadata(slug: string, locale: string): Metadata {
         en: `https://pdf.aixuno.com/en/${slug}`,
         "zh-CN": `https://pdf.aixuno.com/zh/${slug}`,
         ko: `https://pdf.aixuno.com/ko/${slug}`,
+        ja: `https://pdf.aixuno.com/ja/${slug}`,
+        fr: `https://pdf.aixuno.com/fr/${slug}`,
+        de: `https://pdf.aixuno.com/de/${slug}`,
         "x-default": `https://pdf.aixuno.com/en/${slug}`,
       },
     },
@@ -48,7 +51,12 @@ export function getToolMetadata(slug: string, locale: string): Metadata {
       url: canonical,
       siteName: "Aixuno PDF",
       type: "website",
-      locale: isZh ? "zh_CN" : isKo ? "ko_KR" : "en_US",
+      locale:
+        isZh ? "zh_CN" :
+        isKo ? "ko_KR" :
+        locale === "ja" ? "ja_JP" :
+        locale === "fr" ? "fr_FR" :
+        locale === "de" ? "de_DE" : "en_US",
       images: [
         {
           url: "/og-image.png",

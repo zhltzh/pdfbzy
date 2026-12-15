@@ -1,0 +1,19 @@
+{
+  "Meta": {
+    "title": "Outils PDF en ligne gratuits — fusionner, diviser, convertir & signer | Aixuno PDF",
+    "description": "Plus de 25 outils PDF en ligne gratuits : fusion, découpage, compression, conversion, édition et signature, le tout dans votre navigateur, sans inscription ni envoi — vos fichiers ne quittent jamais votre appareil.",
+    "keywords": "outils PDF, PDF gratuit, fusionner PDF, diviser PDF, compresser PDF, convertisseur PDF, signer PDF, OCR PDF"
+  },
+  "Header": {
+    "tools": "Tous les outils",
+    "guides": "Guides PDF"
+  },
+  "Footer": {
+    "tagline": "Outils PDF en ligne gratuits — tout se passe dans votre navigateur.",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions d’utilisation",
+    "about": "À propos",
+    "contact": "Contact",
+    "copyright": "© {year} Aixuno PDF · Membre du réseau Aixuno"
+  }
+}

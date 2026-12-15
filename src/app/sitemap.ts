@@ -2,7 +2,7 @@ import { MetadataRoute } from "next";
 import { BUILT_TOOL_SLUGS } from "@/config/built-tools";
 import { GUIDES } from "@/config/guides";
 
-const LOCALES = ["en", "zh", "ko"] as const;
+const LOCALES = ["en", "zh", "ko", "ja", "fr", "de"] as const;
 
 function languages(path: string): Record<string, string> {
   const base = "https://pdf.aixuno.com";
@@ -12,6 +12,9 @@ function languages(path: string): Record<string, string> {
     en: url("en"),
     "zh-CN": url("zh"),
     ko: url("ko"),
+    ja: url("ja"),
+    fr: url("fr"),
+    de: url("de"),
     "x-default": url("en"),
   };
 }

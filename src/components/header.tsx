@@ -22,10 +22,17 @@ function LanguageSwitch() {
   const locale = useLocale();
   const router = useRouter();
   const pathname = usePathname();
-  // 三语循环：zh → en → ko → zh
-  const cycle: Record<string, string> = { zh: "en", en: "ko", ko: "zh" };
+  // 六语循环：zh → en → ko → ja → fr → de → zh
+  const cycle: Record<string, string> = {
+    zh: "en", en: "ko", ko: "ja", ja: "fr", fr: "de", de: "zh",
+  };
   const next = cycle[locale] ?? "en";
-  const label = locale === "zh" ? "EN" : locale === "en" ? "한국어" : "中文";
+  const label =
+    locale === "zh" ? "EN" :
+    locale === "en" ? "한국어" :
+    locale === "ko" ? "日本語" :
+    locale === "ja" ? "FR" :
+    locale === "fr" ? "DE" : "中文";
   return (
     <button
       type="button"
@@ -43,10 +50,24 @@ export function Header() {
   const locale = useLocale();
   const isZh = locale === "zh";
   const t = {
-    tools: isZh ? "所有工具" : locale === "ko" ? "모든 도구" : "All Tools",
-    guides: isZh ? "教程" : locale === "ko" ? "가이드" : "Guides",
+    tools:
+      isZh ? "所有工具" :
+      locale === "ko" ? "모든 도구" :
+      locale === "ja" ? "すべてのツール" :
+      locale === "fr" ? "Tous les outils" :
+      locale === "de" ? "Alle Tools" : "All Tools",
+    guides:
+      isZh ? "教程" :
+      locale === "ko" ? "가이드" :
+      locale === "ja" ? "ガイド" :
+      locale === "fr" ? "Guides" :
+      locale === "de" ? "Anleitungen" : "Guides",
     viewAll: (n: number) =>
-      isZh ? `查看全部 ${n} 个工具` : locale === "ko" ? `전체 ${n}개 도구 보기` : `View all ${n} tools`,
+      isZh ? `查看全部 ${n} 个工具` :
+      locale === "ko" ? `전체 ${n}개 도구 보기` :
+      locale === "ja" ? `すべての ${n} 個のツールを見る` :
+      locale === "fr" ? `Voir les ${n} outils` :
+      locale === "de" ? `Alle ${n} Tools ansehen` : `View all ${n} tools`,
   };
 
   return (

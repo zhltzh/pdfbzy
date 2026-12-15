@@ -6,29 +6,34 @@ import { toolKo, categoriesKo } from "@/config/tools.ko";
 /**
  * Locale-aware accessor for tool/category metadata.
  * Chinese comes from the canonical config, English from tools.en.ts,
- * Korean from tools.ko.ts.
+ * Korean from tools.ko.ts; ja/fr/de fall back to English (readable
+ * for those users, unlike the Chinese canonical layer).
  */
 export function toolText(tool: ToolDefinition, locale: string) {
-  if (locale === "en") return toolEn(tool);
+  if (locale === "zh") {
+    return {
+      name: tool.name,
+      shortName: tool.shortName,
+      description: tool.description,
+      metaDescription: tool.metaDescription,
+      keywords: tool.keywords,
+    };
+  }
   if (locale === "ko") return toolKo(tool);
-  return {
-    name: tool.name,
-    shortName: tool.shortName,
-    description: tool.description,
-    metaDescription: tool.metaDescription,
-    keywords: tool.keywords,
-  };
+  return toolEn(tool);
 }
 
 export function categoryText(cat: ToolCategory, locale: string) {
-  if (locale === "en") {
-    const en = categoriesEn[cat.id];
-    if (en) return en;
+  if (locale === "zh") {
+    return { name: cat.name, description: cat.description };
   }
   if (locale === "ko") {
     const ko = categoriesKo[cat.id];
     if (ko) return ko;
+    return { name: cat.name, description: cat.description };
   }
+  const en = categoriesEn[cat.id];
+  if (en) return en;
   return { name: cat.name, description: cat.description };
 }
 

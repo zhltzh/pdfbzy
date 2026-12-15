@@ -1,0 +1,19 @@
+{
+  "Meta": {
+    "title": "無料オンライン PDF ツール — 結合・分割・変換・署名 | Aixuno PDF",
+    "description": "25 以上の無料オンライン PDF ツール。結合、分割、圧縮、変換、編集、署名まで、登録不要でブラウザ内のローカル処理により文書のプライバシーを守ります。",
+    "keywords": "PDF ツール, オンライン PDF, 無料 PDF, PDF 編集, PDF 変換, PDF 結合, PDF 分割, PDF 圧縮, PDF 署名"
+  },
+  "Header": {
+    "tools": "すべてのツール",
+    "guides": "PDF ガイド"
+  },
+  "Footer": {
+    "tagline": "無料オンライン PDF ツール — すべてブラウザ内のローカル処理で完結します。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "about": "概要",
+    "contact": "お問い合わせ",
+    "copyright": "© {year} Aixuno PDF · Aixuno ネットワークの一員"
+  }
+}
