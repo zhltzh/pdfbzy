@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 const title = "使用条款";
 const description =
   "Aixuno PDF 使用条款：免费在线 PDF 工具服务的使用规则、免责声明与用户责任说明。";
-const canonical = "https://pdf.aixuno.com/terms/";
+const canonical = "https://pdf.aixuno.com/zh/terms/";
 
 export const metadata: Metadata = {
   title,

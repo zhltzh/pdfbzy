@@ -141,7 +141,7 @@ export function getGuideMetadata(slug: string): Metadata {
   const guide = getGuideBySlug(slug);
   if (!guide) return {};
 
-  const url = `https://pdf.aixuno.com/guides/${slug}/`;
+  const url = `https://pdf.aixuno.com/zh/guides/${slug}/`;
 
   return {
     title: guide.title,

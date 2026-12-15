@@ -21,18 +21,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // 固定最后修改时间，保证静态导出的 sitemap 内容确定；内容变更时手动更新
   const lastModified = new Date("2026-11-26");
 
-  // 静态页面（双语言，hreflang 互指）
-  const staticPaths = [
+  // 静态页面：首页与工具目录已三语本地化（hreflang 互指）
+  const localizedPaths = [
     { path: "/", changeFrequency: "daily" as const, priority: 1.0 },
     { path: "/tools/", changeFrequency: "daily" as const, priority: 0.9 },
-    { path: "/about/", changeFrequency: "monthly" as const, priority: 0.4 },
-    { path: "/privacy/", changeFrequency: "monthly" as const, priority: 0.4 },
-    { path: "/terms/", changeFrequency: "monthly" as const, priority: 0.3 },
-    { path: "/contact/", changeFrequency: "monthly" as const, priority: 0.4 },
-    { path: "/guides/", changeFrequency: "weekly" as const, priority: 0.8 },
   ];
 
-  const staticPages = staticPaths.flatMap(({ path, changeFrequency, priority }) =>
+  const localizedPages = localizedPaths.flatMap(({ path, changeFrequency, priority }) =>
     LOCALES.map((locale) => ({
       url: path === "/" ? `${baseUrl}/${locale}/` : `${baseUrl}/${locale}${path}`,
       lastModified,
@@ -41,6 +36,23 @@ export default function sitemap(): MetadataRoute.Sitemap {
       alternates: { languages: languages(path) },
     }))
   );
+
+  // 未翻译的静态页（about/privacy/terms/contact/guides 列表）内容为中文，
+  // 仅收录 zh，en/ko 副本通过页面 canonical 收敛到 zh，不重复提交
+  const zhOnlyPaths = [
+    { path: "/about/", priority: 0.4 },
+    { path: "/privacy/", priority: 0.4 },
+    { path: "/terms/", priority: 0.3 },
+    { path: "/contact/", priority: 0.4 },
+    { path: "/guides/", changeFrequency: "weekly" as const, priority: 0.8 },
+  ];
+
+  const zhOnlyPages = zhOnlyPaths.map(({ path, priority }) => ({
+    url: `${baseUrl}/zh${path}`,
+    lastModified,
+    changeFrequency: "monthly" as const,
+    priority,
+  }));
 
   // 工具页面（仅已实现的工具，双语言）
   const toolPages = BUILT_TOOL_SLUGS.flatMap((slug) =>
@@ -61,5 +73,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  return [...staticPages, ...toolPages, ...guidePages];
+  return [...localizedPages, ...zhOnlyPages, ...toolPages, ...guidePages];
 }

@@ -32,7 +32,7 @@ export default function RootLanding() {
       <script
         dangerouslySetInnerHTML={{
 
-          __html: `(function(){try{var l=(navigator.language||"").toLowerCase();location.replace(l.indexOf("zh")===0?"/zh/":"/en/")}catch(e){location.replace("/en/")}})();`,
+          __html: `(function(){try{var ls=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||"en"];for(var i=0;i<ls.length;i++){var l=String(ls[i]||"").toLowerCase();if(l.indexOf("zh")===0){location.replace("/zh/");return}if(l.indexOf("ko")===0){location.replace("/ko/");return}}location.replace("/en/")}catch(e){location.replace("/en/")}})();`,
         }}
       />
       <main className="mx-auto flex w-full max-w-2xl flex-1 flex-col items-center justify-center px-4 py-16 text-center">

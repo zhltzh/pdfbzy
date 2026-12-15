@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ChevronRight, ArrowRight, BookOpen } from "lucide-react";
 import { GUIDES } from "@/config/guides";
 
-const url = "https://pdf.aixuno.com/guides/";
+const url = "https://pdf.aixuno.com/zh/guides/";
 
 export const metadata: Metadata = {
   title: {

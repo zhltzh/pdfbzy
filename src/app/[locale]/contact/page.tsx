@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 const title = "联系我们";
 const description =
   "联系 Aixuno PDF 团队：如有建议、问题反馈或合作意向，欢迎随时联系我们。";
-const canonical = "https://pdf.aixuno.com/contact/";
+const canonical = "https://pdf.aixuno.com/zh/contact/";
 
 export const metadata: Metadata = {
   title,
