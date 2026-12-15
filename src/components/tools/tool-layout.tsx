@@ -10,6 +10,7 @@ import {
 import { useLocale } from "next-intl";
 import { tools, type ToolDefinition } from "@/config/tools";
 import { getToolContent } from "@/config/tool-content";
+import { toolContentEn } from "@/config/tool-content-en";
 import { toolText, categoryText } from "@/lib/i18n-tool";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
@@ -34,11 +35,16 @@ export function ToolLayout({
   // ko：UI 文案用韩语；长文 content 目前仅有中文（与 en 行为一致，A2 批次后补全）
   const localePrefix = locale === "zh" ? "/zh" : locale === "ko" ? "/ko" : "";
 
-  // Tool long-form content (intro/steps/faq) currently ships in Chinese only.
-  // Render it only for the Chinese locale until English content lands (batch A2).
-  const content = isZh ? (getToolContent(tool.slug) ?? null) : null;
+  // Tool long-form content (intro/steps/faq):
+  // zh uses tool-content.ts; non-zh uses the English content layer
+  // (tool-content-en.ts) and falls back to zh content if a tool is missing.
+  // schema (estimatedTime/useCases) stays sourced from the zh layer.
+  const zhContent = getToolContent(tool.slug) ?? null;
+  const enContent = toolContentEn[tool.slug] ?? null;
+  const content = isZh ? zhContent : enContent;
+  const schema = zhContent?.schema ?? null;
   const faqItems = customFaqItems ?? content?.faq ?? [];
-  const relatedTools = customRelatedTools ?? (content?.relatedTools ?? [])
+  const relatedTools = customRelatedTools ?? (zhContent?.relatedTools ?? [])
     .map((slug) => tools.find((t) => t.slug === slug))
     .filter((t): t is ToolDefinition => !!t);
 
@@ -126,10 +132,10 @@ export function ToolLayout({
               <Clock className="h-3.5 w-3.5 text-green-500" />
               {T.noSignup}
             </span>
-            {content?.schema?.estimatedTime && (
+            {schema?.estimatedTime && (
               <span className="flex items-center gap-1">
                 <Clock className="h-3.5 w-3.5 text-green-500" />
-                {isZh ? `约 ${content.schema.estimatedTime}` : `~${content.schema.estimatedTime}`}
+                {isZh ? `约 ${schema.estimatedTime}` : `~${schema.estimatedTime}`}
               </span>
             )}
           </div>
@@ -147,8 +153,8 @@ export function ToolLayout({
                 applicationCategory: "UtilitiesApplication",
                 operatingSystem: "Any",
                 offers: { "@type": "Offer", price: "0", priceCurrency: isZh ? "CNY" : "USD" },
-                ...(content?.schema?.estimatedTime
-                  ? { featureList: `${isZh ? "处理时间约" : "Takes about"} ${content.schema.estimatedTime}` }
+                ...(schema?.estimatedTime
+                  ? { featureList: `${isZh ? "处理时间约" : "Takes about"} ${schema.estimatedTime}` }
                   : {}),
               }),
             }}
@@ -206,7 +212,7 @@ export function ToolLayout({
                   name: isZh ? `如何使用 ${copy.name}` : `How to use ${copy.name}`,
                   description: copy.description,
                   inLanguage: isZh ? "zh-CN" : "en-US",
-                  totalTime: content.schema?.estimatedTime,
+                  totalTime: schema?.estimatedTime,
                   step: content.steps.map((item) => ({
                     "@type": "HowToStep",
                     position: item.step,
