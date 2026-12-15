@@ -34,40 +34,30 @@ const SUBTREES = {
 // noindex + follow：不被收录，但站内链接权重仍可传递给 zh 正主。
 // 翻译完成后把对应前缀从这里删掉即可恢复收录。
 const NOINDEX_PREFIXES = [
-  "en/guides/",
-  "ko/guides/",
-  "ja/guides/",
-  "fr/guides/",
-  "de/guides/",
-  "en/about/",
-  "ko/about/",
-  "ja/about/",
-  "fr/about/",
-  "de/about/",
-  "en/privacy/",
-  "ko/privacy/",
-  "ja/privacy/",
-  "fr/privacy/",
-  "de/privacy/",
-  "en/terms/",
-  "ko/terms/",
-  "ja/terms/",
-  "fr/terms/",
-  "de/terms/",
-  "en/contact/",
-  "ko/contact/",
-  "ja/contact/",
-  "fr/contact/",
-  "de/contact/",
+  "ja",
+  "fr",
+  "de",
+  "en/guides",
+  "ko/guides",
+  "en/about",
+  "ko/about",
+  "en/privacy",
+  "ko/privacy",
+  "en/terms",
+  "ko/terms",
+  "en/contact",
+  "ko/contact",
 ];
 
 const markNoindex = (html) => {
   if (/<meta\s+name="robots"\s+content="noindex/.test(html)) return html;
-  const noindexTag = '<meta name="robots" content="noindex, follow" />';
-  if (/<meta\s+name="robots"\s+content="index, follow"\s*\/>/.test(html)) {
-    return html.replace(/<meta\s+name="robots"\s+content="index, follow"\s*\/>/, noindexTag);
+  const noindexTag = '<meta name="robots" content="noindex, follow"/>';
+  // replace any existing robots meta whatever its content
+  if (/<meta\s+name="robots"\s+content="[^"]*"\s*\/?>/.test(html)) {
+    return html.replace(/<meta\s+name="robots"\s+content="[^"]*"\s*\/?>/, noindexTag);
   }
-  return html.replace(/(<meta\s+charset="[^"]*"\s*\/>)/, `$1\n    ${noindexTag}`);
+  // otherwise insert right after <head>
+  return html.replace(/<head>/, `<head>${noindexTag}`);
 };
 
 let fixed = 0;

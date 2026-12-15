@@ -14,11 +14,14 @@ const HANGUL = /[\uac00-\ud7af]/
 const LOCALES = new Set(['en', 'zh', 'ko'])
 
 let errors = 0
-const bad = (msg) => { errors++; console.error(`META-GUARD ${msg}`) }
+const bad = (msg) => {
+  errors++
+  console.error(`META-GUARD ${msg}${msg.includes('ch < 70') || msg.includes('CJK') || msg.includes('Hangul') || msg.includes('Chinese') ? '' : ''}`)
+}
 
 const checkPage = (file, rel) => {
   const html = readFileSync(file, 'utf8')
-  if (rel.endsWith('404.html') || rel.endsWith('404/index.html') || /name="robots" content="noindex"/.test(html) || html.length < 1500) return
+  if (rel.endsWith('404.html') || rel.endsWith('404/index.html') || /name="robots" content="noindex/.test(html) || html.length < 1500) return
   const m = html.match(/<meta\s+name="description"\s+content="([^"]*)"/)
   if (!m || !m[1]) return bad(`${rel}: missing meta description`)
   const d = m[1]

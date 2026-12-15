@@ -154,7 +154,7 @@ export const toolsKo: Record<string, ToolKoCopy> = {
     shortName: "암호",
     description: "PDF에 비밀번호 보호를 설정합니다.",
     metaDescription:
-      "PDF 무료 암호 설정. 열기 비밀번호로 PDF를 보호하세요 — 브라우저에서 로컬 처리, 무료이며 가입도 필요 없습니다.",
+      "PDF 무료 암호 설정. 열기 비밀번호로 PDF를 보호하세요 — 브라우저에서 로컬 처리로 문서가 업로드되지 않으며, 무료이고 가입도 필요 없습니다.",
     keywords: ["pdf 암호", "pdf 비밀번호", "pdf 보호", "pdf 잠금"],
   },
   "insert-pages": {

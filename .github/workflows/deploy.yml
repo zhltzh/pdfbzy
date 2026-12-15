@@ -43,6 +43,9 @@ jobs:
       - name: Generate llms-full.txt
         run: node scripts/gen-llms-full.cjs
 
+      - name: Verify meta descriptions (guard)
+        run: node scripts/verify-meta.mjs
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
