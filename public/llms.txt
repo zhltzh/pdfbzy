@@ -16,34 +16,34 @@
 
 ## Organise pages
 
-- Merge PDF: https://pdf.aixuno.com/merge-pdf
-- Split PDF: https://pdf.aixuno.com/split-pdf
-- Delete pages: https://pdf.aixuno.com/delete-pages
-- Extract pages: https://pdf.aixuno.com/extract-pages
-- Reorder pages: https://pdf.aixuno.com/reorder-pages
-- Rotate PDF: https://pdf.aixuno.com/rotate-pdf
-- Crop PDF: https://pdf.aixuno.com/crop-pdf
-- Insert pages: https://pdf.aixuno.com/insert-pages
-- Create blank PDF: https://pdf.aixuno.com/create-blank-pdf
-- Page numbers: https://pdf.aixuno.com/page-number
+- Merge PDF: https://pdf.aixuno.com/en/merge-pdf/
+- Split PDF: https://pdf.aixuno.com/en/split-pdf/
+- Delete pages: https://pdf.aixuno.com/en/delete-pages/
+- Extract pages: https://pdf.aixuno.com/en/extract-pages/
+- Reorder pages: https://pdf.aixuno.com/en/reorder-pages/
+- Rotate PDF: https://pdf.aixuno.com/en/rotate-pdf/
+- Crop PDF: https://pdf.aixuno.com/en/crop-pdf/
+- Insert pages: https://pdf.aixuno.com/en/insert-pages/
+- Create blank PDF: https://pdf.aixuno.com/en/create-blank-pdf/
+- Page numbers: https://pdf.aixuno.com/en/page-number/
 
 ## Edit and secure
 
-- Compress PDF: https://pdf.aixuno.com/compress-pdf
-- Watermark PDF: https://pdf.aixuno.com/watermark-pdf
-- Sign PDF: https://pdf.aixuno.com/sign-pdf
-- Protect PDF: https://pdf.aixuno.com/protect-pdf
-- Unlock PDF: https://pdf.aixuno.com/unlock-pdf
-- OCR text: https://pdf.aixuno.com/ocr-text
-- PDF info: https://pdf.aixuno.com/pdf-info
+- Compress PDF: https://pdf.aixuno.com/en/compress-pdf/
+- Watermark PDF: https://pdf.aixuno.com/en/watermark-pdf/
+- Sign PDF: https://pdf.aixuno.com/en/sign-pdf/
+- Protect PDF: https://pdf.aixuno.com/en/protect-pdf/
+- Unlock PDF: https://pdf.aixuno.com/en/unlock-pdf/
+- OCR text: https://pdf.aixuno.com/en/ocr-text/
+- PDF info: https://pdf.aixuno.com/en/pdf-info/
 
 ## Convert
 
-- PDF to JPG: https://pdf.aixuno.com/pdf-to-jpg
-- PDF to PNG: https://pdf.aixuno.com/pdf-to-png
-- JPG to PDF: https://pdf.aixuno.com/jpg-to-pdf
-- PNG to PDF: https://pdf.aixuno.com/png-to-pdf
-- Image to PDF: https://pdf.aixuno.com/image-to-pdf
+- PDF to JPG: https://pdf.aixuno.com/en/pdf-to-jpg/
+- PDF to PNG: https://pdf.aixuno.com/en/pdf-to-png/
+- JPG to PDF: https://pdf.aixuno.com/en/jpg-to-pdf/
+- PNG to PDF: https://pdf.aixuno.com/en/png-to-pdf/
+- Image to PDF: https://pdf.aixuno.com/en/image-to-pdf/
 
 ## Guides (long-form how-tos, in Chinese)
 
