@@ -1,4 +1,4 @@
-﻿# PDFBzy - 免费在线 PDF 工具箱
+﻿# Aixuno PDF — 免费在线 PDF 工具箱
 
 > **Live: https://pdf.aixuno.com/** — Free browser-based PDF toolkit: merge, split, compress, rotate, sign, unlock, OCR and convert — 22 tools, all local, nothing uploaded. Part of the [Aixuno](https://aixuno.com/) tool family.
 
@@ -55,4 +55,5 @@ npm run setup:vendor
 2. 在 `src/config/tools.ts` 注册工具定义
 3. 在 `src/config/built-tools.ts` 的 `BUILT_TOOL_SLUGS` 加入 slug（导航/SEO 自动跟随）
 4. 可选：在 `src/config/tool-content.ts` 补充 SEO 文案
+
 
