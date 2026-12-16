@@ -28,26 +28,8 @@ const SUBTREES = {
   de: ['<html lang="de">', 'de_DE'],
 };
 
-// 未翻译的 zh 克隆页：正文与 meta 都是中文，挂在非 zh 路由上。
-// ja/fr/de 的首页与工具目录页已本地化（messages + tools COPY），
-// 工具页走英文内容层，可收录；guides 与法务/about 页正文未翻译，noindex。
-// noindex + follow：不被收录，但站内链接权重仍可传递给 zh 正主。
-// 翻译完成后把对应前缀从这里删掉即可恢复收录。
-const NOINDEX_PREFIXES = [
-  "ja",
-  "fr",
-  "de",
-  "en/guides",
-  "ko/guides",
-  "en/about",
-  "ko/about",
-  "en/privacy",
-  "ko/privacy",
-  "en/terms",
-  "ko/terms",
-  "en/contact",
-  "ko/contact",
-];
+// guides 与法务页现已六语本地化（zh 中文正文 / 其余英文正文），不再需要 noindex。
+const NOINDEX_PREFIXES = [];
 
 const markNoindex = (html) => {
   if (/<meta\s+name="robots"\s+content="noindex/.test(html)) return html;

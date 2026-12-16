@@ -118,16 +118,16 @@ export default async function LocaleLayout({
   const orgSchema = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    "@id": "https://md.aixuno.com/#organization",
+    "@id": "https://aixuno.com/#organization",
     name: "Aixuno",
-    url: "https://md.aixuno.com/",
+    url: "https://aixuno.com/",
     logo: {
       "@type": "ImageObject",
-      url: "https://md.aixuno.com/apple-touch-icon.png",
-      width: 180,
-      height: 180,
+      url: "https://aixuno.com/og-image.png",
+      width: 1200,
+      height: 630,
     },
-    sameAs: ["https://github.com/zhltzh/pdfbzy"],
+    sameAs: ["https://github.com/zhltzh"],
     subOrganization: {
       "@type": "Organization",
       name: "Aixuno PDF",

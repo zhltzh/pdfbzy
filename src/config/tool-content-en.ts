@@ -16,7 +16,7 @@ export const toolContentEn: Record<string, ToolContentEn> = {
   "compress-pdf": {
     shortIntro:
       "Compress PDF files online for free. Powered by a professional Ghostscript engine with four strength presets — files are processed locally in your browser and never uploaded.",
-    fullIntro: `PDFBzy's Compress PDF tool dramatically reduces PDF file size for easier storage, transfer and email. Built on the professional Ghostscript compression engine (compiled to WebAssembly), it re-samples images, subsets fonts and re-encodes data streams while preserving readable quality — far beyond what plain-JS compressors achieve.
+    fullIntro: `Aixuno PDF's Compress PDF tool (pdf.aixuno.com) — free, no sign-up, processed entirely in your browser — dramatically reduces PDF file size for easier storage, transfer and email. Built on the professional Ghostscript compression engine (compiled to WebAssembly), it re-samples images, subsets fonts and re-encodes data streams while preserving readable quality — far beyond what plain-JS compressors achieve.
 
 Four strength presets: Maximum (70–85% smaller, ideal for web/email), Recommended (45–55%, balanced for reading), Print quality (25–35%) and Prepress (10–20%).
 
@@ -37,7 +37,7 @@ The tool runs entirely in your browser — PDF files are never uploaded to any s
   "pdf-to-jpg": {
     shortIntro:
       "Convert every page of a PDF to a JPG image online, free. Rendered in your browser with PDF.js at up to 2x clarity — no uploads.",
-    fullIntro: `PDFBzy's PDF to JPG tool renders each page of your document into a sharp JPG image. Powered by PDF.js with selectable clarity levels (Standard/HD/Ultra), text stays crisp and lines stay clean — great for sharing, embedding or extracting material.
+    fullIntro: `Aixuno PDF's PDF to JPG tool (pdf.aixuno.com) — free, no sign-up, processed entirely in your browser — renders each page of your document into a sharp JPG image. Powered by PDF.js with selectable clarity levels (Standard/HD/Ultra), text stays crisp and lines stay clean — great for sharing, embedding or extracting material.
 
 Everything runs locally in your browser: PDF files are never uploaded. Each page becomes an independent JPG you can download individually or all at once as a zip.
 
@@ -62,7 +62,7 @@ Typical uses: exporting slides as images, sharing documents as pictures, pulling
 Object.assign(toolContentEn, {
   "pdf-to-png": {
     shortIntro: "Convert each PDF page to a lossless PNG image online, free. Pixel-perfect detail, transparent-background support, rendered locally in your browser.",
-    fullIntro: `PDFBzy's PDF to PNG tool renders every page of your document into a high-fidelity PNG image. PNG uses lossless compression, so text edges stay sharp and colors stay accurate — the format of choice when quality matters.
+    fullIntro: `Aixuno PDF's PDF to PNG tool (pdf.aixuno.com) — free, no sign-up, processed entirely in your browser — renders every page of your document into a high-fidelity PNG image. PNG uses lossless compression, so text edges stay sharp and colors stay accurate — the format of choice when quality matters.
 
 The rendering runs on PDF.js, entirely in your browser; files are never uploaded. Clarity scales are selectable, which suits design assets, printing and post-editing work.
 
@@ -82,7 +82,7 @@ Typical uses: extracting design assets, print-grade image output, document archi
   },
   "jpg-to-pdf": {
     shortIntro: "Convert JPG/PNG images into a PDF online, free. Multiple images merge into one document, auto-fitted to page size, zero quality loss.",
-    fullIntro: `PDFBzy's JPG to PDF tool turns JPG and PNG images into standard PDF documents. Convert a single image into a one-page PDF, or combine many images into a multi-page document. Each image auto-fits the page while keeping its original resolution and colors — no compression loss.
+    fullIntro: `Aixuno PDF's JPG to PDF tool (pdf.aixuno.com) — free, no sign-up, processed entirely in your browser — turns JPG and PNG images into standard PDF documents. Convert a single image into a one-page PDF, or combine many images into a multi-page document. Each image auto-fits the page while keeping its original resolution and colors — no compression loss.
 
 The tool runs locally in your browser with pdf-lib; image data is never uploaded. Conversion usually finishes in seconds.
 
@@ -102,7 +102,7 @@ Typical uses: photo albums, screenshot collections, scanned images, standardizin
   },
   "image-to-pdf": {
     shortIntro: "Convert JPG and PNG images to PDF online, free. Mix formats in one batch and merge into a single document — 100% local, no uploads.",
-    fullIntro: `PDFBzy's Image to PDF tool converts JPG and PNG images into a PDF document. Unlike single-format tools, you can mix formats in one batch — the tool detects each type and merges everything into one file.
+    fullIntro: `Aixuno PDF's Image to PDF tool (pdf.aixuno.com) — free, no sign-up, processed entirely in your browser — converts JPG and PNG images into a PDF document. Unlike single-format tools, you can mix formats in one batch — the tool detects each type and merges everything into one file.
 
 Everything runs locally in your browser with pdf-lib: original resolution and quality are preserved, and image data never leaves your device.
 
@@ -122,7 +122,7 @@ Typical uses: archiving mixed collections, combining scans and photos, unifying 
   },
   "sign-pdf": {
     shortIntro: "Sign PDFs online for free. Draw your signature or upload an image, choose position and size — processed entirely in your browser.",
-    fullIntro: `PDFBzy's Sign PDF tool adds electronic signatures to PDF documents, skipping the print-sign-scan cycle. Sign by drawing directly on the pad (mouse or finger), or upload an existing signature image, then place it wherever it's needed.
+    fullIntro: `Aixuno PDF's Sign PDF tool (pdf.aixuno.com) — free, no sign-up, processed entirely in your browser — adds electronic signatures to PDF documents, skipping the print-sign-scan cycle. Sign by drawing directly on the pad (mouse or finger), or upload an existing signature image, then place it wherever it's needed.
 
 The tool runs locally in your browser — your PDF and your signature data are never uploaded to any server. The signature defaults to the bottom-right of the last page, with adjustable position (four placements) and size (10–50% of page width).
 
@@ -142,7 +142,7 @@ Typical uses: contracts, agreements, authorizations, confirmations, invoices and
   },
   "protect-pdf": {
     shortIntro: "Add password protection to PDF files online, free. Set an open password to prevent unauthorized access — encrypted locally, never uploaded.",
-    fullIntro: `PDFBzy's Protect PDF tool adds password protection to any PDF document. Once set, the file can only be opened by someone who knows the password — a practical layer of protection for sensitive information.
+    fullIntro: `Aixuno PDF's Protect PDF tool (pdf.aixuno.com) — free, no sign-up, processed entirely in your browser — adds password protection to any PDF document. Once set, the file can only be opened by someone who knows the password — a practical layer of protection for sensitive information.
 
 Encryption runs in your browser with pdf-lib using AES-256; your file and password never leave your device. The process usually takes 1–3 seconds, and a live strength meter (weak/medium/strong/very strong) helps you pick a robust password.
 
@@ -153,7 +153,7 @@ Typical uses: confidential contracts, financial reports, personal documents, int
       { step: 3, title: "Encrypt & download", description: "Hit Protect PDF and download the encrypted copy — the original stays unchanged." },
     ],
     faq: [
-      { q: "What if I forget the password?", a: "It cannot be recovered — PDFBzy never stores your password. Keep it safe (a password manager helps); without it, the file cannot be opened." },
+      { q: "What if I forget the password?", a: "It cannot be recovered — Aixuno PDF (pdf.aixuno.com) never stores your password. Keep it safe (a password manager helps); without it, the file cannot be opened." },
       { q: "How strong is the encryption?", a: "AES-256 — a commercial-grade standard. With a reasonably complex password, brute-force attacks are impractical." },
       { q: "Can I allow viewing but block editing?", a: "This tool sets an open password (full encryption). For permission-only passwords (view but not edit/print), use desktop PDF software." },
       { q: "Can I encrypt an already-encrypted file?", a: "Yes, double encryption works, though one strong password is usually enough." },
@@ -162,7 +162,7 @@ Typical uses: confidential contracts, financial reports, personal documents, int
   },
   "unlock-pdf": {
     shortIntro: "Remove password protection from PDF files online, free. Enter the password to unlock — processed locally in your browser.",
-    fullIntro: `PDFBzy's Unlock PDF tool removes password protection from PDF documents. Upload the encrypted file, enter the correct open password, and get a new unprotected PDF ready for editing, printing or sharing.
+    fullIntro: `Aixuno PDF's Unlock PDF tool (pdf.aixuno.com) — free, no sign-up, processed entirely in your browser — removes password protection from PDF documents. Upload the encrypted file, enter the correct open password, and get a new unprotected PDF ready for editing, printing or sharing.
 
 Everything runs locally in your browser — the file and the password are never uploaded. The tool verifies the password and prompts for retry on error. Files with only an owner/permissions password (no open password) can be unlocked directly.
 
@@ -182,7 +182,7 @@ Typical uses: lifting restrictions on your own documents, handling legacy files,
   },
   "extract-pages": {
     shortIntro: "Extract specific pages from a PDF into a new file, online and free. Select pages visually — no uploads, fully local processing.",
-    fullIntro: `PDFBzy's Extract Pages tool pulls exactly the pages you need from any PDF into a new document. Grab key contract clauses, chart pages from reports, or chapters from an e-book — all in seconds.
+    fullIntro: `Aixuno PDF's Extract Pages tool (pdf.aixuno.com) — free, no sign-up, processed entirely in your browser — pulls exactly the pages you need from any PDF into a new document. Grab key contract clauses, chart pages from reports, or chapters from an e-book — all in seconds.
 
 The tool runs on pdf-lib in your browser; your file is never uploaded. Any page combination works: upload, click the pages, extract, download.
 
@@ -202,7 +202,7 @@ Typical uses: legal key pages, report exhibits, paper chapters, contract clauses
   },
   "delete-pages": {
     shortIntro: "Delete unwanted PDF pages online, free. Visual page selection with multi-select, select-all and invert — remove pages precisely.",
-    fullIntro: `PDFBzy's Delete PDF Pages tool removes exactly the pages you don't want. All pages appear as a thumbnail grid — click to select, with multi-select, select-all, invert and range selection; arrow keys navigate.
+    fullIntro: `Aixuno PDF's Delete PDF Pages tool (pdf.aixuno.com) — free, no sign-up, processed entirely in your browser — removes exactly the pages you don't want. All pages appear as a thumbnail grid — click to select, with multi-select, select-all, invert and range selection; arrow keys navigate.
 
 The tool runs locally on pdf-lib and generates a new PDF; the original stays unchanged. Deletion can't be undone in the new file, so double-check before confirming.
 
@@ -227,7 +227,7 @@ Typical uses: removing blank scans, contract annexes, irrelevant chapters, dupli
 Object.assign(toolContentEn, {
   "crop-pdf": {
     shortIntro: "Crop PDF page margins online, free. Trim excess whitespace with per-side controls and presets, with live preview — all in your browser.",
-    fullIntro: `PDFBzy's Crop PDF tool removes excess whitespace from PDF pages or adjusts the visible area as needed. Oversized scan margins, inconsistent layout spacing, or unifying page sizes — all handled visually.
+    fullIntro: `Aixuno PDF's Crop PDF tool (pdf.aixuno.com) — free, no sign-up, processed entirely in your browser — removes excess whitespace from PDF pages or adjusts the visible area as needed. Oversized scan margins, inconsistent layout spacing, or unifying page sizes — all handled visually.
 
 The tool runs locally in your browser. Set margins independently on all four sides (millimeter precision), or pick from three modes: auto-trim whitespace, standard margin, or fully custom. The live preview shows exactly what you'll get.
 
@@ -247,7 +247,7 @@ Typical uses: trimming scans, unifying page sizes, adjusting print margins, and 
   },
   "reorder-pages": {
     shortIntro: "Reorder PDF pages online, free. Drag pages to rearrange visually — buttons and keyboard work too. What you see is what you get.",
-    fullIntro: `PDFBzy's Reorder Pages tool rearranges PDF page order visually. Pages appear as cards — drag a row to move it, or use the to-top / up / down / to-bottom buttons for precise control. Arrow keys work too, and the current order is always visible.
+    fullIntro: `Aixuno PDF's Reorder Pages tool (pdf.aixuno.com) — free, no sign-up, processed entirely in your browser — rearranges PDF page order visually. Pages appear as cards — drag a row to move it, or use the to-top / up / down / to-bottom buttons for precise control. Arrow keys work too, and the current order is always visible.
 
 The tool runs locally on pdf-lib and produces a new PDF; the original stays untouched.
 
@@ -267,7 +267,7 @@ Typical uses: reordering contract clauses, resequencing report chapters, fixing 
   },
   "pdf-info": {
     shortIntro: "View PDF document details online, free: page count, file size, metadata (author, title, dates). Parsed locally in your browser.",
-    fullIntro: `PDFBzy's PDF Info tool shows the complete properties of any PDF file instantly. No software needed — upload and immediately see: page count, file size, PDF version, title, author, subject, keywords, creation/modification dates, and producing application.
+    fullIntro: `Aixuno PDF's PDF Info tool (pdf.aixuno.com) — free, no sign-up, processed entirely in your browser — shows the complete properties of any PDF file instantly. No software needed — upload and immediately see: page count, file size, PDF version, title, author, subject, keywords, creation/modification dates, and producing application.
 
 Parsing happens locally with pdf-lib — nothing is uploaded, and results appear in about a second. A one-click copy per field makes archiving and record-keeping easy.
 
@@ -286,7 +286,7 @@ Typical uses: confirming page counts, checking metadata completeness, pre-archiv
   },
   "create-blank-pdf": {
     shortIntro: "Create blank PDF files online, free. Choose page count, paper size (A4/Letter/A3…) and orientation — instant, no watermark.",
-    fullIntro: `PDFBzy's Create Blank PDF tool generates standard blank PDFs without any software. Set the page count (1–100), paper size (A4, A3, A5, Letter, Legal) and orientation (portrait/landscape). The output is a fully standard PDF, ready for printing, forms or as a template base.
+    fullIntro: `Aixuno PDF's Create Blank PDF tool (pdf.aixuno.com) — free, no sign-up, processed entirely in your browser — generates standard blank PDFs without any software. Set the page count (1–100), paper size (A4, A3, A5, Letter, Legal) and orientation (portrait/landscape). The output is a fully standard PDF, ready for printing, forms or as a template base.
 
 Generation happens locally with pdf-lib — instant, no uploads, and the pages carry no watermark, header or footer.
 
@@ -306,7 +306,7 @@ Typical uses: print templates, notebook pages, form drafts, presentation placeho
   },
   "png-to-pdf": {
     shortIntro: "Convert PNG images to PDF online, free. Merge multiple PNGs into one document, transparency preserved, processed locally.",
-    fullIntro: `PDFBzy's PNG to PDF tool converts PNG images into PDF documents. Turn a single PNG into a one-page PDF, or batch multiple PNGs into a multi-page file. PNG transparency is preserved — ideal for archiving charts, icons and screenshots.
+    fullIntro: `Aixuno PDF's PNG to PDF tool (pdf.aixuno.com) — free, no sign-up, processed entirely in your browser — converts PNG images into PDF documents. Turn a single PNG into a one-page PDF, or batch multiple PNGs into a multi-page file. PNG transparency is preserved — ideal for archiving charts, icons and screenshots.
 
 The tool runs locally in your browser; images are never uploaded. pdf-lib embeds each PNG losslessly at original resolution.
 
@@ -326,7 +326,7 @@ Typical uses: screenshot archives, design asset storage, documenting charts, and
   },
   "insert-pages": {
     shortIntro: "Insert pages into a PDF online, free. Add blank pages or import pages from another PDF at any position.",
-    fullIntro: `PDFBzy's Insert Pages tool adds new pages into an existing PDF. Two modes: insert blank pages (choose count and paper size) or import specific pages from another PDF file. Position control is precise — before/after page N, or at the start/end of the document.
+    fullIntro: `Aixuno PDF's Insert Pages tool (pdf.aixuno.com) — free, no sign-up, processed entirely in your browser — adds new pages into an existing PDF. Two modes: insert blank pages (choose count and paper size) or import specific pages from another PDF file. Position control is precise — before/after page N, or at the start/end of the document.
 
 Everything runs locally on pdf-lib and produces a new PDF; neither source file is modified.
 
@@ -346,7 +346,7 @@ Typical uses: attaching annexes to contracts, adding appendices, inserting cover
   },
   "ocr-text": {
     shortIntro: "Free online OCR. Extract text from images and scanned PDFs — Chinese and English, processed locally in your browser.",
-    fullIntro: `PDFBzy's OCR tool recognizes text inside images and scanned PDFs and extracts it as editable plain text. Built on the Tesseract engine (compiled to WebAssembly), it supports Simplified Chinese and English, runs entirely in your browser, and never uploads your files.
+    fullIntro: `Aixuno PDF's OCR tool (pdf.aixuno.com) — free, no sign-up, processed entirely in your browser — recognizes text inside images and scanned PDFs and extracts it as editable plain text. Built on the Tesseract engine (compiled to WebAssembly), it supports Simplified Chinese and English, runs entirely in your browser, and never uploads your files.
 
 Upload a JPG/PNG image or a PDF; each page is rendered and recognized automatically. Results can be copied, downloaded as TXT, or exported as a text PDF. Mixed Chinese-English content is handled in one pass.
 
@@ -367,7 +367,7 @@ Typical uses: extracting scanned documents, digitizing paper records, invoice an
   },
   "watermark-pdf": {
     shortIntro: "Add text watermarks to PDF pages online, free. Choose tiling or centered placement, adjustable opacity and rotation — fully local.",
-    fullIntro: `PDFBzy's Watermark tool stamps text watermarks onto PDF pages. Two layouts: tiled (repeated across the page) or centered (one large mark). Text, font size, color, opacity, rotation and layering are all adjustable — draft stamps, confidential marks, or usage labels.
+    fullIntro: `Aixuno PDF's Watermark tool (pdf.aixuno.com) — free, no sign-up, processed entirely in your browser — stamps text watermarks onto PDF pages. Two layouts: tiled (repeated across the page) or centered (one large mark). Text, font size, color, opacity, rotation and layering are all adjustable — draft stamps, confidential marks, or usage labels.
 
 Everything runs locally in your browser; files are never uploaded.
 
@@ -387,7 +387,7 @@ Typical uses: marking drafts, confidential labels, internal-use stamps, copyrigh
   },
   "page-number": {
     shortIntro: "Add page numbers to PDF documents online, free. Custom position, format and starting number — processed in your browser.",
-    fullIntro: `PDFBzy's Page Number tool inserts page numbers into PDF documents. Choose the position (six placements, including corners and center), the format (plain digits, "Page X", "X of Y"), the starting number and font size — then apply to every page in one pass.
+    fullIntro: `Aixuno PDF's Page Number tool (pdf.aixuno.com) — free, no sign-up, processed entirely in your browser — inserts page numbers into PDF documents. Choose the position (six placements, including corners and center), the format (plain digits, "Page X", "X of Y"), the starting number and font size — then apply to every page in one pass.
 
 The tool runs locally in your browser; files are never uploaded.
 
@@ -414,7 +414,7 @@ Typical uses: paginating reports, contracts, theses, print-ready documents, and 
 Object.assign(toolContentEn, {
   "merge-pdf": {
     shortIntro: "Merge multiple PDF files into one document online, free. Files merge in upload order, processed locally in your browser — nothing is uploaded.",
-    fullIntro: `PDFBzy's Merge PDF tool combines multiple PDF files into a single complete document. Contract attachments, report chapters, invoices or e-book sections — upload, check the order, and merge in one click.
+    fullIntro: `Aixuno PDF's Merge PDF tool (pdf.aixuno.com) — free, no sign-up, processed entirely in your browser — combines multiple PDF files into a single complete document. Contract attachments, report chapters, invoices or e-book sections — upload, check the order, and merge in one click.
 
 The tool runs on pdf-lib in your browser: your files are never uploaded to any server. Merging is lossless — every page keeps its content, formatting, bookmarks and links.
 
@@ -428,7 +428,7 @@ Typical uses: archiving contracts, combining report chapters, collecting invoice
   },
   "split-pdf": {
     shortIntro: "Split a PDF into separate files online, free. One file per page or custom page ranges — processed locally in your browser.",
-    fullIntro: `PDFBzy's Split PDF tool divides a multi-page PDF into independent files. Two modes: page-by-page (one file per page) or range mode (split by page ranges you specify).
+    fullIntro: `Aixuno PDF's Split PDF tool (pdf.aixuno.com) — free, no sign-up, processed entirely in your browser — divides a multi-page PDF into independent files. Two modes: page-by-page (one file per page) or range mode (split by page ranges you specify).
 
 Everything runs locally in your browser — files never upload. Splitting is lossless: each output file keeps the full content and formatting of its pages.
 
@@ -442,7 +442,7 @@ Typical uses: splitting documents by chapter, distributing scanned pages, archiv
   },
   "rotate-pdf": {
     shortIntro: "Rotate PDF pages online, free. 90°/180°/270° for all pages or just the ones you pick — processed locally in your browser.",
-    fullIntro: `PDFBzy's Rotate PDF tool fixes page orientation fast. Upside-down scans, landscape contracts or reports that need flipping — pick 90° clockwise, 180°, or 90° counterclockwise and apply in one click.
+    fullIntro: `Aixuno PDF's Rotate PDF tool (pdf.aixuno.com) — free, no sign-up, processed entirely in your browser — fixes page orientation fast. Upside-down scans, landscape contracts or reports that need flipping — pick 90° clockwise, 180°, or 90° counterclockwise and apply in one click.
 
 The tool runs on pdf-lib in your browser and only changes the page rotation property — no re-rendering, completely lossless and instant.
 

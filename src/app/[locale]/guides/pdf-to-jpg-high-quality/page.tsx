@@ -2,10 +2,9 @@ import type { Metadata } from "next";
 import { getGuideBySlug, getGuideMetadata } from "@/config/guides";
 import { GuideArticle, GuideToolCta } from "@/components/guides/guide-article";
 
-export const metadata: Metadata = getGuideMetadata("pdf-to-jpg-high-quality");
 const guide = getGuideBySlug("pdf-to-jpg-high-quality")!;
 
-const faq = [
+const faqZh = [
   {
     q: "一次能转多少页？",
     a: "Aixuno PDF（pdf.aixuno.com）一次最多 10 个文件、单个 50MB；页数没有单独限制。页数越多处理越慢，输出文件也越多，建议先提取需要的页面再转换。",
@@ -28,9 +27,47 @@ const faq = [
   },
 ];
 
-export default function PdfToJpgHighQualityPage() {
+const faqEn = [
+  {
+    q: "How many pages can I convert at once?",
+    a: "Aixuno PDF (pdf.aixuno.com) takes up to 10 files of 50MB each; pages aren't limited separately. More pages mean slower processing and more output files — extract just the pages you need first.",
+  },
+  {
+    q: "Are the JPGs black and white?",
+    a: "No — original page colors are preserved. If the scan itself is grayscale or B&W, the output stays that way.",
+  },
+  {
+    q: "Can I convert only certain pages?",
+    a: "Conversion runs on the whole file. For a few specific pages, build a new PDF with Extract Pages first, then convert.",
+  },
+  {
+    q: "Is the text still copyable after converting to JPG?",
+    a: "No — JPGs are images. For text, run OCR or keep the original PDF.",
+  },
+  {
+    q: "Does it work on encrypted PDFs?",
+    a: "Not directly. Remove the open password with Unlock PDF first; files with only edit restrictions usually convert fine.",
+  },
+];
+
+type Props = { params: { locale: string } };
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  return getGuideMetadata("pdf-to-jpg-high-quality", params.locale);
+}
+
+export default function PdfToJpgHighQualityPage({ params }: Props) {
+  const isZh = params.locale === "zh";
   return (
-    <GuideArticle guide={guide} faq={faq}>
+    <GuideArticle guide={guide} locale={params.locale} faq={isZh ? faqZh : faqEn}>
+      {isZh ? <ZhBody /> : <EnBody />}
+    </GuideArticle>
+  );
+}
+
+function ZhBody() {
+  return (
+    <>
       <p>
         把 PDF 转成 JPG，最常被抱怨的是「转出来很糊」。原因通常不是工具不行，而是导出倍率选低了，或者原文件里的图片本身分辨率就不高。下面说清楚清晰度由什么决定，以及标准、高清、超清三档分别该在什么场景用。
       </p>
@@ -76,6 +113,7 @@ export default function PdfToJpgHighQualityPage() {
         href="/pdf-to-jpg"
         label="PDF 转 JPG（三档清晰度，本地转换）"
         description="每页输出一张 JPG，支持批量与打包下载，可调标准、高清、超清。"
+        locale="zh"
       />
 
       <h2>为什么转出来还是糊</h2>
@@ -112,6 +150,113 @@ export default function PdfToJpgHighQualityPage() {
         另一个常见用途是把扫描页转成图片后做 OCR：这时务必选 2x，模糊的输入会直接拉低识别率。识别流程参见
         <a href="/guides/scanned-pdf-to-text/">扫描件 PDF 转文字教程</a>。
       </p>
-    </GuideArticle>
+    </>
+  );
+}
+
+function EnBody() {
+  return (
+    <>
+      <p>
+        The number-one complaint about PDF-to-JPG conversion is “the output is blurry”. The cause
+        is usually not the tool — it's a low export scale, or a source file whose embedded images
+        were low-resolution to begin with. Here's what sharpness actually depends on, and when to
+        use each of the three levels: Standard, HD and Ultra.
+      </p>
+
+      <h2>Sharpness comes from two things</h2>
+      <h3>1. The source resolution</h3>
+      <p>
+        If the PDF was assembled from 72dpi web screenshots, exporting at Ultra just enlarges a
+        blurry bitmap. Same for scans: a 150dpi A4 page has soft text edges to begin with, and no
+        export scale fixes that. <strong>Only a sharp source makes exporting worthwhile.</strong>
+      </p>
+      <h3>2. The render scale at export</h3>
+      <p>
+        The tool rasterizes each page at your chosen scale. 1x suits screens, 1.5x is the
+        sharpness/size balance, 2x approaches print-grade detail. Pixel count grows with the square
+        of the scale: 2x holds 4× the pixels of 1x and about 1.8× those of 1.5x — and file size
+        grows accordingly.
+      </p>
+
+      <h2>Choosing among the three levels</h2>
+      <ul>
+        <li>
+          <strong>Standard (1x)</strong> — messaging apps, web illustrations, quick previews.
+          Smallest files; body text still reads on a phone.
+        </li>
+        <li>
+          <strong>HD (1.5x, recommended)</strong> — the default for most cases: email, slide decks,
+          archiving.
+        </li>
+        <li>
+          <strong>Ultra (2x)</strong> — printing, zoom-in inspection, or input for OCR. Files grow
+          noticeably and processing takes longer.
+        </li>
+      </ul>
+      <p>
+        Rule of thumb: JPGs for viewing → 1x or 1.5x; JPGs for re-use (print, recognition,
+        zooming) → 2x. Unsure? Convert a single page at 1.5x first, then batch once you're satisfied.
+      </p>
+
+      <h2>Step by step</h2>
+      <ol>
+        <li>Open the “PDF to JPG” tool.</li>
+        <li>Upload PDFs — up to 10 files, 50MB each.</li>
+        <li>Under “Image quality”, pick Standard, HD (recommended) or Ultra.</li>
+        <li>Click Convert. Each page becomes one JPG, numbered by page order.</li>
+        <li>Download individual images, or “Download all” as a ZIP.</li>
+      </ol>
+
+      <GuideToolCta
+        href="/pdf-to-jpg"
+        label="PDF to JPG (three quality levels, local conversion)"
+        description="One JPG per page, batch support and ZIP download — Standard, HD or Ultra."
+        locale="en"
+      />
+
+      <h2>Still blurry? Here's why</h2>
+      <ul>
+        <li>
+          <strong>The source PDF is a low-resolution scan.</strong> Zoom the original to 200% — if
+          it's still soft there, no export can save it.
+        </li>
+        <li>
+          <strong>Images inside the PDF were heavily compressed.</strong> Files forwarded through
+          chat apps already carry compression artifacts; exporting just cements the loss.
+        </li>
+        <li>
+          <strong>Small pages, dense content.</strong> A complex A5 table becomes tiny effective
+          text as an image — go straight to 2x.
+        </li>
+        <li>
+          <strong>Second compression by viewers/messengers.</strong> Sending the download as a
+          “photo” in a chat app recompresses it. Send important images as “files” instead.
+        </li>
+      </ul>
+
+      <h2>Need transparency or a smaller size?</h2>
+      <p>
+        JPG supports neither transparency nor lossless encoding. For transparent backgrounds
+        (logos, icons, stickers) use
+        <a href="/pdf-to-png">PDF to PNG</a>
+        ; to control size, pick Standard or compress after converting. PNG is usually larger than
+        JPG at the same sharpness — a poor fit for dozens of pages.
+      </p>
+
+      <h2>Can the images go back into a PDF?</h2>
+      <p>
+        Yes — drop the JPGs into
+        <a href="/jpg-to-pdf">JPG to PDF</a>
+        . But the result is an image-based PDF: text is neither searchable nor copyable, and the
+        file may be larger. If you just want comfortable reading on a phone, open the original PDF.
+        If the recipient can't open PDFs at all, sending the JPGs separately is simpler.
+      </p>
+      <p>
+        Another common flow: convert scanned pages to images for OCR. Always choose 2x here —
+        blurry input drags recognition accuracy down directly. See the
+        <a href="/guides/scanned-pdf-to-text/">scanned PDF to text guide</a> for the full process.
+      </p>
+    </>
   );
 }

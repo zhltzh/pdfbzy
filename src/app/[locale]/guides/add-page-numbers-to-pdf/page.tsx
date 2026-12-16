@@ -2,10 +2,9 @@ import type { Metadata } from "next";
 import { getGuideBySlug, getGuideMetadata } from "@/config/guides";
 import { GuideArticle, GuideToolCta } from "@/components/guides/guide-article";
 
-export const metadata: Metadata = getGuideMetadata("add-page-numbers-to-pdf");
 const guide = getGuideBySlug("add-page-numbers-to-pdf")!;
 
-const faq = [
+const faqZh = [
   {
     q: "加页码会改变文件内容吗？",
     a: "Aixuno PDF（pdf.aixuno.com）只在页面边缘叠加页码文字，正文内容、画质和文字层都不变，仍可复制和搜索。",
@@ -28,9 +27,47 @@ const faq = [
   },
 ];
 
-export default function AddPageNumbersToPdfPage() {
+const faqEn = [
+  {
+    q: "Does adding page numbers change the file content?",
+    a: "No. Aixuno PDF (pdf.aixuno.com) only overlays number text at the page edge — body content, quality and the text layer are untouched; copying and search still work.",
+  },
+  {
+    q: "Can I number only some pages?",
+    a: "The whole file is numbered uniformly. To keep a cover unnumbered, extract the body first with Extract Pages, number it, then merge the cover back.",
+  },
+  {
+    q: "Can numbers go on the outer edge for binding?",
+    a: "Yes — choose top-left, top-right, bottom-left or bottom-right. For duplex printing, keeping one fixed side makes numbers steadier while flipping.",
+  },
+  {
+    q: "Do existing page numbers disappear?",
+    a: "No — new numbers are an overlay; the old ones remain. To replace them, crop or delete the old number area first, then add the new numbers.",
+  },
+  {
+    q: "Does it work on a phone?",
+    a: "Yes, all settings are tap-based. For multi-file batches, a desktop is the more comfortable choice.",
+  },
+];
+
+type Props = { params: { locale: string } };
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  return getGuideMetadata("add-page-numbers-to-pdf", params.locale);
+}
+
+export default function AddPageNumbersToPdfPage({ params }: Props) {
+  const isZh = params.locale === "zh";
   return (
-    <GuideArticle guide={guide} faq={faq}>
+    <GuideArticle guide={guide} locale={params.locale} faq={isZh ? faqZh : faqEn}>
+      {isZh ? <ZhBody /> : <EnBody />}
+    </GuideArticle>
+  );
+}
+
+function ZhBody() {
+  return (
+    <>
       <p>
         PDF 加页码看起来是个小功能，但位置、格式、起始数字选错，打印装订后会很别扭。站内工具支持页眉页脚
         6 个位置、3 种页码格式，可以自定义起始页码和字号。下面把每个选项讲清楚，照着选即可。
@@ -103,6 +140,7 @@ export default function AddPageNumbersToPdfPage() {
         href="/page-number"
         label="给 PDF 添加页码（6 种位置、3 种格式）"
         description="可自定义起始页码与字号，支持批量，扫描件也能直接叠加页码。"
+        locale="zh"
       />
 
       <h2>这些情况要注意</h2>
@@ -125,6 +163,128 @@ export default function AddPageNumbersToPdfPage() {
       <p>
         下载后至少翻三页：第一页、中间一页、最后一页。确认编号连续、位置一致、没有被正文遮挡，最后一页的总页数正确。批量处理多个文件时，抽查每个文件的第一页即可，重点看起始页码是否符合预期。
       </p>
-    </GuideArticle>
+    </>
+  );
+}
+
+function EnBody() {
+  return (
+    <>
+      <p>
+        Numbering a PDF looks like a small feature, but get the position, format or start value
+        wrong and the printed, bound document feels off. The built-in tool offers six
+        header/footer positions, three number formats, and custom start values and font sizes.
+        Here's every option explained — just pick and go.
+      </p>
+
+      <h2>Choosing the position</h2>
+      <ul>
+        <li>
+          <strong>Bottom center</strong> — the most versatile choice for on-screen reading and
+          everyday printing; also the default.
+        </li>
+        <li>
+          <strong>Bottom right</strong> — suits documents bound on the left; the number sits where
+          your eyes land when flipping with the right hand.
+        </li>
+        <li>
+          <strong>Bottom left</strong> — for right-bound documents, or to avoid stamps and
+          signatures in the bottom-right corner.
+        </li>
+        <li>
+          <strong>Top center / top left / top right</strong> — for templates whose footers already
+          carry company info or disclaimers; the header keeps numbers out of the way.
+        </li>
+      </ul>
+      <p>
+        For duplex printing, keep the number on one fixed side (e.g. bottom right). Alternating
+        odd/even positions makes numbers jump left and right while flipping and hard to find after
+        binding.
+      </p>
+
+      <h2>Three formats compared</h2>
+      <ul>
+        <li>
+          <strong>Plain digits (1, 2, 3)</strong> — the cleanest look for short, internal
+          documents.
+        </li>
+        <li>
+          <strong>Page X</strong> — the common convention in formal Chinese documents; official
+          without taking space.
+        </li>
+        <li>
+          <strong>Page X of Y</strong> — the most informative; ideal for contracts, bids and
+          theses, since the reader can confirm nothing is missing.
+        </li>
+      </ul>
+      <p>
+        Past ~50 pages, “of Y” saves real verification effort; for a few pages, plain digits look
+        cleaner. For formal submissions, use a format with the total.
+      </p>
+
+      <h2>How the start value works</h2>
+      <p>
+        “Start number” controls the number shown on the first page — not “begin numbering from page
+        N”. Enter 1 and page one shows 1; enter 0 and it shows 0; enter 5 and it shows 5. Every page
+        gets numbered; the sequence just begins at your value.
+      </p>
+      <p>
+        If the document has a cover and TOC and you want the body to start at 1, the current
+        approach is: export the body separately with
+        <a href="/extract-pages">Extract Pages</a>
+        , number it, then merge it back with the cover and TOC via
+        <a href="/merge-pdf">Merge PDF</a>
+        . That's “process separately, then merge” — not true sectioned numbering. For short
+        documents, numbering the cover too (or accepting “1” on the cover) is usually less hassle.
+      </p>
+
+      <h2>Choosing the font size</h2>
+      <p>
+        Default is 12, range 8–40. For a 12pt body, 10–12 looks balanced; A3 drawings, posters and
+        boards can go 16+. Numbers live inside the page margin and won't cover body text — but if
+        the original footer is already packed, overlap is possible, so inspect a page or two before
+        batch processing.
+      </p>
+
+      <h2>Step by step</h2>
+      <ol>
+        <li>Open the “Add Page Numbers” tool.</li>
+        <li>Upload PDFs — up to 10, batch supported.</li>
+        <li>Choose position (default: bottom center) and format (default: plain digits).</li>
+        <li>Set the start value and font size.</li>
+        <li>Click Add; download when done. Multiple files download as a pack with -numbered suffixes.</li>
+      </ol>
+
+      <GuideToolCta
+        href="/page-number"
+        label="Add page numbers to a PDF (6 positions, 3 formats)"
+        description="Custom start value and font size, batch support — works on scans too."
+        locale="en"
+      />
+
+      <h2>Situations to watch</h2>
+      <ul>
+        <li>Scans can be numbered too — the number is an added text layer and never blurs the image.</li>
+        <li>
+          Encrypted PDFs must be
+          <a href="/unlock-pdf">unlocked</a>
+          first.
+        </li>
+        <li>Numbering before merging other files breaks the sequence. The right order: merge first, number last.</li>
+        <li>
+          To combine numbers with a “Confidential” mark, tile the
+          <a href="/watermark-pdf">watermark</a>
+          lightly across the middle and keep numbers in the footer — the two never collide.
+        </li>
+      </ul>
+
+      <h2>Post-numbering checklist</h2>
+      <p>
+        After downloading, flip through at least three pages: the first, one in the middle and the
+        last. Confirm the numbers are continuous, consistently positioned, not covered by body text,
+        and that “of Y” on the last page is correct. For batches, spot-check the first page of each
+        file — the start value is what usually goes wrong.
+      </p>
+    </>
   );
 }

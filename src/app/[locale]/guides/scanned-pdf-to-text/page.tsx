@@ -2,10 +2,9 @@ import type { Metadata } from "next";
 import { getGuideBySlug, getGuideMetadata } from "@/config/guides";
 import { GuideArticle, GuideToolCta } from "@/components/guides/guide-article";
 
-export const metadata: Metadata = getGuideMetadata("scanned-pdf-to-text");
 const guide = getGuideBySlug("scanned-pdf-to-text")!;
 
-const faq = [
+const faqZh = [
   {
     q: "OCR 会上传我的文件吗？",
     a: "不会。Aixuno PDF（pdf.aixuno.com）的识别引擎在浏览器本地运行，语言包下载完成后即使断网也能继续识别，合同、证件等敏感扫描件更放心。",
@@ -28,9 +27,47 @@ const faq = [
   },
 ];
 
-export default function ScannedPdfToTextPage() {
+const faqEn = [
+  {
+    q: "Does OCR upload my files?",
+    a: "No. Aixuno PDF's (pdf.aixuno.com) recognition engine runs locally in your browser; once the language pack is downloaded it keeps working offline — reassuring for sensitive scans like contracts and IDs.",
+  },
+  {
+    q: "Why does the result contain so many typos?",
+    a: "The usual causes: low scan resolution, skewed pages, tiny fonts, or the wrong language selected for mixed Chinese-English text. Work through the five tips in this guide — it usually improves markedly.",
+  },
+  {
+    q: "Can it recognize tables and rebuild an Excel file?",
+    a: "No. Output is plain text; tables come out line by line in reading order and need manual cleanup. For table-heavy documents, keep the original.",
+  },
+  {
+    q: "What about handwritten signatures and notes?",
+    a: "Handwriting recognition is far weaker than print. Treat it as a clue, not a result — verify important content by hand.",
+  },
+  {
+    q: "Do I upload a multi-page scan page by page?",
+    a: "No need. A multi-page PDF is recognized page by page, or upload several images at once — up to 10 files, 50MB each.",
+  },
+];
+
+type Props = { params: { locale: string } };
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  return getGuideMetadata("scanned-pdf-to-text", params.locale);
+}
+
+export default function ScannedPdfToTextPage({ params }: Props) {
+  const isZh = params.locale === "zh";
   return (
-    <GuideArticle guide={guide} faq={faq}>
+    <GuideArticle guide={guide} locale={params.locale} faq={isZh ? faqZh : faqEn}>
+      {isZh ? <ZhBody /> : <EnBody />}
+    </GuideArticle>
+  );
+}
+
+function ZhBody() {
+  return (
+    <>
       <p>
         扫描件 PDF 里的文字选不中、复制出来是空白，是因为整页其实是一张图片。要把它变成可编辑、可搜索的文字，需要
         OCR（光学字符识别）。下面用浏览器里的免费 OCR 工具，把扫描 PDF 转成可复制的文本，并说明哪些情况识别率会明显下降。
@@ -67,6 +104,7 @@ export default function ScannedPdfToTextPage() {
         href="/ocr-text"
         label="OCR 文字识别（扫描件转可复制文字）"
         description="支持 PDF 与图片，中文、英文、中英混合三种语言模式，本地识别不上传。"
+        locale="zh"
       />
 
       <h2>提高识别率的 5 个技巧</h2>
@@ -121,6 +159,125 @@ export default function ScannedPdfToTextPage() {
       <p>
         反过来，如果 PDF 本身是文字型，只是想提取某些页的文字，不必 OCR——直接选中复制，或用提取页面导出那几页即可。
       </p>
-    </GuideArticle>
+    </>
+  );
+}
+
+function EnBody() {
+  return (
+    <>
+      <p>
+        When text in a scanned PDF can't be selected and copying yields nothing, it's because every
+        page is actually an image. Turning it into editable, searchable text takes OCR (optical
+        character recognition). Here's how to convert a scanned PDF into copyable text with a free
+        browser tool — and which situations cause accuracy to drop.
+      </p>
+
+      <h2>First, confirm you have a “fake PDF”</h2>
+      <p>
+        Open the PDF and try selecting a passage with your mouse. If nothing selects and search
+        finds no keywords, the pages are images (scans or photos) — that's the case that needs
+        OCR. If text selects normally, just copy it; no recognition required.
+      </p>
+      <p>
+        There's also a mixed case: a document with both a text layer and scanned pages. Check
+        whether the table of contents is selectable, then decide whether to recognize the whole
+        file — no point re-OCR'ing text that's already crisp.
+      </p>
+
+      <h2>Steps: scanned PDF to text</h2>
+      <ol>
+        <li>Open the “OCR Text Recognition” tool.</li>
+        <li>
+          Upload the scanned PDF, or JPG/PNG/WEBP images directly. Up to 10 files at 50MB each;
+          multi-page PDFs are recognized page by page.
+        </li>
+        <li>
+          Choose the recognition language: Chinese material → “Chinese only”; English → “English
+          only”; mixed Chinese-English (papers, manuals) → the default “Chinese + English”.
+        </li>
+        <li>
+          Click Start. The first run downloads a language pack; your browser caches it afterwards.
+          Recognition runs entirely locally — nothing uploads.
+        </li>
+        <li>
+          When it finishes, copy in one click or download as TXT; to keep the result as a document,
+          download it as a text-only PDF.
+        </li>
+      </ol>
+
+      <GuideToolCta
+        href="/ocr-text"
+        label="OCR Text Recognition (scans → copyable text)"
+        description="Works with PDFs and images; Chinese, English and mixed modes — local, nothing uploaded."
+        locale="en"
+      />
+
+      <h2>Five tips for better accuracy</h2>
+      <ol>
+        <li>
+          <strong>Scan at 300dpi or higher.</strong> Below 150dpi, small text strokes break apart
+          and no OCR can recover them. When photographing with a phone, fill the frame with text.
+        </li>
+        <li>
+          <strong>Straighten the page.</strong> Beyond ~5 degrees of skew, lines get shredded.
+          Correct it with
+          <a href="/rotate-pdf">Rotate PDF</a>
+          first, then recognize.
+        </li>
+        <li>
+          <strong>Crop dark edges and binding shadows.</strong> Use
+          <a href="/crop-pdf">Crop PDF</a>
+          to remove dark borders, fingers and desk clutter around the page.
+        </li>
+        <li>
+          <strong>Prefer single-column layouts.</strong> Two- or three-column newspapers and papers
+          tend to interleave lines. Crop by column and run recognition twice.
+        </li>
+        <li>
+          <strong>Mixed Chinese-English: don't pick “Chinese only”.</strong> English words become
+          garbled rare characters; “Chinese + English” is the stable choice — and pure English
+          material is most accurate with “English only”.
+        </li>
+      </ol>
+
+      <h2>What OCR can't do</h2>
+      <ul>
+        <li>
+          <strong>It doesn't preserve layout.</strong> Tables become line-by-line text you must
+          rebuild in Excel; images, flowcharts, headers and footers get mixed into the body.
+        </li>
+        <li>
+          <strong>Handwriting, stylized type and stamp text recognize poorly.</strong> Signatures,
+          annotations and seal text need human verification.
+        </li>
+        <li>
+          <strong>Formulas, sub/superscripts and vertical text error out.</strong> Math mostly
+          comes back as scattered symbols.
+        </li>
+        <li>
+          <strong>No automatic sentence breaking.</strong> Output follows visual lines; you merge
+          and re-paragraph long passages yourself.
+        </li>
+      </ul>
+      <p>
+        So think of OCR as “fishing the text out”, not “rebuilding the layout”. Always proofread
+        recognized contracts and invoices paragraph by paragraph — especially numbers, amounts, ID
+        numbers and dates, where a single wrong digit matters.
+      </p>
+
+      <h2>What to do with the text</h2>
+      <p>
+        TXT is ideal for pasting into Word, Notion or notes apps for further editing; a text-only
+        PDF suits archiving or sending to people who can't open TXT. If you only need a few pages
+        of the original, cut them out with
+        <a href="/extract-pages">Extract Pages</a>
+        first and recognize just those — half the time.
+      </p>
+      <p>
+        Conversely, if the PDF is text-based and you only want some pages' text, skip OCR entirely
+        — select and copy, or export those pages via Extract Pages.
+      </p>
+    </>
   );
 }

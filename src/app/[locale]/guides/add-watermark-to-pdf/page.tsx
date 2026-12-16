@@ -2,10 +2,9 @@ import type { Metadata } from "next";
 import { getGuideBySlug, getGuideMetadata } from "@/config/guides";
 import { GuideArticle, GuideToolCta } from "@/components/guides/guide-article";
 
-export const metadata: Metadata = getGuideMetadata("add-watermark-to-pdf");
 const guide = getGuideBySlug("add-watermark-to-pdf")!;
 
-const faq = [
+const faqZh = [
   {
     q: "加水印后文件会变大吗？",
     a: "会略微增加，因为每页多了一层文字对象，通常只有几十 KB 级别，对发送和存储几乎没有影响。",
@@ -28,9 +27,47 @@ const faq = [
   },
 ];
 
-export default function AddWatermarkToPdfPage() {
+const faqEn = [
+  {
+    q: "Does adding a watermark make the file bigger?",
+    a: "Only slightly — one extra text object per page, typically tens of KB. It has virtually no effect on sharing or storage.",
+  },
+  {
+    q: "Can the watermark be removed?",
+    a: "The tool doesn't offer removal. Watermarks are drawn directly onto pages and no ordinary reader deletes them in one click; but technically they can still be cropped or covered, so a watermark is no substitute for encryption.",
+  },
+  {
+    q: "Can I watermark only some pages?",
+    a: "The whole file is stamped uniformly. To mark only certain pages, split or extract them first, process, then merge back.",
+  },
+  {
+    q: "Will non-Latin watermark text garble?",
+    a: "No. Aixuno PDF (pdf.aixuno.com) renders watermarks with a built-in font, so words like “Confidential” or “Internal” display correctly in any script.",
+  },
+  {
+    q: "Can the file still be printed and copied with a watermark?",
+    a: "Yes. A watermark only adds a visible mark; permissions are untouched. To restrict printing or copying, use encrypted PDF with a password and permissions.",
+  },
+];
+
+type Props = { params: { locale: string } };
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  return getGuideMetadata("add-watermark-to-pdf", params.locale);
+}
+
+export default function AddWatermarkToPdfPage({ params }: Props) {
+  const isZh = params.locale === "zh";
   return (
-    <GuideArticle guide={guide} faq={faq}>
+    <GuideArticle guide={guide} locale={params.locale} faq={isZh ? faqZh : faqEn}>
+      {isZh ? <ZhBody /> : <EnBody />}
+    </GuideArticle>
+  );
+}
+
+function ZhBody() {
+  return (
+    <>
       <p>
         给 PDF 加水印，最常见的目的是标明「机密」「草稿」或版权归属，让别人转发时留有出处。站内工具支持中文文字水印，可调透明度、旋转角度、字号，并选择平铺或居中排版。下面说明每个参数怎么选，以及水印能做到和做不到什么。
       </p>
@@ -86,6 +123,7 @@ export default function AddWatermarkToPdfPage() {
         href="/watermark-pdf"
         label="添加 PDF 水印（中文文字，四档透明度）"
         description="支持批量、可调角度与字号，水印叠加在每一页，原文字仍可复制。"
+        locale="zh"
       />
 
       <h2>使用时的注意事项</h2>
@@ -110,6 +148,109 @@ export default function AddWatermarkToPdfPage() {
       <p>
         正式材料经常同时需要「机密」标识和页码。建议把水印放在页面中部平铺、透明度调浅，页码放在页脚居中或靠右，互不干扰。先加水印再加页码，或反过来都可以，两者都是叠加操作，不会互相覆盖（除非位置重叠）。
       </p>
-    </GuideArticle>
+    </>
+  );
+}
+
+function EnBody() {
+  return (
+    <>
+      <p>
+        Watermarking a PDF usually means marking it “Confidential”, “Draft” or claiming ownership,
+        so forwarded copies stay traceable. The built-in tool supports text watermarks (any script
+        included) with adjustable opacity, rotation and size, in tiled or centered layouts. Here's
+        how to choose each setting — and what a watermark can and cannot do.
+      </p>
+
+      <h2>What watermarks are good for</h2>
+      <ul>
+        <li>Mark internal documents “Confidential — do not distribute” to reduce accidental forwarding.</li>
+        <li>Tag review copies as “Draft” so they're never mistaken for the final version.</li>
+        <li>Stamp company or author names on designs and proposals to claim ownership.</li>
+        <li>Mark ID photocopies “For XX use only” to limit misuse.</li>
+      </ul>
+      <p>
+        But keep one thing straight: <strong>a watermark is drawn content, not encryption</strong>.
+        Someone with tools can crop, cover or OCR around it. For truly sensitive files, also set an
+        open password with
+        <a href="/protect-pdf">Protect PDF</a>.
+      </p>
+
+      <h2>Choosing the settings</h2>
+      <h3>Watermark text</h3>
+      <p>
+        Shorter is clearer — 2–8 characters works best: “Confidential”, “Internal”, “Draft”, “For
+        interview use only”. Long sentences crowd a tiled layout; shorten the text or reduce the
+        font size instead.
+      </p>
+      <h3>Opacity</h3>
+      <p>
+        Four presets: Very light (~8%), Light (~15%, recommended), Medium (~30%), Strong (~50%).
+        For text-dense contracts use Very light or Light so reading is unaffected; Medium when you
+        need to discourage screenshot reuse.
+      </p>
+      <h3>Rotation</h3>
+      <p>
+        The default 45-degree diagonal covers well without fully blocking the text — the most
+        universal choice. For a big centered look, drop the angle to 0–15 degrees and switch to
+        “Centered”.
+      </p>
+      <h3>Font size</h3>
+      <p>
+        Default is 60px. On A4, 60–90 suits tiling; a single centered mark can go 100–150 for
+        prominence. Avoid huge sizes over small body text — you'll bury key sentences.
+      </p>
+      <h3>Tiled or centered</h3>
+      <p>
+        Tiling fits recurring notices like “Confidential” with fuller coverage; centering suits one
+        bold company name or “Specimen” and keeps the page clean. Pick by purpose.
+      </p>
+
+      <h2>Step by step</h2>
+      <ol>
+        <li>Open the “Add Watermark” tool.</li>
+        <li>
+          Upload your PDFs — up to 10 files, 200MB each. One set of settings applies to all of
+          them, ideal for batches of similar material.
+        </li>
+        <li>Type the watermark text (default: “Confidential”).</li>
+        <li>Adjust opacity, rotation and size, and pick tiled or centered layout.</li>
+        <li>Click Add Watermark and download; multiple files can be packed into a ZIP.</li>
+      </ol>
+
+      <GuideToolCta
+        href="/watermark-pdf"
+        label="Add a PDF watermark (any-script text, four opacity presets)"
+        description="Batch-ready, adjustable angle and size — stamped on every page, original text stays copyable."
+        locale="en"
+      />
+
+      <h2>Things to watch</h2>
+      <ul>
+        <li>
+          <strong>Every page gets stamped</strong>, covers and blanks included. To keep the cover
+          clean, pull it out with
+          <a href="/extract-pages">Extract Pages</a>
+          first, then
+          <a href="/merge-pdf">merge</a> back afterwards.
+        </li>
+        <li>The watermark is an overlay — the original text layer is untouched; copying and search still work.</li>
+        <li>Scans can be watermarked too; the mark simply sits on top of the image.</li>
+        <li>
+          Encrypted files need
+          <a href="/unlock-pdf">unlocking</a>
+          before watermarking.
+        </li>
+        <li>Need a logo watermark? The tool supports text only — write the brand name instead.</li>
+      </ul>
+
+      <h2>Watermark plus page numbers</h2>
+      <p>
+        Formal documents often need both a “Confidential” mark and page numbers. Tile the watermark
+        across the middle at low opacity, put numbers in the footer center or outer edge — they
+        don't interfere. Order doesn't matter: both are overlays and never overwrite each other
+        (unless positioned on top of one another).
+      </p>
+    </>
   );
 }

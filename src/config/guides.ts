@@ -6,19 +6,27 @@ import type { Metadata } from "next";
  */
 export interface GuideMeta {
   slug: string;
-  /** 页面 H1 与 metadata title（不含站点后缀） */
+  /** 页面 H1 与 metadata title（不含站点后缀）——zh */
   title: string;
-  /** meta description，150 字以内 */
+  /** meta description，150 字以内——zh */
   description: string;
-  /** 列表页卡片摘要 */
+  /** 列表页卡片摘要——zh */
   summary: string;
   /** 对应站内工具 slug */
   toolSlug: string;
+  /** 工具名——zh */
   toolName: string;
   /** 建议 3 个，必须存在于本列表，避免死链 */
   related: string[];
   datePublished: string;
   dateModified: string;
+  /** 英文版元数据：非 zh 路由使用（ja/fr/de 亦回退到此层） */
+  en: {
+    title: string;
+    description: string;
+    summary: string;
+    toolName: string;
+  };
 }
 
 export const GUIDE_LIST_PATH = "/guides/";
@@ -27,6 +35,27 @@ const PUBLISHED = "2026-11-23";
 const MODIFIED = "2026-11-23";
 
 export const GUIDES: GuideMeta[] = [
+  {
+    slug: "ilovepdf-smallpdf-alternative",
+    title: "iLovePDF vs Smallpdf：免上传的免费替代方案",
+    description:
+      "客观对比 iLovePDF、Smallpdf 与 Aixuno PDF（pdf.aixuno.com）：上传模式、免费额度、账号门槛三个维度的事实对照，以及浏览器本地 PDF 工具为什么能同时绕开这三道门槛。",
+    summary:
+      "iLovePDF 与 Smallpdf 都要上传文件、免费额度受限。Aixuno PDF 全部在浏览器本地处理——免费、无限制、无需注册。",
+    toolSlug: "compress-pdf",
+    toolName: "压缩 PDF",
+    related: ["compress-pdf-to-1mb", "merge-multiple-pdfs", "remove-pdf-password"],
+    datePublished: "2026-12-16",
+    dateModified: "2026-12-16",
+    en: {
+      title: "iLovePDF vs Smallpdf: the free, no-upload alternative",
+      description:
+        "A factual comparison of iLovePDF, Smallpdf and Aixuno PDF (pdf.aixuno.com): upload models, free-tier limits, account requirements — and how browser-local PDF tools sidestep all three.",
+      summary:
+        "iLovePDF and Smallpdf upload your files and cap their free tiers. Aixuno PDF processes everything locally in your browser — free, unlimited, no sign-up.",
+      toolName: "Compress PDF",
+    },
+  },
   {
     slug: "compress-pdf-to-1mb",
     title: "PDF 怎么压缩到 1MB 以下？4 档压缩实测对比",
@@ -39,6 +68,14 @@ export const GUIDES: GuideMeta[] = [
     related: ["extract-pages-from-pdf", "merge-multiple-pdfs", "pdf-to-jpg-high-quality"],
     datePublished: PUBLISHED,
     dateModified: MODIFIED,
+    en: {
+      title: "How to compress a PDF under 1MB: 4 strength levels compared",
+      description:
+        "Application portals and email attachments demanding PDFs under 1MB? We tested all four compression levels, explain how far scanned and text-based PDFs can shrink, and how to do it free in your browser.",
+      summary:
+        "From picking the right strength level to fallbacks when it won't shrink further — works for scanned and image-heavy PDFs.",
+      toolName: "Compress PDF",
+    },
   },
   {
     slug: "extract-pages-from-pdf",
@@ -52,6 +89,14 @@ export const GUIDES: GuideMeta[] = [
     related: ["compress-pdf-to-1mb", "merge-multiple-pdfs", "add-page-numbers-to-pdf"],
     datePublished: PUBLISHED,
     dateModified: MODIFIED,
+    en: {
+      title: "How to extract specific pages from a PDF",
+      description:
+        "Only need a few pages from a PDF? Pick them on thumbnails and export a new file with original quality. This guide compares extracting, splitting and deleting pages, with step-by-step instructions.",
+      summary:
+        "Extract selected pages, split one page per file, or delete the rest — three needs, three tools, one comparison table.",
+      toolName: "Extract PDF Pages",
+    },
   },
   {
     slug: "scanned-pdf-to-text",
@@ -65,6 +110,14 @@ export const GUIDES: GuideMeta[] = [
     related: ["pdf-to-jpg-high-quality", "compress-pdf-to-1mb", "extract-pages-from-pdf"],
     datePublished: PUBLISHED,
     dateModified: MODIFIED,
+    en: {
+      title: "How to convert a scanned PDF to editable text: OCR guide",
+      description:
+        "Scanned PDFs are images — you can't copy the text. This guide shows how to run browser-local OCR to turn scans into copyable text, plus 5 practical tips to raise recognition accuracy.",
+      summary:
+        "Can't extract text from a scanned PDF? From language selection to scan resolution, step by step to copyable text.",
+      toolName: "OCR Text Recognition",
+    },
   },
   {
     slug: "add-watermark-to-pdf",
@@ -78,6 +131,14 @@ export const GUIDES: GuideMeta[] = [
     related: ["add-page-numbers-to-pdf", "remove-pdf-password", "merge-multiple-pdfs"],
     datePublished: PUBLISHED,
     dateModified: MODIFIED,
+    en: {
+      title: "How to add a watermark to a PDF: text, opacity and rotation",
+      description:
+        "Stamp “Confidential”, “Draft” or your company name across a PDF to stop casual forwarding. This guide covers watermark text, opacity, rotation, size, and tiled vs centered layouts.",
+      summary:
+        "Opacity, rotation angle, size, tiled or centered — four settings decide whether a watermark is effective without blocking reading.",
+      toolName: "Add Watermark",
+    },
   },
   {
     slug: "merge-multiple-pdfs",
@@ -91,6 +152,14 @@ export const GUIDES: GuideMeta[] = [
     related: ["extract-pages-from-pdf", "compress-pdf-to-1mb", "add-page-numbers-to-pdf"],
     datePublished: PUBLISHED,
     dateModified: MODIFIED,
+    en: {
+      title: "How to merge multiple PDFs into one: order and size caveats",
+      description:
+        "Merging PDFs is easy, but page order, page sizes, encryption and total volume all affect the result. Steps to merge, four things to check first — free, local, nothing uploaded.",
+      summary:
+        "Order follows your upload sequence; size, orientation, encryption and volume should be handled first — three steps to one file.",
+      toolName: "Merge PDF",
+    },
   },
   {
     slug: "add-page-numbers-to-pdf",
@@ -104,6 +173,14 @@ export const GUIDES: GuideMeta[] = [
     related: ["add-watermark-to-pdf", "merge-multiple-pdfs", "extract-pages-from-pdf"],
     datePublished: PUBLISHED,
     dateModified: MODIFIED,
+    en: {
+      title: "How to add page numbers to a PDF: position, format, start value",
+      description:
+        "Theses, contracts and bids all need page numbers. Six placements, three formats, custom start values, and how to keep the cover page unnumbered — all free in your browser.",
+      summary:
+        "Bottom center or outer edge? Plain digits or “Page X of Y”? One guide to pick the right page-number setup.",
+      toolName: "Add Page Numbers",
+    },
   },
   {
     slug: "pdf-to-jpg-high-quality",
@@ -117,6 +194,14 @@ export const GUIDES: GuideMeta[] = [
     related: ["scanned-pdf-to-text", "compress-pdf-to-1mb", "merge-multiple-pdfs"],
     datePublished: PUBLISHED,
     dateModified: MODIFIED,
+    en: {
+      title: "PDF to JPG without losing sharpness: choosing the right scale",
+      description:
+        "Blurry PDF-to-JPG exports usually mean the scale was set too low. What changes between 1x, 1.5x and 2x, how file size reacts, and which level fits which use case.",
+      summary:
+        "Sharpness comes from the source resolution times the export scale — pick the wrong scale and no tool can save it.",
+      toolName: "PDF to JPG",
+    },
   },
   {
     slug: "remove-pdf-password",
@@ -130,6 +215,14 @@ export const GUIDES: GuideMeta[] = [
     related: ["compress-pdf-to-1mb", "merge-multiple-pdfs", "add-watermark-to-pdf"],
     datePublished: PUBLISHED,
     dateModified: MODIFIED,
+    en: {
+      title: "How to remove a PDF password or editing restriction",
+      description:
+        "A PDF “password” is two different things: an open password and a permission restriction. When you can strip the restriction directly, when you must enter the original password, and how to re-encrypt afterwards — all locally in your browser.",
+      summary:
+        "Opens-but-can't-edit and asks-for-password-every-time are two different problems with two different fixes.",
+      toolName: "Unlock PDF",
+    },
   },
 ];
 
@@ -137,38 +230,66 @@ export function getGuideBySlug(slug: string): GuideMeta | undefined {
   return GUIDES.find((g) => g.slug === slug);
 }
 
-export function getGuideMetadata(slug: string): Metadata {
+/** locale-aware 文案访问：zh 用正主字段，其余（en/ja/fr/de/ko）用 en 层 */
+export function guideCopy(guide: GuideMeta, locale: string) {
+  const isZh = locale === "zh";
+  return {
+    title: isZh ? guide.title : guide.en.title,
+    description: isZh ? guide.description : guide.en.description,
+    summary: isZh ? guide.summary : guide.en.summary,
+    toolName: isZh ? guide.toolName : guide.en.toolName,
+  };
+}
+
+export function getGuideMetadata(slug: string, locale: string = "zh"): Metadata {
   const guide = getGuideBySlug(slug);
   if (!guide) return {};
 
-  const url = `https://pdf.aixuno.com/zh/guides/${slug}/`;
+  const copy = guideCopy(guide, locale);
+  const ogLocale =
+    locale === "zh" ? "zh_CN" :
+    locale === "ko" ? "ko_KR" :
+    locale === "ja" ? "ja_JP" :
+    locale === "fr" ? "fr_FR" :
+    locale === "de" ? "de_DE" : "en_US";
+  const inLanguage = locale === "zh" ? "zh-CN" : locale;
+  const url = `https://pdf.aixuno.com/${locale}/guides/${slug}/`;
 
   return {
-    title: guide.title,
-    description: guide.description,
+    title: copy.title,
+    description: copy.description,
     alternates: {
       canonical: url,
+      languages: {
+        "zh-CN": `https://pdf.aixuno.com/zh/guides/${slug}/`,
+        en: `https://pdf.aixuno.com/en/guides/${slug}/`,
+        ko: `https://pdf.aixuno.com/ko/guides/${slug}/`,
+        ja: `https://pdf.aixuno.com/ja/guides/${slug}/`,
+        fr: `https://pdf.aixuno.com/fr/guides/${slug}/`,
+        de: `https://pdf.aixuno.com/de/guides/${slug}/`,
+        "x-default": `https://pdf.aixuno.com/en/guides/${slug}/`,
+      },
     },
     openGraph: {
-      title: `${guide.title} - Aixuno PDF`,
-      description: guide.description,
+      title: `${copy.title} - Aixuno PDF`,
+      description: copy.description,
       url,
       siteName: "Aixuno PDF",
       type: "article",
-      locale: "zh_CN",
+      locale: ogLocale,
       images: [
         {
           url: "/og-image.png",
           width: 1200,
           height: 630,
-          alt: guide.title,
+          alt: copy.title,
         },
       ],
     },
     twitter: {
       card: "summary_large_image",
-      title: `${guide.title} - Aixuno PDF`,
-      description: guide.description,
+      title: `${copy.title} - Aixuno PDF`,
+      description: copy.description,
       images: ["/og-image.png"],
     },
   };

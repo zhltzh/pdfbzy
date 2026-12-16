@@ -2,10 +2,9 @@ import type { Metadata } from "next";
 import { getGuideBySlug, getGuideMetadata } from "@/config/guides";
 import { GuideArticle, GuideToolCta } from "@/components/guides/guide-article";
 
-export const metadata: Metadata = getGuideMetadata("extract-pages-from-pdf");
 const guide = getGuideBySlug("extract-pages-from-pdf")!;
 
-const faq = [
+const faqZh = [
   {
     q: "提取某几页会把文件变小吗？",
     a: "会，只保留选中的页面，体积通常按比例下降。但如果单页里嵌了很大的图片，这一页本身仍然可能占几百 KB。",
@@ -28,9 +27,47 @@ const faq = [
   },
 ];
 
-export default function ExtractPagesFromPdfPage() {
+const faqEn = [
+  {
+    q: "Does extracting pages make the file smaller?",
+    a: "Yes — keeping only the selected pages usually shrinks the file proportionally. But if one page embeds a huge image, that page alone can still weigh hundreds of KB.",
+  },
+  {
+    q: "Can I extract pages from several PDFs at once?",
+    a: "One file per run. To pull a few pages from several documents, extract from each, then combine the results with “Merge PDF”.",
+  },
+  {
+    q: "What's the difference between extracting and splitting a PDF?",
+    a: "Extraction lets you pick any pages into a single new file; splitting turns every page into its own file for per-page archiving. When you only want a few pages, extraction is the faster path.",
+  },
+  {
+    q: "Is the extracted PDF still searchable?",
+    a: "Yes. Aixuno PDF (pdf.aixuno.com) copies the original page objects — text layers, vectors and links are preserved as-is; nothing becomes an image.",
+  },
+  {
+    q: "Does it work on my phone?",
+    a: "Yes — page thumbnails are tap-to-select on touch screens. No app install, and files never leave your phone.",
+  },
+];
+
+type Props = { params: { locale: string } };
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  return getGuideMetadata("extract-pages-from-pdf", params.locale);
+}
+
+export default function ExtractPagesFromPdfPage({ params }: Props) {
+  const isZh = params.locale === "zh";
   return (
-    <GuideArticle guide={guide} faq={faq}>
+    <GuideArticle guide={guide} locale={params.locale} faq={isZh ? faqZh : faqEn}>
+      {isZh ? <ZhBody /> : <EnBody />}
+    </GuideArticle>
+  );
+}
+
+function ZhBody() {
+  return (
+    <>
       <p>
         只想要 PDF 里的某几页，最省事的做法是「提取页面」：上传文件、在缩略图上勾选需要的页、导出一个新的
         PDF，不必装软件，也不会像截图那样丢画质。下面把提取页面、拆分、删除页面这三种容易混淆的操作讲清楚，再给出可以直接照做的步骤。
@@ -66,6 +103,7 @@ export default function ExtractPagesFromPdfPage() {
         href="/extract-pages"
         label="提取 PDF 页面（缩略图勾选，无损导出）"
         description="上传一个 PDF，点选需要的页面，几秒生成新文件，全程本地处理。"
+        locale="zh"
       />
 
       <h2>提取会掉画质吗</h2>
@@ -117,6 +155,115 @@ export default function ExtractPagesFromPdfPage() {
         <a href="/watermark-pdf">水印</a>
         ，或转成图片。例如把多份证明材料的签字页各提取一页，合并成一份「签字页汇总」，比整份材料传来传去清晰得多。
       </p>
-    </GuideArticle>
+    </>
+  );
+}
+
+function EnBody() {
+  return (
+    <>
+      <p>
+        When you only need a few pages of a PDF, “Extract pages” is the fastest route: upload the
+        file, tick the pages you want on the thumbnails, export a new PDF — no software to install
+        and no quality loss like screenshotting. Below, we untangle the three easily-confused
+        operations (extract, split, delete), then walk through the exact steps.
+      </p>
+
+      <h2>Three needs, three tools — don't mix them up</h2>
+      <ul>
+        <li>
+          <strong>Keep only certain pages</strong> (say, pages 3, 7 and 12) → use
+          <a href="/extract-pages">Extract PDF Pages</a>
+        </li>
+        <li>
+          <strong>Every page as its own file</strong> (e.g. per-invoice archiving) → use
+          <a href="/split-pdf">Split PDF</a>
+        </li>
+        <li>
+          <strong>Remove a few pages, keep the rest</strong> → use
+          <a href="/delete-pages">Delete PDF Pages</a>
+        </li>
+      </ul>
+      <p>
+        None of the three alters page content — they only differ in which pages survive. Picking
+        the wrong one won't damage the file, but you'll redo the work.
+      </p>
+
+      <h2>Using “Extract PDF Pages”, step by step</h2>
+      <ol>
+        <li>Open the Extract PDF Pages tool.</li>
+        <li>Upload one PDF, up to 50MB. Parsing happens locally in your browser — nothing uploads.</li>
+        <li>Pages appear as thumbnails; tap the ones you want, tap again to deselect.</li>
+        <li>Check the “N pages selected” counter at the bottom, then click “Extract selected pages”.</li>
+        <li>Download the new PDF, named like “original-extractN.pdf” so it's easy to tell apart.</li>
+      </ol>
+
+      <GuideToolCta
+        href="/extract-pages"
+        label="Extract PDF Pages (thumbnail picker, lossless export)"
+        description="Upload one PDF, pick your pages, get a new file in seconds — fully local."
+        locale="en"
+      />
+
+      <h2>Does extraction lose quality?</h2>
+      <p>
+        No. Extraction copies the original page objects — no re-rendering, no image
+        re-compression; text layers, vectors, links and form annotations all survive. This is
+        fundamentally different from “convert to images and rebuild a PDF”, which turns text into
+        pixels: blurry and unsearchable.
+      </p>
+      <p>
+        If the extracted pages look “smaller”, that's usually an illusion or preview scaling.
+        Compare text sharpness between the original and the export — normally identical.
+      </p>
+
+      <h2>Order and page sizes</h2>
+      <p>
+        Output follows the original page numbers, low to high, even if you ticked pages out of
+        order. Page sizes are preserved too — an A4/A5 mix isn't force-scaled, and each page prints
+        at its own size. To reorder, extract first and then drag pages in
+        <a href="/reorder-pages">Reorder Pages</a>.
+      </p>
+
+      <h2>Common problems and fixes</h2>
+      <h3>The file is over 50MB and won't load</h3>
+      <p>
+        Run it through
+        <a href="/compress-pdf">Compress PDF</a>
+        first, or delete irrelevant pages to cut the size. Note that compression changes quality —
+        if the original is going through review, prefer splitting at the source rather than
+        crushing it.
+      </p>
+      <h3>Won't open, or says it's encrypted</h3>
+      <p>
+        PDFs with an open password need
+        <a href="/unlock-pdf">unlocking</a>
+        first; files with only an “edit restricted” flag usually process fine. If you don't know
+        the password, ask whoever provided the file.
+      </p>
+      <h3>Too many pages to find the target</h3>
+      <p>
+        Thumbnails are ordered by page number; the first render of 100+ pages takes a few seconds.
+        Note the page numbers you need, then scroll — far faster than flipping one by one.
+      </p>
+      <h3>You actually want images, not a PDF</h3>
+      <p>
+        If the goal is showing pages to someone, exporting directly with
+        <a href="/pdf-to-jpg">PDF to JPG</a>
+        fits better and skips extraction entirely.
+      </p>
+
+      <h2>What to do after extracting</h2>
+      <p>
+        The extracted pages can be
+        <a href="/merge-pdf">merged</a>
+        into another document, get
+        <a href="/page-number">page numbers</a>
+        or a
+        <a href="/watermark-pdf">watermark</a>, or be converted to images. A classic move: extract
+        the signature page from each of several agreements and merge them into one “signature
+        summary” — far cleaner than passing whole documents around.
+      </p>
+    </>
   );
 }

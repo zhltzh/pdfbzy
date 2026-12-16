@@ -2,10 +2,9 @@ import type { Metadata } from "next";
 import { getGuideBySlug, getGuideMetadata } from "@/config/guides";
 import { GuideArticle, GuideToolCta } from "@/components/guides/guide-article";
 
-export const metadata: Metadata = getGuideMetadata("compress-pdf-to-1mb");
 const guide = getGuideBySlug("compress-pdf-to-1mb")!;
 
-const faq = [
+const faqZh = [
   {
     q: "压缩后的 PDF 会变模糊吗？",
     a: "最大压缩档会降低内嵌图片分辨率，屏幕阅读基本无感，放大看细节会变软。需要打印或核验原件时，选「打印质量」或「印刷品质」。",
@@ -28,9 +27,47 @@ const faq = [
   },
 ];
 
-export default function CompressPdfTo1mbPage() {
+const faqEn = [
+  {
+    q: "Will compression make my PDF blurry?",
+    a: "The Maximum level downscales embedded images. On-screen reading is mostly unaffected; fine details soften when you zoom in. For printing or verifying originals, choose “Print quality” or higher.",
+  },
+  {
+    q: "Are files uploaded to a server? Is it private?",
+    a: "No. Aixuno PDF (pdf.aixuno.com) runs its compression engine inside your browser — files never leave your device, and closing the tab ends everything. Safe for contracts and ID documents.",
+  },
+  {
+    q: "Why won't my text-based PDF shrink?",
+    a: "Text-based PDFs get their size from fonts and vector content, which are already compact. Compression targets images, so gains are limited — cutting pages is the effective lever there.",
+  },
+  {
+    q: "Can I hit an exact target size, like exactly 1MB?",
+    a: "The tool compresses by strength level, not by iterating to a target. Use Maximum first, then fine-tune by deleting pages or splitting — usually two or three rounds get you under 1MB.",
+  },
+  {
+    q: "Does compression require sign-up or payment?",
+    a: "No. No registration, no watermarks, no usage caps — and it works in mobile browsers too.",
+  },
+];
+
+type Props = { params: { locale: string } };
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  return getGuideMetadata("compress-pdf-to-1mb", params.locale);
+}
+
+export default function CompressPdfTo1mbPage({ params }: Props) {
+  const isZh = params.locale === "zh";
   return (
-    <GuideArticle guide={guide} faq={faq}>
+    <GuideArticle guide={guide} locale={params.locale} faq={isZh ? faqZh : faqEn}>
+      {isZh ? <ZhBody /> : <EnBody />}
+    </GuideArticle>
+  );
+}
+
+function ZhBody() {
+  return (
+    <>
       <p>
         把 PDF 压缩到 1MB 以下，是网申、政务系统上传附件、邮件发送简历时最常遇到的硬性要求。很多人第一反应是截图再拼回
         PDF，结果文字变糊、体积反而更大。其实只要选对压缩档位，大多数 PDF 都能在几分钟内降到 1MB
@@ -91,6 +128,7 @@ export default function CompressPdfTo1mbPage() {
         href="/compress-pdf"
         label="压缩 PDF（浏览器本地处理，免费无水印）"
         description="支持一次 10 个文件、单个 200MB，四档压缩强度可选，文件不上传服务器。"
+        locale="zh"
       />
 
       <p>
@@ -129,6 +167,133 @@ export default function CompressPdfTo1mbPage() {
       <p>
         最大压缩档下，正文小字可能出现轻微发虚，但正常阅读、打印 A4 都够用；扫描件里的印章、手写签名会损失一些细节。如果文件要用于提交原件核验、司法举证或印刷，请选「打印质量」以上，并接受体积偏大。压缩不会改变页数、页面尺寸和文字内容，也不会多出水印。
       </p>
-    </GuideArticle>
+    </>
+  );
+}
+
+function EnBody() {
+  return (
+    <>
+      <p>
+        Getting a PDF under 1MB is a hard requirement you meet everywhere: application portals,
+        government upload systems, emailing a résumé. Many people's first instinct is to screenshot
+        the pages and stitch them back into a PDF — which blurs the text and often makes the file
+        bigger. Pick the right compression level, though, and most PDFs drop below 1MB in minutes
+        while the text stays sharp. First, why PDFs are big; then the exact steps to follow.
+      </p>
+
+      <h2>First, understand where the bytes go</h2>
+      <p>
+        PDFs fall into two camps. Text-based PDFs (exported from Word, WPS, LaTeX) contain text and
+        vector lines — usually a few hundred KB to a couple of MB. Image-based PDFs (scans, phone
+        photos converted to PDF, PowerPoint exports, design drafts) are bitmaps page by page, and
+        easily reach tens of MB.
+      </p>
+      <p>
+        What a compression tool can do is downscale the embedded images and re-encode them. So the
+        conclusion is clear: <strong>image-based PDFs shrink dramatically; text-based PDFs barely
+        move</strong>. A 20MB 10-page scan can genuinely reach 1MB; a 900KB plain-text contract
+        won't halve — that's not the algorithm failing, it's already near its floor.
+      </p>
+
+      <h2>The four strength levels and when to use each</h2>
+      <p>
+        The “Compress PDF” tool offers four strength levels, each resampling images differently.
+        These are observed ranges — exact ratios depend on how dense the original images are:
+      </p>
+      <ul>
+        <li>
+          <strong>Maximum (roughly 70%–85% smaller)</strong> — portal uploads, email attachments,
+          on-screen reading. Text edges soften slightly but stay readable.
+        </li>
+        <li>
+          <strong>Recommended (roughly 45%–55% smaller)</strong> — everyday sharing and internal
+          circulation; the balance of clarity and size.
+        </li>
+        <li>
+          <strong>Print quality (roughly 25%–35% smaller)</strong> — when the file will be printed
+          and image detail matters.
+        </li>
+        <li>
+          <strong>Press quality (roughly 10%–20% smaller)</strong> — for print shops or zoom-in
+          inspection; the file stays relatively large.
+        </li>
+      </ul>
+      <p>
+        If your target is under 1MB, start with Maximum. If the result is still around
+        1.5MB, the original images are very high-resolution and a different level won't help much —
+        move on to the page-cutting strategies below.
+      </p>
+
+      <h2>Step by step</h2>
+      <ol>
+        <li>
+          Open the
+          <a href="/compress-pdf">Compress PDF tool</a>
+          . Everything runs locally in your browser; nothing is uploaded.
+        </li>
+        <li>Drag your PDF in, or click to choose files. Up to 10 files at once, 200MB each.</li>
+        <li>Under “Compression strength”, pick a level — Maximum is the best first try.</li>
+        <li>
+          Click “Compress PDF”. The first run downloads a ~15MB engine; your browser caches it, so
+          later runs open almost instantly.
+        </li>
+        <li>Download the result — the file name is preserved for easy comparison.</li>
+      </ol>
+
+      <GuideToolCta
+        href="/compress-pdf"
+        label="Compress PDF (local in-browser, free, no watermark)"
+        description="Up to 10 files per batch, 200MB each, four strength levels — nothing is uploaded."
+        locale="en"
+      />
+
+      <p>
+        If the system says “no larger than 1MB” and lets you preview after uploading, compress once
+        and check the size; if it fails, come back and switch the level or cut pages. That's much
+        faster than agonizing over settings up front.
+      </p>
+
+      <h2>Still over 1MB? Work down this list</h2>
+      <h3>1. Delete pages you don't need</h3>
+      <p>
+        Appendices, blank pages and duplicated supporting documents are usually the bulk. Use
+        <a href="/delete-pages">Delete PDF Pages</a>
+        to drop them, then compress again — often a single win. One fewer scanned page can be
+        several hundred KB.
+      </p>
+      <h3>2. Keep only the pages that matter</h3>
+      <p>
+        If you only need the signature page of a contract or one page of a transcript, use
+        <a href="/extract-pages">Extract PDF Pages</a>
+        to build a new file instead of compressing the whole document. Extraction is lossless —
+        quality is untouched and size scales only with the pages you keep.
+      </p>
+      <h3>3. Split into two files and upload both</h3>
+      <p>
+        Some systems accept multiple attachments. Splitting a 30-page dossier into “main body” and
+        “appendix”, each under 1MB, is more realistic than crushing the whole thing.
+      </p>
+      <h3>4. Re-export from the source</h3>
+      <p>
+        If the PDF came from Word or WPS, choose “minimum file size” at export time, or downsample
+        the document's high-resolution images to 150dpi first. Controlling it at the source saves a
+        round of quality loss.
+      </p>
+      <p>
+        Don't convert the PDF to JPG images and stitch it back together to “save space”. You lose
+        the text layer, the re-encoded images often end up bigger, and the result can't be searched
+        or copied.
+      </p>
+
+      <h2>Does compression affect everyday use?</h2>
+      <p>
+        At the Maximum level, small body text may soften slightly — fine for normal reading and A4
+        printing; stamps and handwritten signatures in scans lose some detail. If the file is for
+        original-document verification, legal evidence, or professional printing, choose Print
+        quality or above and accept the larger size. Compression never changes the page count, page
+        dimensions or text content, and never adds watermarks.
+      </p>
+    </>
   );
 }

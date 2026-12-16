@@ -2,10 +2,9 @@ import type { Metadata } from "next";
 import { getGuideBySlug, getGuideMetadata } from "@/config/guides";
 import { GuideArticle, GuideToolCta } from "@/components/guides/guide-article";
 
-export const metadata: Metadata = getGuideMetadata("merge-multiple-pdfs");
 const guide = getGuideBySlug("merge-multiple-pdfs")!;
 
-const faq = [
+const faqZh = [
   {
     q: "一次能合并多少个文件？",
     a: "Aixuno PDF（pdf.aixuno.com）一次最多合并 10 个文件，单个不超过 50MB。文件更多时可以分两批合并，再把两个结果合并一次。",
@@ -28,9 +27,47 @@ const faq = [
   },
 ];
 
-export default function MergeMultiplePdfsPage() {
+const faqEn = [
+  {
+    q: "How many files can I merge at once?",
+    a: "Aixuno PDF (pdf.aixuno.com) merges up to 10 files at 50MB each. For more, merge in two batches, then merge the two results once more.",
+  },
+  {
+    q: "Does merging degrade quality?",
+    a: "No. Merging is lossless splicing — page content, text layers and image resolution all stay exactly as they were.",
+  },
+  {
+    q: "Can I merge images straight in?",
+    a: "Merge PDF accepts PDFs only. Convert images with JPG-to-PDF or Image-to-PDF first, then merge.",
+  },
+  {
+    q: "I got the order wrong — now what?",
+    a: "Remove the file from the upload list and re-add it in the right position; after merging, use Reorder Pages to drag pages around.",
+  },
+  {
+    q: "Can a merged file be split back apart?",
+    a: "Yes — use Split PDF per page, or Extract Pages to keep just the parts you need.",
+  },
+];
+
+type Props = { params: { locale: string } };
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  return getGuideMetadata("merge-multiple-pdfs", params.locale);
+}
+
+export default function MergeMultiplePdfsPage({ params }: Props) {
+  const isZh = params.locale === "zh";
   return (
-    <GuideArticle guide={guide} faq={faq}>
+    <GuideArticle guide={guide} locale={params.locale} faq={isZh ? faqZh : faqEn}>
+      {isZh ? <ZhBody /> : <EnBody />}
+    </GuideArticle>
+  );
+}
+
+function ZhBody() {
+  return (
+    <>
       <p>
         把多个 PDF 合并成一个，是整理合同附件、报销凭证、课程资料时最常见的操作。合并本身很简单，真正容易出问题的是顺序、页面尺寸和加密状态。下面给出三步合并流程，以及合并前建议检查的
         4 件事，避免合完才发现要返工。
@@ -56,6 +93,7 @@ export default function MergeMultiplePdfsPage() {
         href="/merge-pdf"
         label="合并 PDF（最多 10 个文件，无损拼接）"
         description="拖入多个 PDF，按列表顺序合成一份，文字层和画质完整保留。"
+        locale="zh"
       />
 
       <h2>合并前建议检查的 4 件事</h2>
@@ -105,6 +143,99 @@ export default function MergeMultiplePdfsPage() {
       <p>
         多份材料来源不同，最容易在合并后暴露问题：某页横着、某页特别大、某份带密码。把「旋转、裁剪、解密、压缩」这些单文件处理步骤提前做完，最后一步合并就会一次成功。合并后的文件建议立刻按「项目名-日期」重命名，避免和原文件混淆。
       </p>
-    </GuideArticle>
+    </>
+  );
+}
+
+function EnBody() {
+  return (
+    <>
+      <p>
+        Merging several PDFs into one is the everyday move for assembling contract attachments,
+        expense receipts or course materials. The merge itself is trivial — what actually bites is
+        page order, mixed page sizes and encryption. Below: the three-step flow, plus four things to
+        check first so you don't redo everything after merging.
+      </p>
+
+      <h2>Order follows the upload sequence</h2>
+      <p>
+        The tool splices files top-to-bottom in the list — the first file lands first. To change the
+        order, remove a file and re-add it in the right position; after merging, fine-tune with
+        <a href="/reorder-pages">Reorder Pages</a>
+        by dragging. Glancing at the list before merging is far cheaper than splitting it apart
+        afterwards.
+      </p>
+
+      <h2>Step by step</h2>
+      <ol>
+        <li>Open the “Merge PDF” tool.</li>
+        <li>Select several PDFs (2 minimum, 10 maximum, 50MB each).</li>
+        <li>Check the list order; remove anything you picked by mistake.</li>
+        <li>Click “Merge N PDF files”. Everything runs locally in your browser — no uploads.</li>
+        <li>Download merged-output.pdf, rename and archive as needed.</li>
+      </ol>
+
+      <GuideToolCta
+        href="/merge-pdf"
+        label="Merge PDF (up to 10 files, lossless splicing)"
+        description="Drop in multiple PDFs, get one file in list order — text layers and quality fully preserved."
+        locale="en"
+      />
+
+      <h2>Four things to check before merging</h2>
+      <h3>1. Are the page sizes consistent?</h3>
+      <p>
+        Mixing A4 and Letter won't be normalized automatically; printing brings scaling or blank
+        margins. For formal material, unify paper sizes at the source. If the PDFs already exist,
+        either accept the difference or trim the visible area with
+        <a href="/crop-pdf">Crop PDF</a>.
+      </p>
+      <h3>2. Are the orientations consistent?</h3>
+      <p>
+        A landscape contract page inside a portrait document forces constant screen-rotating.
+        Correct orientation with
+        <a href="/rotate-pdf">Rotate PDF</a>
+        before merging — much easier than rotating page by page afterwards.
+      </p>
+      <h3>3. Any encrypted files?</h3>
+      <p>
+        PDFs with an open password can't be read for merging — remove the password first with
+        <a href="/unlock-pdf">Unlock PDF</a>
+        . Files with only “edit restricted” flags usually process fine.
+      </p>
+      <h3>4. Is the total size too big?</h3>
+      <p>
+        Merging doesn't compress: ten 5MB files become roughly 50MB. If the result is headed for
+        email or an upload portal,
+        <a href="/compress-pdf">compress</a>
+        each file first or compress the merged file once. Note compression costs quality — for
+        review-bound material, prefer splitting into several attachments over crushing it blurry.
+      </p>
+
+      <h2>Two common follow-ups after merging</h2>
+      <h3>Page numbers</h3>
+      <p>
+        Stacked files end up with duplicated or scrambled page numbers. Renumber once with
+        <a href="/page-number">Add Page Numbers</a>
+        — “Page X of Y” is the safest format. If the original numbers must survive, put the new ones
+        in the opposite position, e.g. original bottom-center → new top-right.
+      </p>
+      <h3>Extract or delete pages</h3>
+      <p>
+        Find a stray page inside the merged file? Remove it with
+        <a href="/delete-pages">Delete Pages</a>
+        . Only need part of the result? Build a slim version with
+        <a href="/extract-pages">Extract Pages</a>
+        . It's even faster to clean each source file before merging.
+      </p>
+
+      <h2>One practical rule: normalize first, merge last</h2>
+      <p>
+        Materials from different sources expose their differences exactly after merging: one
+        landscape page, one oversized sheet, one password-protected file. Finish rotate, crop,
+        unlock and compress per file first, and the final merge succeeds on the first try. Rename
+        the merged file to “project-date” immediately so it never gets confused with the originals.
+      </p>
+    </>
   );
 }
