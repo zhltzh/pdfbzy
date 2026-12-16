@@ -69,7 +69,7 @@ export const GUIDES: GuideMeta[] = [
     datePublished: PUBLISHED,
     dateModified: MODIFIED,
     en: {
-      title: "How to compress a PDF under 1MB: 4 strength levels compared",
+      title: "How to compress a PDF under 1MB: 4 levels tested",
       description:
         "Application portals and email attachments demanding PDFs under 1MB? We tested all four compression levels, explain how far scanned and text-based PDFs can shrink, and how to do it free in your browser.",
       summary:
@@ -132,7 +132,7 @@ export const GUIDES: GuideMeta[] = [
     datePublished: PUBLISHED,
     dateModified: MODIFIED,
     en: {
-      title: "How to add a watermark to a PDF: text, opacity and rotation",
+      title: "How to add a watermark to a PDF: text, opacity, rotation",
       description:
         "Stamp “Confidential”, “Draft” or your company name across a PDF to stop casual forwarding. This guide covers watermark text, opacity, rotation, size, and tiled vs centered layouts.",
       summary:
@@ -153,7 +153,7 @@ export const GUIDES: GuideMeta[] = [
     datePublished: PUBLISHED,
     dateModified: MODIFIED,
     en: {
-      title: "How to merge multiple PDFs into one: order and size caveats",
+      title: "How to merge multiple PDFs into one: order and size",
       description:
         "Merging PDFs is easy, but page order, page sizes, encryption and total volume all affect the result. Steps to merge, four things to check first — free, local, nothing uploaded.",
       summary:
@@ -174,7 +174,7 @@ export const GUIDES: GuideMeta[] = [
     datePublished: PUBLISHED,
     dateModified: MODIFIED,
     en: {
-      title: "How to add page numbers to a PDF: position, format, start value",
+      title: "How to add page numbers to a PDF: position and format",
       description:
         "Theses, contracts and bids all need page numbers. Six placements, three formats, custom start values, and how to keep the cover page unnumbered — all free in your browser.",
       summary:
@@ -195,7 +195,7 @@ export const GUIDES: GuideMeta[] = [
     datePublished: PUBLISHED,
     dateModified: MODIFIED,
     en: {
-      title: "PDF to JPG without losing sharpness: choosing the right scale",
+      title: "PDF to JPG without losing sharpness: pick the scale",
       description:
         "Blurry PDF-to-JPG exports usually mean the scale was set too low. What changes between 1x, 1.5x and 2x, how file size reacts, and which level fits which use case.",
       summary:
@@ -222,6 +222,66 @@ export const GUIDES: GuideMeta[] = [
       summary:
         "Opens-but-can't-edit and asks-for-password-every-time are two different problems with two different fixes.",
       toolName: "Unlock PDF",
+    },
+  },
+  {
+    slug: "compress-pdf-to-100kb",
+    title: "PDF 怎么压缩到 100KB？表单上传限制的终极压缩法",
+    description:
+      "签证表、报名系统、小程序上传框要求 PDF 小于 100KB？讲清 100KB 意味着什么、普通压缩为什么到不了、以及扫描件压到 100KB 的分步操作与降级方案。",
+    summary: "100KB 比 1MB 苛刻得多：先用最大压缩，压不到就转 JPG 再回 PDF，实测两条路线。",
+    toolSlug: "compress-pdf",
+    toolName: "压缩 PDF",
+    related: ["compress-pdf-to-1mb", "pdf-to-jpg-high-quality", "extract-pages-from-pdf"],
+    datePublished: "2026-12-16",
+    dateModified: "2026-12-16",
+    en: {
+      title: "How to compress a PDF to 100KB for form upload limits",
+      description:
+        "Visa forms, application portals and upload widgets demanding PDFs under 100KB? Here is what that size actually allows, why normal compression stops short, and the fallback route that gets scanned PDFs under 100KB.",
+      summary:
+        "100KB is far stricter than 1MB: start with Maximum compression, then fall back to JPG-and-back when it won't fit.",
+      toolName: "Compress PDF",
+    },
+  },
+  {
+    slug: "split-pdf-into-multiple-files",
+    title: "PDF 怎么拆分成多个文件？按章、按页、按范围",
+    description:
+      "一份大 PDF 要拆成几个独立文件：按固定页数均分、按章节范围拆、还是一页一个文件？对比三种拆分方式，配合拆分、提取、删除三个工具的具体操作步骤。",
+    summary: "均分、按范围、一页一份：三种拆分需求对应三种做法，附操作步骤。",
+    toolSlug: "split-pdf",
+    toolName: "拆分 PDF",
+    related: ["extract-pages-from-pdf", "merge-multiple-pdfs", "compress-pdf-to-1mb"],
+    datePublished: "2026-12-16",
+    dateModified: "2026-12-16",
+    en: {
+      title: "How to split a PDF into multiple files: 3 ways",
+      description:
+        "One big PDF, several deliverables: split evenly by page count, by chapter ranges, or one file per page. A comparison of the three splitting patterns with step-by-step instructions.",
+      summary:
+        "Even split, range split or page-per-file: three needs, three methods, one walkthrough.",
+      toolName: "Split PDF",
+    },
+  },
+  {
+    slug: "combine-jpg-into-one-pdf",
+    title: "多张 JPG 怎么合成一个 PDF？顺序、方向与质量",
+    description:
+      "照片、扫描件、聊天记录截图要合成一个 PDF 发送：讲清图片顺序怎么定、横竖方向混排怎么处理、以及合成后再压缩或加水印的完整流程，浏览器本地完成。",
+    summary: "排序、横竖混排、体积控制：JPG 合成 PDF 的三个关键点和完整操作。",
+    toolSlug: "image-to-pdf",
+    toolName: "图片转 PDF",
+    related: ["merge-multiple-pdfs", "compress-pdf-to-1mb", "add-watermark-to-pdf"],
+    datePublished: "2026-12-16",
+    dateModified: "2026-12-16",
+    en: {
+      title: "How to combine multiple JPGs into one PDF",
+      description:
+        "Photos, scans and chat screenshots into a single shareable PDF: ordering the images, handling mixed orientations, then compressing or watermarking the result — all locally in your browser.",
+      summary:
+        "Ordering, mixed orientations, file size: the three keys to a clean JPG-to-PDF merge.",
+      toolName: "Image to PDF",
     },
   },
 ];
@@ -260,13 +320,10 @@ export function getGuideMetadata(slug: string, locale: string = "zh"): Metadata 
     description: copy.description,
     alternates: {
       canonical: url,
+      // guides 正文仅 en/zh 全译；ko/ja/fr/de 回退英文（fix-lang 标 noindex），不声明互指
       languages: {
         "zh-CN": `https://pdf.aixuno.com/zh/guides/${slug}/`,
         en: `https://pdf.aixuno.com/en/guides/${slug}/`,
-        ko: `https://pdf.aixuno.com/ko/guides/${slug}/`,
-        ja: `https://pdf.aixuno.com/ja/guides/${slug}/`,
-        fr: `https://pdf.aixuno.com/fr/guides/${slug}/`,
-        de: `https://pdf.aixuno.com/de/guides/${slug}/`,
         "x-default": `https://pdf.aixuno.com/en/guides/${slug}/`,
       },
     },

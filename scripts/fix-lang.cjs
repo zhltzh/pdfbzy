@@ -28,8 +28,9 @@ const SUBTREES = {
   de: ['<html lang="de">', 'de_DE'],
 };
 
-// guides 与法务页现已六语本地化（zh 中文正文 / 其余英文正文），不再需要 noindex。
-const NOINDEX_PREFIXES = [];
+// ja/fr/de 子树与 ko 的 guides 正文仍是英文回退（工具仅 en/zh/ko 完整翻译，
+// guides 仅 en/zh），标记 noindex 防止软重复内容被收录；sitemap 同步收敛。
+const NOINDEX_PREFIXES = ["ja", "fr", "de", "ko/guides", "ko/about", "ko/contact", "ko/privacy", "ko/terms", "ko/disclaimer"];
 
 const markNoindex = (html) => {
   if (/<meta\s+name="robots"\s+content="noindex/.test(html)) return html;
