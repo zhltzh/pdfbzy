@@ -22,7 +22,7 @@ export default function RootNotFound() {
           静态托管无法 301，在 404 页用 JS 整页转发到 /en/ 对应工具，保住外链与收录流量。 */}
       <script
         dangerouslySetInnerHTML={{
-          __html: `(function(){try{var p=location.pathname.replace(/\\/+$/,'').replace(/^\\/+/,'');var segs=p.split('/');var seg=segs[1]||'';if(segs[1]==='guides'){location.replace('/en/'+p+'/');return;}if(${JSON.stringify(LEGACY_SLUGS)}.indexOf(seg)>-1){location.replace('/en/'+seg+'/');}}catch(e){}})();`,
+          __html: `(function(){try{var p=location.pathname.replace(/\\/+$/,'').replace(/^\\/+/,'');var segs=p.split('/');var first=segs[0]||'';if(first==='guides'){location.replace('/en/'+p+'/');return;}if(${JSON.stringify(LEGACY_SLUGS)}.indexOf(first)>-1){location.replace('/en/'+first+'/');}}catch(e){}})();`,
         }}
       />
       <div className="flex h-20 w-20 items-center justify-center rounded-2xl bg-gray-100">
